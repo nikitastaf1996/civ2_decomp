@@ -36,6 +36,7 @@ Resume-safe: functions already in <out>/progress.jsonl are skipped.
 import argparse
 import collections
 import difflib
+import hashlib
 import json
 import os
 import random
@@ -70,6 +71,7 @@ OPT_FALLBACKS = ["-O1 -G8", "-O2 -G8", "-O1 -G8 -fno-schedule-insns2",
                  "-O2 -G8 -fno-strength-reduce", "-O1 -G0",
                  "-O1 -G8 -fno-schedule-insns"]
 COLLSION_W = 4
+PRICE_W = 2
 
 
 def log(*a):
@@ -235,10 +237,47 @@ def live_overlap_pairs(src, var_names):
     return pairs
 
 
+def build_price_terms(src, vars_, kappa_T):
+    """ATG-style cut-price terms: (incidence (B,V) float, kappa (B,)) or None.
+
+    Sites = segments between call boundaries on a line; a live-through var
+    is a shared index across the segments of its live range.  Retail's
+    kappa_T(b) is the cut price at boundary b (how many shared indices must
+    be paid for in $s-regs there).  Per-boundary rows when source/retail
+    boundary counts agree, else one aggregate row (sum over boundaries).
+    """
+    if not kappa_T:
+        return None
+    try:
+        live_sets = SS.source_boundary_live(src)
+    except Exception:
+        return None
+    if not live_sets:
+        return None
+    var_index = {n: i for i, (n, _t) in enumerate(vars_)}
+    V = len(vars_)
+    if len(live_sets) == len(kappa_T):
+        inc, kap = [], []
+        for sset, k in zip(live_sets, kappa_T):
+            row = [0.0] * V
+            for v in sset:
+                if v in var_index:
+                    row[var_index[v]] = 1.0
+            inc.append(row)
+            kap.append(float(k))
+        return inc, kap
+    row = [0.0] * V
+    for sset in live_sets:
+        for v in sset:
+            if v in var_index:
+                row[var_index[v]] += 1.0
+    return [row], [float(sum(kappa_T))]
+
+
 class Scorer:
     """Batched predicted-diff for populations of (pin, type) genomes."""
 
-    def __init__(self, enc):
+    def __init__(self, enc, price_terms=None):
         self.enc = enc
         t = lambda x: torch.tensor(x, device=DEVICE, dtype=torch.long)  # noqa: E731
         self.base_op = t(enc["base_op"])
@@ -261,6 +300,12 @@ class Scorer:
             top[code][1] = enc["OPIDS"][TYPEOP_LOAD[ty]]
             top[code][2] = enc["OPIDS"][TYPEOP_STORE[ty]]
         self.typeop = top
+        self.price_inc = None
+        self.price_kap = None
+        if price_terms:
+            inc, kap = price_terms
+            self.price_inc = torch.tensor(inc, device=DEVICE, dtype=torch.float32)
+            self.price_kap = torch.tensor(kap, device=DEVICE, dtype=torch.float32)
 
     def score(self, pins, types, coll_pairs_t):
         """pins,types: (P,V) long. Returns (P,) predicted diffs."""
@@ -286,6 +331,14 @@ class Scorer:
             a = pins[:, coll_pairs_t[:, 0]]
             b = pins[:, coll_pairs_t[:, 1]]
             out = out + COLLSION_W * ((a == b) & (a != 0)).sum(dim=1)
+        # --- ATG cut-price deficit: shared indices crossing a boundary must
+        # be paid for in $s-regs; under-provision at any cut is penalised
+        # (soft version of the memo §5 pebble-profile necessary condition).
+        if self.price_inc is not None:
+            pinned = (pins != 0).float()
+            counts = pinned @ self.price_inc.t()
+            deficit = torch.relu(self.price_kap.unsqueeze(0) - counts).sum(dim=1)
+            out = out + (PRICE_W * deficit).long()
         return out
 
 
@@ -459,6 +512,40 @@ def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
     return arch, best_score
 
 
+def select_diverse(arch, topk):
+    """Greedy max-diversity subset of the hall-of-fame (by predicted score).
+
+    Predicted-best genomes cluster (near-duplicates differing in neutral
+    traits); verifying 48 near-identical sources wastes the CPU budget and
+    misses the modes where the simulator's aligned metric diverges from the
+    positional one. Accept a genome only if it differs in >=2 traits from
+    every already-picked one; backfill by score order afterwards.
+    """
+    if not arch or topk <= 0:
+        return []
+    picked, picked_ids, picked_vecs = [], set(), []
+
+    def vec(item):
+        return item[1].tolist() + item[2].tolist()
+
+    for item in arch:
+        if len(picked) >= topk:
+            break
+        v = vec(item)
+        if all(sum(a != b for a, b in zip(v, pv)) >= 2 for pv in picked_vecs):
+            picked.append(item)
+            picked_ids.add(id(item))
+            picked_vecs.append(v)
+    if len(picked) < topk:
+        for item in arch:
+            if len(picked) >= topk:
+                break
+            if id(item) not in picked_ids:
+                picked.append(item)
+                picked_ids.add(id(item))
+    return picked
+
+
 # ---------------------------------------------------------------- verification
 
 def bank_and_splice(binary, func, draft_src, opt, outdir):
@@ -544,7 +631,12 @@ def process_one(binary, func, args, priors):
                 "baseline_tm": baseline_tm, "origin": origin}
     var_index = {name: i for i, (name, _t) in enumerate(vars_)}
     enc = encode(cand_norm, tgt_norm, reg2var, var_index)
-    scorer = Scorer(enc)
+    kappa_T = None
+    try:
+        kappa_T = SS.retail_boundary_kappa(binary, func)
+    except Exception:
+        pass
+    scorer = Scorer(enc, build_price_terms(src, vars_, kappa_T))
     coll = live_overlap_pairs(src, [v for v, _t in vars_])
     seed = int.from_bytes(hashlib.sha256(func.encode()).digest()[:4], "little")
     arch, pred_best = gpu_search(scorer, vars_, enc, coll,
@@ -552,47 +644,69 @@ def process_one(binary, func, args, priors):
     # profile filter state (never applied if the incumbent itself violates)
     filter_on = False
     try:
-        kappa_T = SS.retail_boundary_kappa(binary, func)
+        if kappa_T is None:
+            kappa_T = SS.retail_boundary_kappa(binary, func)
         filter_on = SS.PROFILE_FILTER and not SS.profile_reject(
             src, func, binary, kappa_T)
     except Exception:
-        kappa_T = None
+        filter_on = False
     verified_best, verified_src, verified_opt = baseline_tm, None, best_opt
     evals = 0
-    seen_src = set()
-    for pscore, gp, gt in arch[:args.topk]:
+    # materialise a diverse candidate set (predicted-best clones are useless)
+    cand_list, seen_src = [], set()
+    for pscore, gp, gt in select_diverse(arch, args.topk):
         cand_src = apply_genome(src, vars_, [int(x) for x in gp], [int(x) for x in gt])
         if cand_src == src or cand_src in seen_src:
             continue
         seen_src.add(cand_src)
-        if filter_on:
-            try:
-                if SS.profile_reject(cand_src, func, binary, kappa_T):
-                    continue
-            except Exception:
-                pass
-        p = write_tmp(cand_src)
-        s = AP.tm_score(binary, p, best_opt, func, twords, tlines)
-        evals += 1
-        if s is not None and s < verified_best:
-            verified_best, verified_src, verified_opt = s, cand_src, best_opt
-            if s == 0:
+        cand_list.append((pscore, cand_src))
+    vlog = os.path.join(args.out, "verify_log.jsonl")
+
+    def log_eval(opt_used, tm_v, pscore, cand_src):
+        with open(vlog, "a") as f:
+            f.write(json.dumps({"bin": binary, "func": func, "opt": opt_used,
+                                "tm": tm_v, "pred": pscore, "src": cand_src}) + "\n")
+
+    def try_verify(cands, use_filter):
+        nonlocal verified_best, verified_src, verified_opt, evals
+        for pscore, cand_src in cands:
+            if verified_best == 0:
                 break
-            for o in OPT_FALLBACKS:
-                if o == best_opt:
-                    continue
-                s2 = AP.tm_score(binary, p, o, func, twords, tlines)
-                evals += 1
-                if s2 is not None and s2 < verified_best:
-                    verified_best, verified_opt = s2, o
-                    if s2 == 0:
-                        break
-        if verified_best == 0:
-            break
+            if use_filter and filter_on:
+                try:
+                    if SS.profile_reject(cand_src, func, binary, kappa_T):
+                        continue
+                except Exception:
+                    pass
+            p = write_tmp(cand_src)
+            s = AP.tm_score(binary, p, best_opt, func, twords, tlines)
+            evals += 1
+            log_eval(best_opt, s, pscore, cand_src)
+            if s is not None and s < verified_best:
+                verified_best, verified_src, verified_opt = s, cand_src, best_opt
+                if s == 0:
+                    break
+                for o in OPT_FALLBACKS:
+                    if o == best_opt:
+                        continue
+                    s2 = AP.tm_score(binary, p, o, func, twords, tlines)
+                    evals += 1
+                    log_eval(o, s2, pscore, cand_src)
+                    if s2 is not None and s2 < verified_best:
+                        verified_best, verified_opt = s2, o
+                        if s2 == 0:
+                            break
+
+    try_verify(cand_list, use_filter=True)
+    if evals == 0 and cand_list:
+        # everything was profile-filtered (textual liveness can false-reject):
+        # verify the best few anyway rather than scoring nothing.
+        try_verify(cand_list[:8], use_filter=False)
     rec = {"bin": binary, "func": func, "origin": origin, "opt": best_opt,
            "baseline_tm": baseline_tm, "pred_best": pred_best,
            "verified_best": verified_best, "cpu_evals": evals,
            "pred_const_floor": scorer.const, "vars": len(vars_),
+           "kappa_sum": (sum(kappa_T) if kappa_T else None),
            "secs": round(time.time() - t0, 1)}
     if verified_best == 0 and verified_src is not None:
         rec["exact_opt"] = verified_opt
@@ -626,7 +740,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pop", type=int, default=8192)
     ap.add_argument("--gens", type=int, default=60)
-    ap.add_argument("--topk", type=int, default=16)
+    ap.add_argument("--topk", type=int, default=48)
     ap.add_argument("--out", default=os.path.join(ROOT, "gpu_out"))
     ap.add_argument("--force", action="store_true",
                     help="reprocess functions already in progress.jsonl")
