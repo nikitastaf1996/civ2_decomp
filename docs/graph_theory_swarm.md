@@ -223,3 +223,30 @@ itself must use boundary live sets (retail + reg2var), not either
 approximation. kappa_T_max line was lost to a summary crash in the
 first v2 run (fixed: output now written before summary; kappa key
 mode-aware) — rerun pending for that line + the jsonl.
+
+## 10. Triage v2 records + kappa_T + pass-2 shortlist (2026-12-29)
+
+`docs/graph_triage_v2.jsonl`: 204 records, 0 errors (file landed on
+gpu-swarm-run @ a3d738b via gh_checkpoint; that checkpoint also
+carried the staged tools fixes — storage branch segment_search /
+coupling_triage blobs now identical to this branch).
+
+- **kappa_T_max** (retail live s-regs at target boundaries):
+  median 4, p90 7, **max 8 — no boundary over-subscribed** (9 s-regs).
+- Near-miss in GPU-best set: only func_8002C32C (diff 7, tw 0, seg 2,
+  var 4) and func_80094544 (diff 9, tw 0, seg 4, var 3); next
+  func_800C67FC diff 11 tw 0 but var=1 (residual diffs likely
+  structural, not pinning).
+- tw<=1 & diff<=30: 8002C32C@7, 80094544@9, 800C67FC@11, 800184C0@16,
+  800A8F94@16, 8001B428@17, 80095F14@19, 8001CBB8@25, 800857CC@26,
+  8001C2D8@27, 800B097C@29.
+- tw 2-3 heads: 8001B8E4@27, 8001B9A0@27, 80018F24@44, 8001C3E8@54,
+  80029784@57, 8001BCC0@60.
+- tw>=7 (9, stochastic-hard): 80062E08 tw9, 80026044/8002C444/
+  8009B240 tw8, 8001CC58/8001ECC0/8002A26C/8006AA0C/8007D7DC tw7.
+
+Caveat for pass 2: DP is exact over pinning given the draft's source
+structure; residual diffs after optimal pinning are structural
+(expressions/literals) and need KB-family edits, not more search.
+CPU near-miss drafts (80059E04@1 etc.) are NOT in this set — pass 2
+should union gpu_out/best with civ2_search_drafts.
