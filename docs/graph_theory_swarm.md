@@ -52,12 +52,16 @@ choice = a family joining to one global assignment.
 The paper's machinery (homomorphism counts from bounded-treewidth
 graphs detecting choice systems; obstructions extractable from
 small bags) makes the operative parameter explicit: **the
-treewidth of the scope-overlap graph** — our G_seg. Consequences
-we adopt:
+treewidth of the scope-overlap graph over variables** (G_var:
+vars adjacent iff they co-occur in a segment scope; junction
+bags are var sets). Consequences we adopt:
 
 - Exact gluing = junction-tree DP over a tree decomposition of
-  G_seg; cost is exponential in bag size, polynomial otherwise.
-- If G_seg needs large bags, there is no clever exact algorithm
+  G_var; cost is exponential in bag size, polynomial otherwise.
+  (Step-0 correction, §7: G_seg in §1 is the *dual* graph — its
+  treewidth inflates with long-lived vars and is not the DP
+  parameter.)
+- If G_var needs large bags, there is no clever exact algorithm
   hiding (their ETH-flavored exclusions point the same way) —
   stochastic segment search is the right tool there, which is
   retroactively the correct response to `func_80089648`.
@@ -66,15 +70,15 @@ we adopt:
 
 ## 3. Pass-2 triage protocol (concrete, gated)
 
-**Step 0 (gate — measure before believing):** build G_seg for the
-199 improved drafts + 12 near-miss funcs, from existing liveness
-machinery (`retail_boundary_kappa`, `live_overlap_pairs`).
-Estimate treewidth by min-fill/min-degree ordering (upper bound)
-and max-clique heuristics (lower bound); also ω(G_int). Publish
-the bucket distribution. If everything lands at tw ≥ 7 the ladder
-below is vacuous and stochastic stays — no code change.
+**Step 0 (gate — measure before believing):** build G_var (+ G_seg
+dual diagnostic) for the 199 improved drafts + 12 near-miss funcs
+(`tools/coupling_triage.py`, source-text spans). Estimate treewidth
+by min-fill ordering (upper bound) and max-clique heuristics (lower
+bound); also ω(G_int) and source κ_max. Results: §7. If everything
+lands at tw ≥ 7 the ladder below is vacuous and stochastic stays —
+no code change.
 
-**Buckets by tw(G_seg):**
+**Buckets by tw(G_var):**
 - **tw ≤ 1 (forest):** segments independent given boundary pins —
   exact per-segment optimisation (the SAC condition).
 - **tw 2–3:** junction-tree DP; bag state = pin/type assignments
@@ -134,3 +138,37 @@ list-coloring bound via Hadwiger number, Sep 23 — same verdict.)
   theorem about decompilation; §3 is a protocol gated on Step-0
   measurement over the 199 banked drafts.
 - No engine term changes are justified by anything in §4–§5.
+
+## 7. Step-0 results (2026-12-29, `tools/coupling_triage.py`)
+
+Ran the gate measurement: 199 improved drafts (`gpu_out/best/*.gpu.c`
+from `gpu-swarm-run`) + near-miss band (11/12 located;
+`func_8001C78C` slus draft exists in neither dir). Source-text spans
+throughout; LB prices = greedy clique, UB = min-fill. Raw records:
+`docs/graph_triage_step0.jsonl`. Runtime ~0.37 s/draft.
+
+**Cohort A — 199 improved drafts (the big tail functions):**
+buckets by tw_var UB: ≤1: 4 · 2–3: 13 · 4–6: 20 · ≥7: **162**.
+tw_var median 14, p90 42, max 112 (LB = UB everywhere; the graphs
+are near-complete under span scopes). κ_max_src median 1, max 21.
+ω(G_int) LB > 9 in 145/199.
+
+**Cohort B — near-miss ≤10 band (11 analysed):**
+`func_8009270C` tw_var 1 · `func_80072AD8` 2 · `func_80090F24` 2 ·
+`func_80016138` 3 · `func_8002C32C` 3 · `func_80089648` 3 ·
+`func_800A1510` 3 · `func_800D8C58` 4 · `func_800A26F8` 5 ·
+`func_80059E04` 6 · `func_80088BD8` 10. κ_max_src ≤ 6 throughout.
+
+**Verdict — the ladder is non-vacuous only for the small-var
+cohort today.** For cohort B, junction DP over G_var is feasible
+now (bags ≤ 7 vars; realistic state counts far below 10^7 after
+pin-domain pruning) and 10/11 sit in DP/beam buckets. Two honest
+caveats: (1) `func_80089648` measures tw_var 3 — its CSP failure
+was contradictory alignment constraints, not bag size; DP would
+*prove* unsat fast rather than rescue it. (2) Cohort A's numbers
+are substantially a span artifact: scope = span ∩ segment ⊇ true
+liveness, so long-lived vars clique-ify the primal graph. The
+ground-truth refinement is compiled liveness (candidate asm +
+`reg2var` scopes, both already computed inside `gpu_swarm.encode`)
+— a v2 of the tool, not a reason to run DP on the 162 today.
+Boundary-seed matching upgrade (§3) remains valid regardless.
