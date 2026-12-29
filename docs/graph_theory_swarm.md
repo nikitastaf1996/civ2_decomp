@@ -198,3 +198,28 @@ Live swarm state at integration: 507 rows, 361 scored, 203 improved,
 0 exact; t_verify median 2.6 s (max 42.7 s). The earlier 11-minute
 "stall" resolved as `func_8004EFA0` (3061→3012, secs 667.7, mostly
 encode/pipeline time on a monster) — capped engine healthy.
+
+## 9. Triage v2 results (compiled liveness, Colab run 2026-12-29)
+
+204 improved drafts analysed, 0 errors. Buckets on compiled scopes
+vs §7 span-based numbers (199 drafts) in parentheses:
+
+- tw<=1: **103** (4) · tw 2-3: **47** (13) · tw 4-6: **45** (20) ·
+  tw>=7: **9** (162)
+- tw_var median 1 (14), p90 6, max 9 (112); LB=UB, 0 uncertain.
+- tw_seg (dual) median 4, max 69. omega(G_int)>9: **3** (145).
+
+The span artifact verdict of §7 is confirmed and quantified:
+textual spans inflated the big-draft cohort by ~10x in treewidth.
+On compiled scopes, junction DP (tw<=3) covers 150/204, beam DP
+(tw 4-6) another 45, and only 9 drafts remain stochastic-hard.
+
+Caveats, bracket the truth: v2 scopes = vars owning an insn of the
+compiled candidate (-O1 -G8, else -O2 -G8) inside each target
+segment — live-through-only vars (call-carried, no insn in segment)
+are not in any scope, so v2 can *understate* coupling where it is
+purely live-through; the §7 span scopes overstate it. The DP pass
+itself must use boundary live sets (retail + reg2var), not either
+approximation. kappa_T_max line was lost to a summary crash in the
+first v2 run (fixed: output now written before summary; kappa key
+mode-aware) — rerun pending for that line + the jsonl.

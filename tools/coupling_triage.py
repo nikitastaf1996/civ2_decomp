@@ -332,6 +332,11 @@ def main():
         recs = [analyze(p) for p in files]
     ok = [r for r in recs if "error" not in r]
     err = [r for r in recs if "error" in r]
+    if args.out:
+        with open(args.out, "w") as f:
+            for r in recs:
+                f.write(json.dumps(r) + "\n")
+        print("wrote", args.out)
     print(f"analysed {len(recs)} drafts ({len(err)} errors)")
     cnt = collections.Counter(r["bucket"] for r in ok)
     for b in ("tw<=1 forest/exact-per-segment", "tw 2-3 junction DP",
@@ -348,9 +353,10 @@ def main():
         print(f"uncertain (LB/UB bucket disagree): {sum(r['uncertain'] for r in ok)}")
         print(f"int_clique_lb>9 (forced pin-0 prediction): "
               f"{sum(1 for r in ok if r['int_clique_lb'] > 9)}")
-        km = [r["kappa_max_src"] for r in ok if r["kappa_max_src"] is not None]
+        kkey = "kappa_T_max" if args.compiled else "kappa_max_src"
+        km = [r.get(kkey) for r in ok if r.get(kkey) is not None]
         if km:
-            print(f"kappa_max_src median={sorted(km)[len(km) // 2]} max={max(km)}")
+            print(f"{kkey} median={sorted(km)[len(km) // 2]} max={max(km)}")
     nm = [r for r in ok if r["near_miss"]]
     if nm:
         print("near-miss band:")
@@ -360,11 +366,6 @@ def main():
                   f"{' UNCERTAIN' if r['uncertain'] else ''}")
     for r in err[:10]:
         print("  ERR", r["func"], r["error"][:120])
-    if args.out:
-        with open(args.out, "w") as f:
-            for r in recs:
-                f.write(json.dumps(r) + "\n")
-        print("wrote", args.out)
 
 
 if __name__ == "__main__":
