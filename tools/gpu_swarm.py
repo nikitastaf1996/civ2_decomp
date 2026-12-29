@@ -512,17 +512,29 @@ def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
     return arch, best_score
 
 
-def select_diverse(arch, topk):
-    """Greedy max-diversity subset of the hall-of-fame (by predicted score).
+def select_diverse(arch, topk, base_pins=None, pin_lambda=12):
+    """Greedy max-diversity subset of the hall-of-fame (calibrated score).
 
     Predicted-best genomes cluster (near-duplicates differing in neutral
     traits); verifying 48 near-identical sources wastes the CPU budget and
     misses the modes where the simulator's aligned metric diverges from the
     positional one. Accept a genome only if it differs in >=2 traits from
     every already-picked one; backfill by score order afterwards.
+
+    Ranking uses the calibrated score pred + pin_lambda * effective_pins
+    (verify_log regression: ~+2.7 tm per pin; λ=12 minimised within-pool
+    selection regret on logged data — see docs/math_pebbles_gpu_atg.md
+    Pebble 1). Effective pins count baseline-pinned vars kept at code 0.
     """
     if not arch or topk <= 0:
         return []
+    bp = base_pins or [0] * len(arch[0][1])
+
+    def calib(item):
+        eff = sum(1 for j, c in enumerate(item[1].tolist()) if c != 0 or bp[j])
+        return item[0] + pin_lambda * eff
+
+    arch = sorted(arch, key=calib)
     picked, picked_ids, picked_vecs = [], set(), []
 
     def vec(item):
@@ -654,7 +666,9 @@ def process_one(binary, func, args, priors):
     evals = 0
     # materialise a diverse candidate set (predicted-best clones are useless)
     cand_list, seen_src = [], set()
-    for pscore, gp, gt in select_diverse(arch, args.topk):
+    _base_pinmap = SEG.pin_map(src)
+    _base_pins = [1 if name in _base_pinmap else 0 for name, _t in vars_]
+    for pscore, gp, gt in select_diverse(arch, args.topk, base_pins=_base_pins):
         cand_src = apply_genome(src, vars_, [int(x) for x in gp], [int(x) for x in gt])
         if cand_src == src or cand_src in seen_src:
             continue
