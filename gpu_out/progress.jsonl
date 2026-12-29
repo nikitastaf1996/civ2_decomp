@@ -2,3 +2,23 @@
 {"bin": "civ2", "func": "func_800CD5B0", "skipped": "no-draft"}
 {"bin": "civ2", "func": "func_800B4E44", "skipped": "no-draft"}
 {"bin": "civ2", "func": "func_800B6EA0", "skipped": "no-draft"}
+{"bin": "civ2", "func": "func_80059E04", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80090F24", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800A1510", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800A26F8", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_8009F460", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_8009270C", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80016138", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80089648", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80072AD8", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80094998", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80088BD8", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800D8C58", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800B08CC", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800AEA2C", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800D8B4C", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_800E028C", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_800A3FB0", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80074D5C", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_8002E5E0", "skipped": "baseline-uncompilable", "origin": "draft:.best.c"}
+{"bin": "civ2", "func": "func_80085170", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
