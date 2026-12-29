@@ -303,3 +303,23 @@ quickly on the band; residuals need targeted reads of the actual
 remaining insn diffs (func_80059E04@1, func_80090F24@2) or joint
 multi-edits beyond the mutation families. Segment_scores
 StopIteration (insert-at-end) fixed @c5477bb en route.
+
+## 13. First detour exact: func_80059E04 spliced (2026-12-29)
+
+Remaining diff was one insn: candidate `sll v1 v0 3` vs target
+`sll v1 v0 1` in the var_s0*0x1A sequence. Root cause: loads via
+`&D_8010D6B4 + temp_v1` with D_ declarated M2C_UNK (scale 4), so
+cc1 folded 26*4=104; target offset is 26 bytes. Fix: byte-cast the
+bases at the three first-block loads (`(s16 *)((u8 *)&D_8010D6B4 +
+temp_v1)` etc.) -> exact tm_score 0. Validated locally via cc1
+(sll $3,$2,1), then in Colab: try_match --source-only MATCH
+(size 0x180). Note EXE-mode try_match needs disks/us/CIV2.EXE,
+absent in the Colab clone (rc2) -- bank_add --source-only is the
+path there. Banked (bank.json 3 entries) and spliced into
+src/civ2/game.c (INCLUDE_ASM 625->624), checkpoint gpu-swarm-run
+@df728c9. Counts: CIV2 matched 803/1,427, combined 897/1,635.
+
+func_80090F24@1 pending: remaining diff is `andi s0 s0 65535` vs
+target `nop` (u16 temp_s0 truncation scheduled into the lhu delay
+slot). s32 decl variants score 7 (allocation/scheduling drift);
+pin/split variants under test.
