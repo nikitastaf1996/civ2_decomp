@@ -438,3 +438,23 @@
 {"bin": "civ2", "func": "func_800B6EA0", "skipped": "no-draft"}
 {"bin": "slus", "func": "func_80026044", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
 {"bin": "civ2", "func": "func_80066B78", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8004CE60", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8007F98C", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800A4BC0", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8006869C", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800A9678", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800CC530", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800BD870", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8002E7F4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_80052018", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800D62CC", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800D1598", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_80061548", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800784B4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800CF0C4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800C2364", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_80035A28", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_80086DD8", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_80033750", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8009D430", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8004A1A4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
