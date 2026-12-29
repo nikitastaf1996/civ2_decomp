@@ -121,8 +121,9 @@ def _norm_reg(r):
 
 
 def _remap_token(tok, repl):
+    # norm tokens carry reg names without '$' (A.norm strips it)
     for cr, nr in repl.items():
-        tok = re.sub(rf"\${re.escape(cr)}\b", "$" + nr, tok)
+        tok = re.sub(rf"\b{re.escape(cr)}\b", nr, tok)
     return tok
 
 
@@ -137,7 +138,8 @@ def pair_factors(pairs, cand_norm, tgt_norm, reg2var, dp_vars, domains):
         ctok, ttok = cand_norm[ci], tgt_norm[ti]
         attrs = []          # (var, cand_reg) with cand_reg in SREGS
         seen = set()
-        for reg in re.findall(r"\$([A-Za-z][A-Za-z0-9]*)", ctok):
+        _u, _d = SS._norm_reg_uses(cand_norm, ci)
+        for reg in sorted(_u | _d):
             var = reg2var.get(reg)
             if var in dp_vars and reg in AP.SREGS and var not in seen:
                 seen.add(var)
@@ -196,31 +198,18 @@ def run(func, binary, src, opt, rounds=3):
     tgt_norm = [A.norm(t) for _w, t in tgt]
     bounds = SEG.target_boundaries(tgt_norm)
     workdir = tempfile.mkdtemp(prefix="jdp_")
+    # NOTE: kb score cache intentionally unused for verification: its
+    # canonical key quotients register assignment, so a hit can return
+    # another assignment's score (observed: baseline 23 returned for a
+    # draft verified at 9).  Exact tm_score compiles only (~1s each).
     cache = None
-    if KB is not None:
-        try:
-            cache = KB.get_cache()
-        except Exception:
-            cache = None
     evals = [0]
 
     def tm_of(s):
-        if cache is not None:
-            try:
-                hit = cache.get_score(binary, func, s, opt)
-            except Exception:
-                hit = None
-            if hit is not None:
-                return hit
         p = os.path.join(workdir, "cand.c")
         open(p, "w").write(s)
         evals[0] += 1
         sc = AP.tm_score(binary, p, opt, func, twords, tlines)
-        if sc is not None and cache is not None:
-            try:
-                cache.put_score(binary, func, s, opt, sc)
-            except Exception:
-                pass
         return sc
 
     cur_src, cur_tm = src, tm_of(src)
@@ -253,7 +242,9 @@ def run(func, binary, src, opt, rounds=3):
         ifactors = interference_factors(cand_norm, reg2var, dp_vars_all)
         variables = sorted(used)
         if not variables:
-            log.append(f"round{rnd}: no attributed vars")
+            log.append(f"round{rnd}: no attributed vars "
+                       f"(pairs={len(pairs)} reg2var={len(reg2var)} "
+                       f"dp_vars={len(dp_vars_all)} asm={len(asm)})")
             break
         sub_domains = {v: DOM for v in variables}
         factors = pfactors + [f for f in ifactors
@@ -269,6 +260,7 @@ def run(func, binary, src, opt, rounds=3):
         log.append(f"round{rnd}: vars={len(variables)} "
                    f"interference={len(factors) - len(pfactors)} "
                    f"changed={len(changed)} surrogate_const={const} "
+                   f"pairs={len(pairs)} reg2var={len(reg2var)} "
                    f"trial_tm={t} (cur {cur_tm})")
         if t is not None and t < cur_tm:
             cur_src, cur_tm = trial, t
