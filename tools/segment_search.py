@@ -151,6 +151,69 @@ def aligned_pairs(cand_norm, tgt_norm):
     return pairs
 
 
+def _max_weight_assignment(W):
+    """Max-weight matching rows->cols for a rectangular weight matrix W
+    (Hungarian, O(n^3), zero-padded).  Returns {row: col} for matched
+    pairs with positive weight.  Used for boundary seed pinning:
+    vars x $s-regs vote matrix -> optimal injective assignment."""
+    R = len(W)
+    C = len(W[0]) if R else 0
+    if not R or not C:
+        return {}
+    N = max(R, C)
+    Mx = max([max(row) for row in W] + [0])
+    a = [[0] * (N + 1) for _ in range(N + 1)]
+    for i in range(1, N + 1):
+        for j in range(1, N + 1):
+            w = W[i - 1][j - 1] if i <= R and j <= C else 0
+            a[i][j] = Mx - w
+    u = [0] * (N + 1)
+    v = [0] * (N + 1)
+    p = [0] * (N + 1)
+    way = [0] * (N + 1)
+    for i in range(1, N + 1):
+        p[0] = i
+        j0 = 0
+        minv = [float("inf")] * (N + 1)
+        used = [False] * (N + 1)
+        while True:
+            used[j0] = True
+            i0 = p[j0]
+            delta = float("inf")
+            j1 = -1
+            for j in range(1, N + 1):
+                if used[j]:
+                    continue
+                cur = a[i0][j] - u[i0] - v[j]
+                if cur < minv[j]:
+                    minv[j] = cur
+                    way[j] = j0
+                if minv[j] < delta:
+                    delta = minv[j]
+                    j1 = j
+            for j in range(N + 1):
+                if used[j]:
+                    u[p[j]] += delta
+                    v[j] -= delta
+                else:
+                    minv[j] -= delta
+            j0 = j1
+            if p[j0] == 0:
+                break
+        while True:
+            j1 = way[j0]
+            p[j0] = p[j1]
+            j0 = j1
+            if j0 == 0:
+                break
+    out = {}
+    for j in range(1, N + 1):
+        i = p[j]
+        if i and i <= R and j <= C and W[i - 1][j - 1] > 0:
+            out[i - 1] = j - 1
+    return out
+
+
 def boundary_pins(func, binary, draft_path, opt, tgt_norm, bounds, live_regs):
     """var -> retail $s reg, from register votes near call boundaries."""
     cand = AP.compile_cand(binary, draft_path, opt, func)
@@ -180,22 +243,21 @@ def boundary_pins(func, binary, draft_path, opt, tgt_norm, bounds, live_regs):
             var = reg2var.get(creg)
             if var and not var.startswith("arg") and var not in already:
                 var_votes[var][treg] += w
-    pins = {}
-    for var, ctr in var_votes.items():
+    vars_ok = []
+    for var in var_votes:
         # must be a declared local with a declaration we can rewrite
         if not re.search(rf"(?m)^\s*[\w\* ]*\b{re.escape(var)}\s*(?:\[[^\]]*\])?(?:\s*__asm__\([^)]*\))?;\s*(?:/\*.*\*/)?$",
                          src.split("{", 1)[-1]):
             continue
-        pins[var] = ctr.most_common(1)[0][0]
-    # one variable per register (strongest wins)
-    by_reg = collections.defaultdict(list)
-    for var, reg in pins.items():
-        by_reg[reg].append((var_votes[var][reg], var))
-    for reg, lst in by_reg.items():
-        if len(lst) > 1:
-            lst.sort(reverse=True)
-            for _w, var in lst[1:]:
-                del pins[var]
+        vars_ok.append(var)
+    # Max-weight bipartite matching (vars x $s-regs) on the vote matrix:
+    # optimal injective assignment.  Supersedes majority-vote +
+    # strongest-wins deletion, which dropped a var whose best register
+    # lost even when its second choice was free.
+    regs = sorted(AP.SREGS)
+    W = [[var_votes[v].get(r, 0) for r in regs] for v in vars_ok]
+    pins = {vars_ok[i]: regs[j]
+            for i, j in _max_weight_assignment(W).items()}
     return pins, {v: dict(c) for v, c in var_votes.items()}
 
 

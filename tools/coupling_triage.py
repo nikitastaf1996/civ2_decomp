@@ -44,6 +44,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+import align_diff as A  # noqa: E402
+import auto_pin as AP  # noqa: E402
 import segment_search as SEG  # noqa: E402
 import stochastic_search as SS  # noqa: E402
 
@@ -179,11 +181,128 @@ def analyze(path):
     return rec
 
 
+
+def _stem(path):
+    stem = os.path.basename(path)
+    for suf in (".gpu.c", ".best.c", ".c"):
+        if stem.endswith(suf):
+            return stem[: -len(suf)]
+    return stem
+
+
+def _stats(adj):
+    """(treewidth UB, greedy clique LB) for an adjacency dict."""
+    if not adj:
+        return 0, 0
+    return min_fill_tw_ub(adj), greedy_clique_lb(adj)
+
+
+def analyze_compiled(path):
+    """Compiled-liveness scopes: compile the draft once, attribute
+    candidate-asm registers to vars via reg2var (same machinery as
+    gpu_swarm.encode), segment scopes = vars owning insns in segment.
+    G_var/G_int/kappa then measure compiled truth, not text spans.
+    Requires the MIPS toolchain on PATH (Colab: run toolchain cell)."""
+    func = _stem(path)
+    binary = "civ2" if os.path.exists(os.path.join(
+        ROOT, "asm", "us", "civ2", "nonmatchings", "game",
+        func + ".s")) else "slus"
+    rec = {"func": func, "mode": "compiled", "bin": binary}
+    try:
+        src = open(path, errors="replace").read()
+        cand = None
+        opt_used = None
+        for o in ("-O1 -G8", "-O2 -G8"):
+            cand = AP.compile_cand(binary, path, o, func)
+            if cand:
+                opt_used = o
+                break
+        if not cand:
+            rec["error"] = "baseline-compile-failed"
+            return rec
+        cand_norm = [A.norm(t) for _w, t in cand]
+        asm = AP.cc1_asm(binary, path, opt_used, func) or ""
+        reg2var = (AP.reg2var_map(AP.first_def_events(asm, func),
+                                  AP.draft_assignments(src))
+                   if asm else {})
+        names = [v for v, _t in SS.declared_vars(src)]
+        if not names:
+            rec["error"] = "no-declared-vars"
+            return rec
+        nameset = set(names)
+        vidx = {v: i for i, v in enumerate(names)}
+        bounds = SEG.target_boundaries(cand_norm)
+        ud = [SS._norm_reg_uses(cand_norm, i) for i in range(len(cand_norm))]
+        edges = [0] + bounds + [len(cand_norm)]
+        scopes = []
+        var_insns = {v: [] for v in names}
+        for a, b in zip(edges[:-1], edges[1:]):
+            vs = set()
+            for i in range(a, min(b, len(cand_norm))):
+                for r in ud[i][0] | ud[i][1]:
+                    v = reg2var.get(r)
+                    if v in nameset:
+                        vs.add(v)
+                        var_insns[v].append(i)
+            scopes.append(vs)
+        sadj = {i: set() for i in range(len(scopes))}
+        for i in range(len(scopes)):
+            for j in range(i + 1, len(scopes)):
+                if scopes[i] & scopes[j]:
+                    sadj[i].add(j)
+                    sadj[j].add(i)
+        vadj = {i: set() for i in range(len(names))}
+        for sc in scopes:
+            idxs = [vidx[v] for v in sc]
+            for x in idxs:
+                vadj[x].update(idxs)
+                vadj[x].discard(x)
+        iadj = {i: set() for i in range(len(names))}
+        span = {v: ((min(h), max(h)) if h else (10 ** 9, -1))
+                for v, h in var_insns.items()}
+        for i in range(len(names)):
+            for k in range(i + 1, len(names)):
+                a, b = span[names[i]], span[names[k]]
+                if max(a[0], b[0]) <= min(a[1], b[1]):
+                    iadj[i].add(k)
+                    iadj[k].add(i)
+        tw_seg_ub, seg_clq = _stats(sadj)
+        tw_var_ub, var_clq = _stats(vadj)
+        _iub, int_clq = _stats(iadj)
+        try:
+            kt = SS.retail_boundary_kappa(binary, func)
+            kt_max = max(kt) if kt else 0
+        except Exception:
+            kt_max = None
+        rec.update({
+            "n_seg": len(scopes), "n_var": len(names),
+            "seg_edges": sum(len(v) for v in sadj.values()) // 2,
+            "tw_seg_ub": tw_seg_ub, "seg_clique_lb": seg_clq,
+            "tw_var_ub": tw_var_ub, "var_clique_lb": var_clq,
+            "tw_var_lb": max(0, var_clq - 1),
+            "int_clique_lb": int_clq, "kappa_T_max": kt_max,
+            "bucket": bucket(tw_var_ub),
+            "uncertain": bucket(max(0, var_clq - 1)) != bucket(tw_var_ub),
+            "near_miss": func in NEAR_MISS,
+        })
+    except Exception as e:
+        rec["error"] = repr(e)
+    return rec
+
+
+def _worker_compiled(path):
+    return analyze_compiled(path)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dirs", nargs="+")
     ap.add_argument("--funcs", nargs="*", default=None)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--compiled", action="store_true",
+                    help="compiled-liveness scopes (needs MIPS toolchain)")
+    ap.add_argument("--jobs", type=int, default=1,
+                    help="parallel workers for --compiled (fork pool)")
     args = ap.parse_args()
     def stem_of(fn):
         for suf in (".gpu.c", ".best.c", ".c"):
@@ -202,7 +321,15 @@ def main():
                 continue
             seen.add(st)
             files.append(os.path.join(d, fn))
-    recs = [analyze(p) for p in files]
+    if args.compiled:
+        if args.jobs > 1 and len(files) > 1:
+            import multiprocessing as _mp
+            with _mp.get_context("fork").Pool(args.jobs) as _pool:
+                recs = _pool.map(_worker_compiled, files)
+        else:
+            recs = [analyze_compiled(p) for p in files]
+    else:
+        recs = [analyze(p) for p in files]
     ok = [r for r in recs if "error" not in r]
     err = [r for r in recs if "error" in r]
     print(f"analysed {len(recs)} drafts ({len(err)} errors)")

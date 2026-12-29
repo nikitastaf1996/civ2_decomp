@@ -172,3 +172,29 @@ ground-truth refinement is compiled liveness (candidate asm +
 `reg2var` scopes, both already computed inside `gpu_swarm.encode`)
 — a v2 of the tool, not a reason to run DP on the 162 today.
 Boundary-seed matching upgrade (§3) remains valid regardless.
+
+## 8. Integration built (2026-12-29): triage v2 + matching boundary seed
+
+- **`coupling_triage.py --compiled`**: scopes from compiled candidate
+  liveness (one baseline compile per draft; registers attributed via
+  `reg2var_map`/`first_def_events`, same machinery as the GPU encode;
+  segments from `target_boundaries`; κ from retail
+  `retail_boundary_kappa`). Fork pool via `--jobs`. This replaces the
+  span approximation that inflated §7 cohort A; bucketing the 199
+  drafts on compiled scopes is the remaining gate before any
+  junction-DP build. (Sandbox has no MIPS toolchain: compiled mode
+  verified to degrade to per-draft error records, source mode
+  regression-checked. Live run happens in Colab.)
+- **Boundary seed = max-weight matching**: `segment_search.
+  boundary_pins` now assigns vars×$s-regs by optimal bipartite
+  matching on the vote matrix (Hungarian, zero-padded; brute-force
+  verified 180/180 random instances) instead of majority vote +
+  strongest-wins deletion. Return signature unchanged; only the
+  seed improves (a var whose best reg loses now falls back to its
+  best *free* reg instead of being dropped).
+- Notebook: GRAPH TRIAGE v2 cell appended (15 cells).
+
+Live swarm state at integration: 507 rows, 361 scored, 203 improved,
+0 exact; t_verify median 2.6 s (max 42.7 s). The earlier 11-minute
+"stall" resolved as `func_8004EFA0` (3061→3012, secs 667.7, mostly
+encode/pipeline time on a monster) — capped engine healthy.
