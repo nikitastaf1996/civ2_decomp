@@ -94,3 +94,24 @@ now lets each be measured separately (Pebbles 1–3).
    GPU generations.
 3. Learned surrogate training set is verify_log (1,517 rows and growing);
    Pebble 1's regret metric is its acceptance test.
+
+## Validation addendum — deficit does not predict partial diffs (2026-12-29)
+
+Computed κ-deficit `Σ_c relu(κ_T(c) − κ_S(c))` for every verify_log
+candidate whose source/retail boundary counts agree and whose aliasing
+guard passes (674 of 3,905 joined candidates), then:
+
+- deficit = 0 (n=293): 27% improve on baseline, mean tm−base = +10.7
+- deficit > 0 (n=381): 27% improve on baseline, mean tm−base = +12.6
+- corr(deficit, tm−base) = −0.011; regression `tm ~ pred + base + deficit`
+  gives deficit coefficient −0.76 (wrong sign) and R² 0.684 → 0.691.
+
+Conclusion: the cut-price condition is a sound *exactness* necessary
+condition (compiled-artifact κ must match retail's at every cut), but its
+source-side deficit is **not** a graded predictor of partial positional
+diffs, and the scorer's pin-deficit shadow should be regarded as search
+guidance only — no validation claim beyond that. Caveats: range
+restriction (logged candidates survived the profile filter / price-biased
+selection), and deficit is computable on a 17% subset. This negative
+result is the correct empirical counterpart to Pebble 3's κ_sum null:
+pricing language is validated as logic, falsified as a ranking signal.
