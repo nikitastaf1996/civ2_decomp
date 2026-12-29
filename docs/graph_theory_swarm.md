@@ -323,3 +323,17 @@ func_80090F24@1 pending: remaining diff is `andi s0 s0 65535` vs
 target `nop` (u16 temp_s0 truncation scheduled into the lhu delay
 slot). s32 decl variants score 7 (allocation/scheduling drift);
 pin/split variants under test.
+
+## 14. Second detour exact: func_80090F24 spliced (2026-12-29)
+
+Path 3->2 (segment steepest) ->1 (DP factor/4: temp_a0=(arg2-1)*2
+with M2C_UNK scale-4 loads giving the target x8 byte offset) ->0.
+Final diff was `andi s0 s0 65535` (u16 temp_s0 truncation scheduled
+into the lhu delay slot) vs target `nop`. Fix: pin temp_s0 as
+`register s32 temp_s0 __asm__("$16")` and split the assignment
+(`temp_s0 = (arg1 * 0x94) + 0x1FC; temp_s0 = arg0 + temp_s0;`) to
+force cc1's target scheduling (chain in s0, addiu 508, addu s2).
+Plain s32 variants scored 7 (cc1 reassociation/allocation drift).
+Banked+spliced (source-only MATCH), INCLUDE_ASM 624->623,
+checkpoint gpu-swarm-run @f87f4ef. Counts: CIV2 matched
+804/1,427, combined 898/1,635. Bank now 4 entries.
