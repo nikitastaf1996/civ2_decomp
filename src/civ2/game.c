@@ -2201,7 +2201,28 @@ s32 func_80072A28(s32 arg0, s32 arg1) {
     return (D_801176EC[arg0].bits[sp10] & sp14) != 0;
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80072AD8);
+s32 func_80072AD8(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s8 D_8010C2AA[];
+    extern s8 D_8010C2AB[];
+    s32 temp_s1;
+    register s32 var_v0 __asm__("$18");
+    register M2C_UNK var_s0 __asm__("$16");
+    var_s0 = arg1;
+
+    if (arg0 < 0) {
+        return 0;
+    }
+    if (arg0 == var_s0) {
+        return 1;
+    }
+    var_v0 = 0;
+    temp_s1 = arg0 * 0x10;
+    if ((func_80072AD8(D_8010C2AA[temp_s1], var_s0) != 0) || (func_80072AD8(D_8010C2AB[temp_s1], var_s0) != 0)) {
+        var_v0 = 1;
+    }
+    return var_v0;
+}
 
 INCLUDE_RODATA("asm/us/civ2/nonmatchings/game", D_80010CEC);
 
