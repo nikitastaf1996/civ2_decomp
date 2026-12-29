@@ -103,3 +103,48 @@ checkpoint sha; merging on the Arena side is the same consolidation as the
 CPU swarm (bank/splice already committed in-branch, re-verified before merge).
 Auth in Colab is a `GH_TOKEN` secret (fine-grained PAT, Contents read/write);
 the token never touches a cell or the remote config.
+
+## 6. Arithmetic tensor geometry — what transfers (2026-12-29)
+
+Sources read: OpenAI, *Arithmetic tensor geometry* (Dec 9 2026 preprint,
+github.com/openai/math, `preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf`)
+and P. Feng, *Arithmetic Tensor Geometry and the Cost of Sharing Information*,
+arXiv:2612.21913. (Note: aiXiv's listing tying ATG to arXiv:2612.04361 is
+wrong — that ID is an unrelated robotics paper; the OpenAI PDF above is the
+primary source.)
+
+**The paper's core.** Place tensor factors at points of a plane. An index
+shared among points `I` costs `Δ(I)·log d`, where `Δ(I)` is half the perimeter
+of the convex hull of `I` and `d` the alphabet size; a wire (2 points) costs
+its length × log d. Total price `w(Y) = Σ Δ(I_ν) log d_ν` adds under tensor
+products, and — the load-bearing fact — **separate linear maps at each point
+(tensor restrictions) cannot increase price** (monotonicity, from the planar
+asymptotic spectrum). Hence any network reproducing a shared index must pay
+the cut price somewhere: sharing one bit among triangle vertices costs 3/2
+per bit asymptotically, not the naive 2. The arithmetic extension measures
+the same object at all places of a number field with a global height budget
+and a two-error (Euclidean-small + divisible) stability theorem.
+
+**Transfer to MATCH (1D/pricing shadow).** Put segment sites on a line
+(cuts at `jal` boundaries). Then `Δ(I)` = span of `I`, and a live-through
+variable *is* a shared index: it must be paid for in a callee-saved register
+at every cut it crosses. Retail's `κ_T(c)` is exactly that cut price — the
+memo §5 pebble profile. What ATG adds over §5:
+
+1. **Soft price in the objective, not just a binary filter.** The GPU scorer
+   now carries `E_price(θ) = 2·Σ_c relu(κ_T(c) − pinned_live_c(θ))`
+   (`build_price_terms`/`Scorer.price_inc`): per-boundary when source/retail
+   boundary counts agree, one aggregate row otherwise. Monotonicity is the
+   justification for treating deficit as *additive evidence against* a
+   genome rather than a few incidental diffs: no local segment edit can
+   manufacture the missing shared register at a cut for free.
+2. **Total price as triage.** `κ_sum = Σ_c κ_T(c)` (logged per function in
+   progress) is the retail weighted-wire-length of the function — a principled
+   difficulty covariate alongside baseline diffs for the §8 entropy budget
+   and for ordering future passes.
+3. **What does NOT transfer:** the number-field/adelic/two-error machinery
+   and the `3/2`, `9/4` constants. Our algebra is tropical (min-plus over
+   cuts), sites are collinear (Δ = span, no perimeter subtlety), and the
+   "alphabet" is registers, not field elements. The honest claim is a
+   shared skeleton — *sharing across a cut has a price, local moves can't
+   discount it* — not an equivalence.

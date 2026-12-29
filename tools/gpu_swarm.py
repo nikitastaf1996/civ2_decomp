@@ -71,6 +71,7 @@ OPT_FALLBACKS = ["-O1 -G8", "-O2 -G8", "-O1 -G8 -fno-schedule-insns2",
                  "-O2 -G8 -fno-strength-reduce", "-O1 -G0",
                  "-O1 -G8 -fno-schedule-insns"]
 COLLSION_W = 4
+PRICE_W = 2
 
 
 def log(*a):
@@ -236,10 +237,47 @@ def live_overlap_pairs(src, var_names):
     return pairs
 
 
+def build_price_terms(src, vars_, kappa_T):
+    """ATG-style cut-price terms: (incidence (B,V) float, kappa (B,)) or None.
+
+    Sites = segments between call boundaries on a line; a live-through var
+    is a shared index across the segments of its live range.  Retail's
+    kappa_T(b) is the cut price at boundary b (how many shared indices must
+    be paid for in $s-regs there).  Per-boundary rows when source/retail
+    boundary counts agree, else one aggregate row (sum over boundaries).
+    """
+    if not kappa_T:
+        return None
+    try:
+        live_sets = SS.source_boundary_live(src)
+    except Exception:
+        return None
+    if not live_sets:
+        return None
+    var_index = {n: i for i, (n, _t) in enumerate(vars_)}
+    V = len(vars_)
+    if len(live_sets) == len(kappa_T):
+        inc, kap = [], []
+        for sset, k in zip(live_sets, kappa_T):
+            row = [0.0] * V
+            for v in sset:
+                if v in var_index:
+                    row[var_index[v]] = 1.0
+            inc.append(row)
+            kap.append(float(k))
+        return inc, kap
+    row = [0.0] * V
+    for sset in live_sets:
+        for v in sset:
+            if v in var_index:
+                row[var_index[v]] += 1.0
+    return [row], [float(sum(kappa_T))]
+
+
 class Scorer:
     """Batched predicted-diff for populations of (pin, type) genomes."""
 
-    def __init__(self, enc):
+    def __init__(self, enc, price_terms=None):
         self.enc = enc
         t = lambda x: torch.tensor(x, device=DEVICE, dtype=torch.long)  # noqa: E731
         self.base_op = t(enc["base_op"])
@@ -262,6 +300,12 @@ class Scorer:
             top[code][1] = enc["OPIDS"][TYPEOP_LOAD[ty]]
             top[code][2] = enc["OPIDS"][TYPEOP_STORE[ty]]
         self.typeop = top
+        self.price_inc = None
+        self.price_kap = None
+        if price_terms:
+            inc, kap = price_terms
+            self.price_inc = torch.tensor(inc, device=DEVICE, dtype=torch.float32)
+            self.price_kap = torch.tensor(kap, device=DEVICE, dtype=torch.float32)
 
     def score(self, pins, types, coll_pairs_t):
         """pins,types: (P,V) long. Returns (P,) predicted diffs."""
@@ -287,6 +331,14 @@ class Scorer:
             a = pins[:, coll_pairs_t[:, 0]]
             b = pins[:, coll_pairs_t[:, 1]]
             out = out + COLLSION_W * ((a == b) & (a != 0)).sum(dim=1)
+        # --- ATG cut-price deficit: shared indices crossing a boundary must
+        # be paid for in $s-regs; under-provision at any cut is penalised
+        # (soft version of the memo §5 pebble-profile necessary condition).
+        if self.price_inc is not None:
+            pinned = (pins != 0).float()
+            counts = pinned @ self.price_inc.t()
+            deficit = torch.relu(self.price_kap.unsqueeze(0) - counts).sum(dim=1)
+            out = out + (PRICE_W * deficit).long()
         return out
 
 
@@ -579,7 +631,12 @@ def process_one(binary, func, args, priors):
                 "baseline_tm": baseline_tm, "origin": origin}
     var_index = {name: i for i, (name, _t) in enumerate(vars_)}
     enc = encode(cand_norm, tgt_norm, reg2var, var_index)
-    scorer = Scorer(enc)
+    kappa_T = None
+    try:
+        kappa_T = SS.retail_boundary_kappa(binary, func)
+    except Exception:
+        pass
+    scorer = Scorer(enc, build_price_terms(src, vars_, kappa_T))
     coll = live_overlap_pairs(src, [v for v, _t in vars_])
     seed = int.from_bytes(hashlib.sha256(func.encode()).digest()[:4], "little")
     arch, pred_best = gpu_search(scorer, vars_, enc, coll,
@@ -587,11 +644,12 @@ def process_one(binary, func, args, priors):
     # profile filter state (never applied if the incumbent itself violates)
     filter_on = False
     try:
-        kappa_T = SS.retail_boundary_kappa(binary, func)
+        if kappa_T is None:
+            kappa_T = SS.retail_boundary_kappa(binary, func)
         filter_on = SS.PROFILE_FILTER and not SS.profile_reject(
             src, func, binary, kappa_T)
     except Exception:
-        kappa_T = None
+        filter_on = False
     verified_best, verified_src, verified_opt = baseline_tm, None, best_opt
     evals = 0
     # materialise a diverse candidate set (predicted-best clones are useless)
@@ -648,6 +706,7 @@ def process_one(binary, func, args, priors):
            "baseline_tm": baseline_tm, "pred_best": pred_best,
            "verified_best": verified_best, "cpu_evals": evals,
            "pred_const_floor": scorer.const, "vars": len(vars_),
+           "kappa_sum": (sum(kappa_T) if kappa_T else None),
            "secs": round(time.time() - t0, 1)}
     if verified_best == 0 and verified_src is not None:
         rec["exact_opt"] = verified_opt
