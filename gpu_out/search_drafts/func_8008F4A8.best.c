@@ -1,0 +1,43 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+s32 func_800983DC(s32, s32);                        /* extern */
+s32 func_80098494(s32, s32);                        /* extern */
+s32 func_800CEC5C(s32);                             /* extern */
+extern M2C_UNK D_80113ED0;
+extern M2C_UNK D_80113ED2;
+extern M2C_UNK D_8011AC24;
+extern M2C_UNK D_8011AC30;
+extern s16 D_8011C308;
+extern s16 D_8011C30A;
+
+s32 func_8008F4A8(s32 arg0, s32 arg1) {
+    u32 temp_s0;
+    u32 temp_s1;
+    s32 temp_s3;
+    s32 var_s2;
+    s32 var_v0;
+    s32 var_v1;
+
+    if (arg1 >= 0x3F) {
+        return 0;
+    }
+    var_s2 = 0;
+    temp_s3 = arg0 * 0x58;
+loop_3:
+    var_v0 = 0;
+    if (var_s2 < 8) {
+        temp_s1 = func_800CEC5C(*(&D_80113ED0 + temp_s3) + *(&D_8011AC24 + var_s2));
+        temp_s0 = *(&D_80113ED2 + temp_s3) + *(&D_8011AC30 + var_s2);
+        var_v1 = 0;
+        if ((temp_s0 >= 0) && (temp_s0 < D_8011C30A) && (temp_s1 >= 0)) {
+            var_v1 = temp_s1 < D_8011C308;
+        }
+        if ((var_v1 == 0) || (func_800983DC(temp_s1, temp_s0) == 0) || (var_v0 = 1, (func_80098494(temp_s1, temp_s0) != arg1))) {
+            var_s2 += 1;
+            goto loop_3;
+        }
+    }
+    return var_v0;
+}
+

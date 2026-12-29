@@ -1,0 +1,39 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+void func_800C8368(s32 arg0, s32 arg1, s32 arg2) {
+    s32 temp_a0_2;
+    s32 temp_a3;
+    s32 temp_t0;
+    s32 temp_v1;
+    s32 var_t1;
+    s32 var_t2;
+    void *temp_a0;
+    void *temp_v0;
+
+    do {
+        var_t1 = 0;
+        var_t2 = 0;
+loop_2:
+        temp_t0 = var_t2 * 4;
+        if (var_t2 < (arg0 - 1)) {
+            temp_a3 = M2C_FIELD(temp_a0, s32 *, 0);
+            temp_a0 = temp_t0 + arg2;
+            temp_v1 = (s8)(M2C_FIELD(temp_a0, s32 *, 4));
+            temp_v0 = temp_t0 + arg1;
+            if (temp_v1 < temp_a3) {
+                M2C_FIELD(temp_a0, s32 *, 0) = temp_v1;
+                M2C_FIELD(temp_a0, s32 *, 4) = temp_a3;
+                temp_a0_2 = M2C_FIELD(temp_v0, s32 *, 0);
+                M2C_FIELD(temp_v0, s32 *, 0) = (s32) M2C_FIELD(temp_v0, s32 *, 4);
+                M2C_FIELD(temp_v0, s32 *, 4) = temp_a0_2;
+                var_t1 = 1;
+            }
+            var_t2 += 1;
+            if (var_t1 == 0) {
+                goto loop_2;
+            }
+        }
+    } while (var_t1 != 0);
+}
+
