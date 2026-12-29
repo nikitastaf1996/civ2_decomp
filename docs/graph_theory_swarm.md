@@ -283,3 +283,23 @@ produced no new jdp drafts -- all flat. DP total: 1 improvement in
 is exhausted; residuals are structural (expressions/literals) and
 belong to segment-local mutation search (segment_search Phase B /
 KB families), exact-verified.
+
+## 12. Near-miss structural pass (seg2/seg3, 2026-12-29)
+
+segment_search.process over the <=10 band (13 funcs, exact-verified
+writes to gpu_out/seg2/):
+
+- Seg2 (kb cache still in acceptance path): one improvement,
+  func_80090F24 3->2 (gpu_out/seg2/func_80090F24.seg.c). All other
+  band funcs flat; func_8001C78C no draft (slus raw-m2c, not in
+  bundle). process_best anomalies (func_800C67FC=11, func_80094544
+  =23) exposed kb canonical-cache poisoning of pin variants ->
+  patched @bec76ff (cache disabled in process acceptance; prior kept).
+- Seg3 (uncached rerun): func_80090F24@2, func_80094544@9,
+  func_800C67FC@7 all flat with process_best == start_exact.
+
+Verdict: single-mutation segment steepest + pin search exhausts
+quickly on the band; residuals need targeted reads of the actual
+remaining insn diffs (func_80059E04@1, func_80090F24@2) or joint
+multi-edits beyond the mutation families. Segment_scores
+StopIteration (insert-at-end) fixed @c5477bb en route.
