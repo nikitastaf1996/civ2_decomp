@@ -337,7 +337,12 @@ def process(task):
     # than rejecting the incumbent (hits real search-best drafts).
     filter_on = SS.PROFILE_FILTER and not SS.profile_reject(start_src, func, binary, kappa_T)
 
-    kb_cache = KB.get_cache()
+    # kb score/words caches are NOT used for acceptance here: their
+    # canonical key quotients register assignment, so pin variants
+    # collide (observed live: func_800C67FC $19->$17 flip invisible --
+    # cache returned pre-flip 11; func_80094544 returned baseline 23
+    # vs true 9).  Exact compiles only below; prior still guides order.
+    kb_cache = None
     kb_prior = KB.get_prior()
 
     def tm(src):
