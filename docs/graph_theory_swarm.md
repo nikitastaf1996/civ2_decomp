@@ -337,3 +337,33 @@ Plain s32 variants scored 7 (cc1 reassociation/allocation drift).
 Banked+spliced (source-only MATCH), INCLUDE_ASM 624->623,
 checkpoint gpu-swarm-run @f87f4ef. Counts: CIV2 matched
 804/1,427, combined 898/1,635. Bank now 4 entries.
+
+§15 Sandbox-native scoring (Colab swarm retired); func_800A26F8 (#805)
+and func_800A1510 (#806) exact, 2026-12-29. Branches merged in the
+sandbox clone: gpu-swarm-run @1c5c037 into colab-notebook-fixes
+(clean merges 3e05401+71ccd64). Scoring is now sandbox-local:
+binutils-mipsel-linux-gnu .deb extracted under ~/.tmp_as (as/objdump
+via LD_LIBRARY_PATH), host cpp shimmed as mipsel-linux-gnu-cpp,
+pyelftools in ~/.tmp_as/pylibs. Validation: seg drafts 800A26F8 and
+80059E04 score 0, 800A1510 original draft 6 -- identical to Colab
+verdicts. The sandbox clone has disks/us/CIV2.EXE, so bank_add now
+gates on try_match EXE mode instead of --source-only. Bank path
+defaults to ~/bank.json (CIV2_BANK env overrides); repo bank.json
+union-synced to 6 entries.
+#805 func_800A26F8: m2c had dropped the unused arg1, shifting the
+whole signature; restoring the 5-param form (body names arg2/arg3/
+arg4 were already original) -> exact 0. Spliced (source-only,
+Colab), INCLUDE_ASM 623->622 @1c5c037. Matched 805/1,427.
+#806 func_800A1510 @-O1 -G8 = 0, three fixes: (i) undo m2c's split
+-- single u32 var_s2 (u8 decl narrowed the field load to lbu; u16
+decl CSE-collapsed the second load and added andi-65535 at use);
+(ii) second 0x22C load volatile (lhu preserved, CSE blocked) with
+the first load plain so andi targets s2 directly; (iii) var_s0
+init restructured as if/else-if chain so cc1's reorg fills the
+bnez delay slot (addiu s0,1) instead of the jal delay slot.
+Banked (EXE-mode MATCH) + spliced, INCLUDE_ASM 622->621 @e8b7e01.
+Counts: CIV2 matched 806/1,427, combined 900/1,635; stubs 621+114.
+Also folded: junction-DP draft func_800C67FC @7 (-O2 -G8) into
+gpu_out/best (was @11) @1fedade. Band continues: func_8001C78C@6
+(slus), func_8002C32C@7, func_800C67FC@7, func_8009270C@8,
+func_80016138@8, func_80089648@8.
