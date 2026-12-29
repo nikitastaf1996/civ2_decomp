@@ -352,3 +352,23 @@
 {"bin": "civ2", "func": "func_800BCDB0", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 373, "pred_best": 379, "verified_best": 360, "cpu_evals": 52, "pred_const_floor": 369, "vars": 28, "kappa_sum": 200, "secs": 13.0, "improved_opt": "-O2 -G8"}
 {"bin": "civ2", "func": "func_80096DAC", "skipped": "baseline-uncompilable", "origin": "draft:.pinned.c"}
 {"bin": "slus", "func": "func_8002B674", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_800D95B4", "origin": "draft:.pinned.c", "opt": "-O2 -G8", "baseline_tm": 360, "pred_best": 370, "verified_best": 334, "cpu_evals": 67, "pred_const_floor": 320, "vars": 32, "kappa_sum": 14, "secs": 16.1, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_800C7088", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 361, "pred_best": 311, "verified_best": 361, "cpu_evals": 47, "pred_const_floor": 265, "vars": 23, "kappa_sum": 4, "secs": 12.5}
+{"bin": "civ2", "func": "func_80015228", "origin": "draft:.pinned.c", "opt": "-O2 -G8", "baseline_tm": 392, "pred_best": 288, "verified_best": 388, "cpu_evals": 58, "pred_const_floor": 260, "vars": 19, "kappa_sum": 16, "secs": 14.8, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_80015AB8", "origin": "draft:.pinned.c", "opt": "-O2 -G8", "baseline_tm": 428, "pred_best": 372, "verified_best": 387, "cpu_evals": 63, "pred_const_floor": 301, "vars": 19, "kappa_sum": 118, "secs": 17.3, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_8007DC6C", "skipped": "baseline-uncompilable", "origin": "draft:.pinned.c"}
+{"bin": "civ2", "func": "func_80035384", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_8001F878", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 419, "pred_best": 398, "verified_best": 392, "cpu_evals": 62, "pred_const_floor": 316, "vars": 43, "kappa_sum": 7, "secs": 14.9, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_80060698", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_80049918", "skipped": "baseline-uncompilable", "origin": "draft:.pinned.c"}
+{"bin": "civ2", "func": "func_800919A4", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 417, "pred_best": 330, "verified_best": 406, "cpu_evals": 52, "pred_const_floor": 254, "vars": 63, "kappa_sum": 34, "secs": 14.0, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_80088D70", "skipped": "baseline-uncompilable", "origin": "draft:.pinned.c"}
+{"bin": "civ2", "func": "func_8008E2D0", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_8001CA78", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 319, "pred_best": 245, "verified_best": 319, "cpu_evals": 32, "pred_const_floor": 208, "vars": 10, "kappa_sum": 20, "secs": 9.7}
+{"bin": "civ2", "func": "func_800B005C", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 427, "pred_best": 432, "verified_best": 418, "cpu_evals": 52, "pred_const_floor": 417, "vars": 41, "kappa_sum": 82, "secs": 13.6, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_8005E260", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 442, "pred_best": 476, "verified_best": 438, "cpu_evals": 58, "pred_const_floor": 350, "vars": 18, "kappa_sum": 56, "secs": 15.3, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_800C03E4", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_8001E0E4", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 433, "pred_best": 304, "verified_best": 365, "cpu_evals": 63, "pred_const_floor": 248, "vars": 20, "kappa_sum": 42, "secs": 20.3, "improved_opt": "-O1 -G0"}
+{"bin": "civ2", "func": "func_800C8810", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_8001C364", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 411, "pred_best": 334, "verified_best": 390, "cpu_evals": 58, "pred_const_floor": 274, "vars": 26, "kappa_sum": 26, "secs": 16.0, "improved_opt": "-O1 -G0"}
+{"bin": "civ2", "func": "func_800866B0", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
