@@ -1490,7 +1490,29 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8005B258);
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8005B690);
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8005B750);
+s32 func_8005B750(s32 arg0, s32 arg1) {
+    void *memcpy();
+    s32 func_800B8AD0(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
+    extern u8 D_8011A275;
+    extern u8 D_801176B4[];
+    extern M2C_UNK D_80158EF0;
+    s32 temp_v0;
+    register u8 *temp_a0 __asm__("$4");
+    s32 *temp_v1;
+
+    if (!(((s32) D_8011A275 >> arg0) & 1)) {
+        return 0;
+    }
+    temp_v0 = arg0 * 0x578;
+    temp_a0 = D_801176B4;
+    temp_v1 = (s32 *) (arg1 * 4);
+    temp_v0 += (s32) temp_a0;
+    temp_v1 = (s32 *) ((u8 *) temp_v1 + temp_v0);
+    if (*temp_v1 & 0xE) {
+        return func_800B8AD0(&D_80158EF0, 0xCFB2, 0, 0, 0, 0, 0) != 1;
+    }
+    return 0;
+}
 
 /* @CFLAGS: -O1 -G0 */
 
