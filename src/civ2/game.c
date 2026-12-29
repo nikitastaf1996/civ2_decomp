@@ -9016,7 +9016,25 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800AE23C);
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800AE858);
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800AEA2C);
+void func_800AEA2C() {
+    void *memcpy();
+    M2C_UNK func_80104A38();                            /* extern */
+    extern s32 D_801584EC;
+    extern s16 D_801592E4;
+    s32 var_s0;
+    s32 var_s1;
+
+    var_s0 = 0x80;
+    var_s1 = 2;
+loop_1:
+    if (var_s0 < 0x20) goto Lend;
+    D_801584EC = var_s1;
+    D_801592E4 = var_s0;
+    var_s0 -= 4;
+    func_80104A38();
+    goto loop_1;
+Lend: ;
+}
 
 void func_800AEA88(s32 arg0) {
     void func_800B16B4(s8 *, s32);
