@@ -5080,7 +5080,24 @@ s32 func_80094518(s32 arg0) {
     return arg0;
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80094544);
+s32 func_80094544(arg0)
+    s32 arg0;
+{
+    void *memcpy();
+    s32 func_80094518__func_80094544(M2C_UNK *, s32) __asm__("func_80094518");
+    s32 func_800FD21C(M2C_UNK *, s32 *);                /* extern */
+    M2C_UNK func_800FDB3C(s32);                         /* extern */
+    struct S94544 { s32 sp10; u8 pad[132]; s32 sp98; } frame;
+    s32 var_v0;
+    s32 temp_v0;
+
+    func_80094518__func_80094544(&frame.sp10, arg0);
+    if ((func_800FD21C(&frame.sp10, &frame.sp98) << 0x10) != 0) {
+        func_800FDB3C(frame.sp98);
+        return frame.sp98;
+    }
+    return 0;
+}
 
 
 void func_80094590() {
@@ -8681,7 +8698,7 @@ s32 func_800A83F0(arg0, arg1)
     extern M2C_UNK D_80158D34;
     extern M2C_UNK D_80158D3C;
     extern M2C_UNK D_80158D40;
-    void *func_80094544();
+    s32 func_80094544();
     s32 func_800E1E74();
     M2C_UNK func_800E1E94();
     s32 func_800E1EB4();
