@@ -750,6 +750,7 @@ def stage_b_submit(state, pool):
             async_res = pool.map_async(_verify_job, jobs, chunksize=1)
         except Exception:
             async_res = None          # pool broke: collect() runs serially
+    log(f"stageB submit {state['func']}: {len(jobs)} phase1 jobs pool={pool is not None}")
     return {"eval_cands": eval_cands, "jobs": jobs, "async": async_res,
             "t_submit": time.time()}
 
@@ -785,11 +786,18 @@ def stage_b_collect(state, pend, pool, args):
         if s is not None and s < verified_best:
             verified_best, verified_src, verified_opt = s, cand_src, best_opt
         if s is not None and s < baseline_tm:
-            improvers.append((pscore, cand_src))
-    # Fallback opts for every candidate that beat the baseline at best_opt
-    # (a superset of the old sequential rule; identical sources are already
-    # deduped in cand_list, so no candidate is ever compiled twice).
+            improvers.append((s, pscore, cand_src))
+    log(f"stageB collect {func}: {len(eval_cands)} phase1 evals, best={verified_best}")
+    # Fallback opts for the strongest candidates that beat the baseline at
+    # best_opt.  CAPPED at CIV2_PHASE2_MAX (default 6) by phase-1 score:
+    # uncapped, a monster function with ~40 improvers x 5 opts meant ~200
+    # extra compiles of a huge source -- many minutes of silent grind with
+    # the GPU idle and no log line (observed live).  Sources are deduped in
+    # cand_list, so no candidate is ever compiled twice at the same opt.
     if verified_best > 0 and improvers:
+        _p2max = int(os.environ.get("CIV2_PHASE2_MAX", "6"))
+        improvers = [t[1:] for t in sorted(improvers)[:_p2max]]
+        log(f"stageB {func}: phase2 fallbacks for {len(improvers)} improvers (cap {_p2max})")
         opts2 = [o for o in OPT_FALLBACKS if o != best_opt]
         jobs2 = [(binary, func, cs, o, state["twords"], state["tlines"])
                  for _ps, cs in improvers for o in opts2]
