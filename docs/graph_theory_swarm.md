@@ -259,8 +259,9 @@ func_80018F24. Exactly one strict improvement (tool writes output
 only when best<start by exact tm_score):
 
 - **func_800C67FC**: temp_a0 pin $19 (s3) -> $17 (s1); start 11,
-  best <11 (exact value lost to a truncated paste; single-func
-  rerun pending). Draft: gpu-swarm-run @1e4c28d
+  best **7** (recovered by direct tm_score of the jdp draft;
+  baseline 18 -> ES 11 -> DP 7; not exact, residuals structural).
+  Draft: gpu-swarm-run @1e4c28d
   gpu_out/jdp/func_800C67FC.jdp.c. Note this is the var=1 func
   whose attribution failed in v1/v2 -- pin_map union fixed it.
 
