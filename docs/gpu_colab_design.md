@@ -180,3 +180,29 @@ Changes in `tools/gpu_swarm.py`:
   diversity feeding the fixed top-48 verifies (Pebble 1: generation >>
   selection). Notebook CONFIG updated to match; timings cell reports
   medians so the phase split is measured, not assumed.
+
+## 8. Phase-2 cap incident + integration into the storage branch (2026-12-29)
+
+Live incident: the first perf-rev chunk (uncapped phase 2) ground for
+13+ minutes on its first function with zero log output and no checkpoint.
+Cause: phase 2 ran the 5 fallback opts for *every* candidate beating
+baseline (~40 improvers x 5 opts = ~200 compiles of a monster source on
+2 vCPUs, GPU idle). Fix (`295d589`): phase-2 improvers capped to the
+top-6 by phase-1 score (`CIV2_PHASE2_MAX`), plus `stageB submit/collect`
+log lines per function. Worst case is now 30 fallback compiles.
+
+Integration mechanics (learned): `gh_checkpoint` stages only `gpu_out`,
+`bank.json`, `src` — an engine fetched into the clone's working tree
+never lands on the storage branch (`gpu-swarm-run`) by itself. The perf
+rev was integrated there explicitly (`a36a6de` on `gpu-swarm-run`:
+engine + notebook checked out from `colab-notebook-fixes`, committed,
+pushed). Engine/notebook blobs are byte-identical across
+`gpu-swarm-run`, `colab-notebook-fixes` @ `295d589`, verified by blob
+hash. Future engine revs on the side branch need the same one-cell
+integrate step to reach the storage branch; clones then inherit them.
+
+State at integration: 467 rows, 332 scored, 199 improved (60%), 0 exact,
+aggregate diffs 78,165 -> 72,932. Skips: 119 baseline-uncompilable,
+12 no-declared-vars, 4 no-draft (recovery-pass backlog). No rows yet
+carry `t_base/t_es/t_verify` (the 461-467 segment was old-engine
+interrupt rows); capped-engine rows start with the next chunk.
