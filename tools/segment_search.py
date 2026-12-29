@@ -300,11 +300,16 @@ def segment_scores(cand_norm, tgt_norm, bounds):
     """Aligned edited-insn count per target segment (split at bounds)."""
     edges = [0] + bounds + [len(tgt_norm)]
     scores = [0] * (len(edges) - 1)
+    if not tgt_norm or not scores:
+        return scores
     sm = difflib.SequenceMatcher(None, cand_norm, tgt_norm)
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
             continue
-        seg = next(si for si in range(len(scores)) if edges[si] <= j1 < edges[si + 1])
+        # insert-at-end opcodes have j1 == len(tgt_norm): clamp into range
+        jj = min(j1, len(tgt_norm) - 1)
+        seg = next((si for si in range(len(scores))
+                    if edges[si] <= jj < edges[si + 1]), len(scores) - 1)
         scores[seg] += max(i2 - i1, j2 - j1)
     return scores
 
