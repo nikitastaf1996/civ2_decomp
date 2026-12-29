@@ -38,3 +38,23 @@
 {"bin": "civ2", "func": "func_80035314", "error": "NameError(\"name 'hashlib' is not defined\")"}
 {"bin": "civ2", "func": "func_800A2444", "error": "NameError(\"name 'hashlib' is not defined\")"}
 {"bin": "civ2", "func": "func_800A392C", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800D9C18", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_80085784", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800A8718", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800987D8", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_80016AF4", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_80042554", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800947A4", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800C7B74", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800B8F0C", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800A7EDC", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800897F4", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800C67FC", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800964C8", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800DA388", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_80092A2C", "skipped": "no-declared-vars", "baseline_tm": 19, "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_80095F14", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_8007199C", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_8007D464", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800B24F4", "error": "NameError(\"name 'hashlib' is not defined\")"}
+{"bin": "civ2", "func": "func_800E032C", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
