@@ -15,9 +15,15 @@ a remap surrogate:
     inequality factor;
   * min-fill variable elimination gives the surrogate-global optimum
     (exact for the surrogate; bag sizes are the triage tw_var);
-  * the assignment is applied to the source and verified by a real
-    tm_score compile; rounds iterate (recompile/re-attribute) while
-    the true score strictly improves -- never returns worse than start.
+  * candidate assignments (VE optimum, incumbent, single-var
+    deviations in surrogate-cost order within a slack budget) are
+    applied and verified by real tm_score compiles; the best true
+    improvement is adopted and rounds iterate (recompile/re-
+    attribute) while it strictly improves -- never returns worse
+    than start.  (Argmin-only acceptance was tried first: the
+    surrogate optimum verified worse than the incumbent on
+    func_8002C32C, 13 vs 7 -- allocation side effects the remap
+    model cannot see.)
 
 Caveats: the surrogate ignores replace-block insns (constant) and
 stack pins (domain is the 9 $s-regs; vars without $s attribution in
@@ -121,10 +127,25 @@ def _norm_reg(r):
 
 
 def _remap_token(tok, repl):
-    # norm tokens carry reg names without '$' (A.norm strips it)
-    for cr, nr in repl.items():
-        tok = re.sub(rf"\b{re.escape(cr)}\b", nr, tok)
+    # norm tokens carry reg names without '$' (A.norm strips it);
+    # placeholder pass so swaps (s1->s2, t0->s1) cannot double-apply
+    for i, (cr, nr) in enumerate(repl.items()):
+        tok = re.sub(rf"\b{re.escape(cr)}\b", f"\x00{i}\x00", tok)
+    for i, (cr, nr) in enumerate(repl.items()):
+        tok = tok.replace(f"\x00{i}\x00", nr)
     return tok
+
+
+def _token_regs(tok):
+    """All AP.REGS names in a norm token (incl. paren base), unfiltered:
+    attribution must see $t-regs too (call-result temps live there)."""
+    toks = tok.split(" ")
+    regs = {t for t in toks[1:] if t in AP.REGS}
+    for t in toks[1:]:
+        m = AP.PAREN_RE.search(t)
+        if m and m.group(1) in AP.REGS:
+            regs.add(m.group(1))
+    return regs
 
 
 def pair_factors(pairs, cand_norm, tgt_norm, reg2var, dp_vars, domains):
@@ -138,10 +159,9 @@ def pair_factors(pairs, cand_norm, tgt_norm, reg2var, dp_vars, domains):
         ctok, ttok = cand_norm[ci], tgt_norm[ti]
         attrs = []          # (var, cand_reg) with cand_reg in SREGS
         seen = set()
-        _u, _d = SS._norm_reg_uses(cand_norm, ci)
-        for reg in sorted(_u | _d):
+        for reg in sorted(_token_regs(ctok)):
             var = reg2var.get(reg)
-            if var in dp_vars and reg in AP.SREGS and var not in seen:
+            if var in dp_vars and var not in seen:
                 seen.add(var)
                 attrs.append((var, reg))
         scope = tuple(sorted(v for v, _ in attrs))
@@ -170,8 +190,7 @@ def interference_factors(cand_norm, reg2var, dp_vars):
     reg2var_n = {_norm_reg(k): v for k, v in reg2var.items()}
     hits = collections.defaultdict(list)
     for i in range(len(cand_norm)):
-        uses, defs = SS._norm_reg_uses(cand_norm, i)
-        for r in uses | defs:
+        for r in _token_regs(cand_norm[i]):
             v = reg2var_n.get(_norm_reg(r))
             if v in dp_vars:
                 hits[v].append(i)
@@ -190,9 +209,47 @@ def interference_factors(cand_norm, reg2var, dp_vars):
     return factors
 
 
+def _factor_cost(factors, assign):
+    return sum(t[tuple(assign[u] for u in sc)] for sc, t in factors)
+
+
+def ranked_candidates(variables, domains, factors, argmin, incumbent,
+                      budget=14, slack=3):
+    """Surrogate-ranked candidates: VE optimum, incumbent pins, then
+    single-var deviations from the optimum in surrogate-cost order
+    while within slack of the optimum cost."""
+    out = [dict(argmin)]
+    seen = {tuple(argmin[v] for v in variables)}
+    inc = {v: incumbent.get(v, argmin[v]) for v in variables}
+    k = tuple(inc[v] for v in variables)
+    if k not in seen:
+        out.append(inc)
+        seen.add(k)
+    if budget <= len(out):
+        return out[:budget]
+    base = _factor_cost(factors, argmin)
+    devs = []
+    for v in variables:
+        for r in domains[v]:
+            if r == argmin[v]:
+                continue
+            a = dict(argmin)
+            a[v] = r
+            devs.append((_factor_cost(factors, a), a))
+    devs.sort(key=lambda x: x[0])
+    for c, a in devs:
+        if c > base + slack or len(out) >= budget:
+            break
+        k = tuple(a[v] for v in variables)
+        if k not in seen:
+            out.append(a)
+            seen.add(k)
+    return out
+
+
 # ------------------------------------------------------------------ per func
 
-def run(func, binary, src, opt, rounds=3):
+def run(func, binary, src, opt, rounds=3, cand_budget=14):
     twords, tlines = AP.target_words_lines(binary, func)
     tgt = A.target_listing(binary, func)
     tgt_norm = [A.norm(t) for _w, t in tgt]
@@ -244,26 +301,40 @@ def run(func, binary, src, opt, rounds=3):
         if not variables:
             log.append(f"round{rnd}: no attributed vars "
                        f"(pairs={len(pairs)} reg2var={len(reg2var)} "
-                       f"dp_vars={len(dp_vars_all)} asm={len(asm)})")
+                       f"dp_vars={len(dp_vars_all)} asm={len(asm)} "
+                       f"reg2var_map={dict(list(reg2var.items())[:6])})")
             break
         sub_domains = {v: DOM for v in variables}
         factors = pfactors + [f for f in ifactors
                               if f[0][0] in used and f[0][1] in used]
-        _cost, assign = variable_elimination(variables, sub_domains, factors)
-        changed = {v: r for v, r in assign.items()
-                   if SEG.pin_map(cur_src).get(v) != r}
-        trial = SEG.apply_assignment(cur_src, assign)
-        if trial == cur_src:
-            log.append(f"round{rnd}: surrogate optimum = incumbent")
-            break
-        t = tm_of(trial)
+        ve_cost, assign = variable_elimination(variables, sub_domains, factors)
+        inv_r2v = {}
+        for r, v in reg2var.items():
+            if v in used and _norm_reg(r) in AP.SREGS:
+                inv_r2v.setdefault(v, _norm_reg(r))
+        cur_pins = SEG.pin_map(cur_src)
+        incumbent = {v: cur_pins.get(v) or inv_r2v.get(v) or assign[v]
+                     for v in variables}
+        cands = ranked_candidates(variables, sub_domains, factors, assign,
+                                  incumbent, cand_budget)
+        best_t, best_cand_src = None, None
+        tried = []
+        for cand_assign in cands:
+            trial = SEG.apply_assignment(cur_src, cand_assign)
+            if trial == cur_src:
+                continue
+            t = tm_of(trial)
+            tried.append(t)
+            if t is not None and (best_t is None or t < best_t):
+                best_t, best_cand_src = t, trial
         log.append(f"round{rnd}: vars={len(variables)} "
                    f"interference={len(factors) - len(pfactors)} "
-                   f"changed={len(changed)} surrogate_const={const} "
+                   f"surrogate_min={ve_cost}+const{const} "
                    f"pairs={len(pairs)} reg2var={len(reg2var)} "
-                   f"trial_tm={t} (cur {cur_tm})")
-        if t is not None and t < cur_tm:
-            cur_src, cur_tm = trial, t
+                   f"cands_tried={len(tried)} best_trial_tm={best_t} "
+                   f"(cur {cur_tm})")
+        if best_t is not None and best_t < cur_tm:
+            cur_src, cur_tm = best_cand_src, best_t
         else:
             break
     res = {"start": start_tm, "best": cur_tm, "evals": evals[0],
@@ -290,6 +361,7 @@ def main(argv=None):
     ap.add_argument("--opt", default="auto",
                     help="'-O1 -G8', '-O2 -G8' or auto (lower starting tm)")
     ap.add_argument("--rounds", type=int, default=3)
+    ap.add_argument("--cand-budget", type=int, default=14)
     ap.add_argument("--outdir", default="junction_out")
     args = ap.parse_args(argv)
     os.makedirs(args.outdir, exist_ok=True)
@@ -312,10 +384,10 @@ def main(argv=None):
             if best is None:
                 print(json.dumps({"func": func, "error": "uncompilable"}))
                 continue
-            _f, res = run(func, binary, src, best[1], args.rounds)
+            _f, res = run(func, binary, src, best[1], args.rounds, args.cand_budget)
             res["opt"] = best[1]
         else:
-            _f, res = run(func, binary, src, opt, args.rounds)
+            _f, res = run(func, binary, src, opt, args.rounds, args.cand_budget)
             res["opt"] = opt
         out = None
         if res.get("best_src"):
