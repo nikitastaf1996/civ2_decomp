@@ -3,3 +3,6 @@ disks/
 bin/
 *.pyc
 __pycache__/
+
+# bulky caches: local only (history rewrite to purge old blobs after swarm)
+docs/kb_compile_cache.pkl

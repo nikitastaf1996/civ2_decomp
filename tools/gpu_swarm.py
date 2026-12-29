@@ -677,9 +677,13 @@ def process_one(binary, func, args, priors):
     vlog = os.path.join(args.out, "verify_log.jsonl")
 
     def log_eval(opt_used, tm_v, pscore, cand_src):
+        # compact row (full src here blew verify_log past 54 MB): hash + pins
+        # only; full sources are kept solely for improvers (verify_improved).
         with open(vlog, "a") as f:
             f.write(json.dumps({"bin": binary, "func": func, "opt": opt_used,
-                                "tm": tm_v, "pred": pscore, "src": cand_src}) + "\n")
+                                "tm": tm_v, "pred": pscore,
+                                "pins": cand_src.count("__asm__"),
+                                "sha": hashlib.sha256(cand_src.encode()).hexdigest()[:16]}) + "\n")
 
     def try_verify(cands, use_filter):
         nonlocal verified_best, verified_src, verified_opt, evals
@@ -737,10 +741,12 @@ def process_one(binary, func, args, priors):
         os.makedirs(bestdir, exist_ok=True)
         open(os.path.join(bestdir, f"{func}.gpu.c"), "w").write(verified_src)
         rec["improved_opt"] = verified_opt
-    # log every verified (source, score) pair -> future learned surrogate
-    dataset = os.path.join(args.out, "verify_log.jsonl")
-    with open(dataset, "a") as f:
-        f.write(json.dumps({**rec, "src": verified_src}) + "\n")
+    # full sources only for improvers/exacts (rare) -> verify_improved.jsonl;
+    # the per-candidate compact log above is the surrogate training set.
+    if verified_src is not None:
+        dataset = os.path.join(args.out, "verify_improved.jsonl")
+        with open(dataset, "a") as f:
+            f.write(json.dumps({**rec, "src": verified_src}) + "\n")
     return rec
 
 
