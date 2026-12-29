@@ -29,7 +29,7 @@ Acceptance is always AP.tm_score / try_match.
 
 Usage:
   python3 tools/gpu_swarm.py [--bin civ2|slus|both] [--limit N]
-      [--funcs f1 f2 ...] [--pop 8192] [--gens 60] [--topk 16]
+      [--funcs f1 f2 ...] [--pop 16384] [--gens 30] [--topk 48]
       [--out gpu_out] [--pack]
 Resume-safe: functions already in <out>/progress.jsonl are skipped.
 """
@@ -38,6 +38,7 @@ import collections
 import difflib
 import hashlib
 import json
+import multiprocessing as mp
 import os
 import random
 import re
@@ -279,23 +280,27 @@ class Scorer:
 
     def __init__(self, enc, price_terms=None):
         self.enc = enc
-        t = lambda x: torch.tensor(x, device=DEVICE, dtype=torch.long)  # noqa: E731
-        self.base_op = t(enc["base_op"])
-        self.tgt_op = t(enc["tgt_op"])
+        # Value tensors are int32 (halves scorer memory traffic vs int64;
+        # every id/count here is far inside int32 range).  Pure *index*
+        # tensors (slot_var/val_var/val_kind) stay long for gather.
+        ti = lambda x: torch.tensor(x, device=DEVICE, dtype=torch.int32)  # noqa: E731
+        tl = lambda x: torch.tensor(x, device=DEVICE, dtype=torch.long)  # noqa: E731
+        self.base_op = ti(enc["base_op"])
+        self.tgt_op = ti(enc["tgt_op"])
         self.aligned = torch.tensor(enc["aligned"], device=DEVICE, dtype=torch.bool)
-        self.base_reg = t(enc["base_reg"])                    # (n,S)
-        self.tgt_reg = t(enc["tgt_reg"])
+        self.base_reg = ti(enc["base_reg"])                    # (n,S)
+        self.tgt_reg = ti(enc["tgt_reg"])
         self.tgt_ok = torch.tensor(enc["tgt_reg_ok"], device=DEVICE, dtype=torch.bool)
-        self.slot_var = t(enc["slot_var"])                    # (n,S), V=sentinel
-        self.val_var = t(enc["val_var"])
-        self.val_kind = t(enc["val_kind"])
+        self.slot_var = tl(enc["slot_var"])                    # (n,S), V=sentinel
+        self.val_var = tl(enc["val_var"])
+        self.val_kind = tl(enc["val_kind"])
         self.const = enc["imm_const"] + enc["unaligned_const"]
         # pin code -> unified reg id (code 0 / sentinel V -> PAD)
-        self.pin2reg = torch.full((10,), enc["PAD"], device=DEVICE, dtype=torch.long)
+        self.pin2reg = torch.full((10,), enc["PAD"], device=DEVICE, dtype=torch.int32)
         for code, r in enumerate(SREGS, start=1):
             self.pin2reg[code] = enc["REGIDS"][r]
         # typeop table (7,3): [typecode][kind] -> op id; kind0 = baseline marker -1
-        top = torch.full((7, 3), -1, device=DEVICE, dtype=torch.long)
+        top = torch.full((7, 3), -1, device=DEVICE, dtype=torch.int32)
         for code, ty in enumerate(TYPES, start=1):
             top[code][1] = enc["OPIDS"][TYPEOP_LOAD[ty]]
             top[code][2] = enc["OPIDS"][TYPEOP_STORE[ty]]
@@ -312,17 +317,17 @@ class Scorer:
         P, V = pins.shape
         PAD = self.enc["PAD"]
         # --- registers: pin code of the var owning each slot
-        pinreg_var = torch.full((P, V + 1), PAD, device=DEVICE, dtype=torch.long)
+        pinreg_var = torch.full((P, V + 1), PAD, device=DEVICE, dtype=torch.int32)
         pinreg_var[:, :V] = self.pin2reg[pins]
         pred_reg = pinreg_var[:, self.slot_var]               # (P,n,S)
         pred_reg = torch.where(pred_reg != PAD, pred_reg, self.base_reg.unsqueeze(0))
         reg_miss = ((pred_reg != self.tgt_reg.unsqueeze(0)) & self.tgt_ok.unsqueeze(0))
         reg_miss = reg_miss.sum(dim=(1, 2))
         # --- opcodes: type of the value var at load/store sites
-        type_var = torch.zeros((P, V + 1), device=DEVICE, dtype=torch.long)
+        type_var = torch.zeros((P, V + 1), device=DEVICE, dtype=torch.int32)
         type_var[:, :V] = types
         tcode = type_var[:, self.val_var]                     # (P,n)
-        mapped = self.typeop[tcode, self.val_kind.unsqueeze(0).expand(P, -1)]
+        mapped = self.typeop[tcode.long(), self.val_kind.unsqueeze(0).expand(P, -1)]
         pred_op = torch.where(mapped >= 0, mapped, self.base_op.unsqueeze(0))
         op_miss = ((pred_op != self.tgt_op.unsqueeze(0)) & self.aligned.unsqueeze(0)).sum(dim=1)
         out = reg_miss + op_miss + self.const
@@ -428,7 +433,7 @@ def mutate(rng, pins, types, pin_dom_t, type_dom_t):
     return pins, types
 
 
-def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
+def gpu_search(scorer, vars_, enc, coll_pairs, pop=16384, gens=30, seed=0):
     V = len(vars_)
     pin_dom, type_dom = domains_for(vars_, enc)
     rng = random.Random(seed)
@@ -453,15 +458,17 @@ def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
     best_score = None
     for gen in range(gens):
         sc = scorer.score(pins, types, coll_t)
-        srt = torch.argsort(sc)
-        elites = srt[:max(16, pop // 32)]
-        b = int(sc[srt[0]].item())
+        vals = sc.tolist()                       # one sync for all scores
+        elites = torch.argsort(sc)[:max(16, pop // 32)]
+        elite_idx = elites.tolist()              # one batched sync for indices
+        b = vals[elite_idx[0]]
         if best_score is None or b < best_score:
             best_score = b
-        for ei in elites[:32].tolist():
-            gp = pins[ei].cpu().numpy()
-            gt = types[ei].cpu().numpy()
-            hall[(gp.tobytes(), gt.tobytes())] = (int(sc[ei].item()), gp, gt)
+        ep = pins[elites].cpu().numpy()          # one batched copy, not 32
+        et = types[elites].cpu().numpy()
+        for j, ei in enumerate(elite_idx[:32]):
+            gp, gt = ep[j], et[j]
+            hall[(gp.tobytes(), gt.tobytes())] = (vals[ei], gp, gt)
         if best_score == scorer.const:      # predicted-perfect floor reached
             break
         elite_pins = pins[elites].clone()
@@ -475,40 +482,52 @@ def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
         mutate(rng, cp, ct, pin_dom_t, type_dom_t)
         pins = torch.cat([elite_pins, cp])
         types = torch.cat([elite_types, ct])
-    # batched coordinate polish from the hall-of-fame best
+    # Batched steepest-descent polish from the hall-of-fame best: score ALL
+    # single-mutation neighbours in one call per step (host-side shadow
+    # genomes, one sync per step) instead of per-var tiny batches with a
+    # sync per trial.  Stops at a true single-mutation local optimum.
     arch = sorted(hall.values(), key=lambda x: x[0])
     if arch:
-        bp = torch.tensor(arch[0][1], device=DEVICE, dtype=torch.long).unsqueeze(0)
-        bt = torch.tensor(arch[0][2], device=DEVICE, dtype=torch.long).unsqueeze(0)
-        bs = int(scorer.score(bp, bt, coll_t).item())
-        for _round in range(3):
-            improved = False
-            for vi in range(V):
-                trials_p, trials_t = [], []
-                for code in pin_dom[vi]:
-                    if code == int(bp[0, vi]):
-                        continue
-                    g = bp.clone(); g[0, vi] = code
-                    trials_p.append(g); trials_t.append(bt.clone())
-                for code in type_dom[vi]:
-                    if code == int(bt[0, vi]):
-                        continue
-                    g = bt.clone(); g[0, vi] = code
-                    trials_p.append(bp.clone()); trials_t.append(g)
-                if not trials_p:
-                    continue
-                TP = torch.cat(trials_p); TT = torch.cat(trials_t)
-                TS = scorer.score(TP, TT, coll_t)
-                bi = int(torch.argmin(TS).item())
-                if int(TS[bi].item()) < bs:
-                    bs = int(TS[bi].item())
-                    bp, bt = TP[bi:bi + 1].clone(), TT[bi:bi + 1].clone()
-                    improved = True
-            key = (bp.cpu().numpy().tobytes(), bt.cpu().numpy().tobytes())
-            hall[key] = (bs, bp.cpu().numpy()[0], bt.cpu().numpy()[0])
-            if not improved or bs == scorer.const:
+        bp_h = arch[0][1].astype(int).copy()
+        bt_h = arch[0][2].astype(int).copy()
+
+        def _score_host(pn, tn):
+            tp = torch.tensor(pn, device=DEVICE, dtype=torch.long)
+            tt = torch.tensor(tn, device=DEVICE, dtype=torch.long)
+            return scorer.score(tp, tt, coll_t).tolist()
+
+        bs = _score_host([bp_h.tolist()], [bt_h.tolist()])[0]
+        hall[(bp_h.tobytes(), bt_h.tobytes())] = (bs, bp_h.copy(), bt_h.copy())
+        for _step in range(32):
+            if bs == scorer.const:
                 break
-    arch = sorted(hall.values(), key=lambda x: x[0])
+            Pn, Tn, spec = [], [], []
+            base_p, base_t = bp_h.tolist(), bt_h.tolist()
+            for vi in range(V):
+                for code in pin_dom[vi]:
+                    if code == base_p[vi]:
+                        continue
+                    g = list(base_p); g[vi] = code
+                    Pn.append(g); Tn.append(list(base_t)); spec.append((0, vi, code))
+                for code in type_dom[vi]:
+                    if code == base_t[vi]:
+                        continue
+                    g = list(base_t); g[vi] = code
+                    Pn.append(list(base_p)); Tn.append(g); spec.append((1, vi, code))
+            if not Pn:
+                break
+            TS = _score_host(Pn, Tn)
+            bi = min(range(len(TS)), key=TS.__getitem__)
+            if TS[bi] >= bs:
+                break
+            kind, vi, code = spec[bi]
+            if kind == 0:
+                bp_h[vi] = code
+            else:
+                bt_h[vi] = code
+            bs = TS[bi]
+            hall[(bp_h.tobytes(), bt_h.tobytes())] = (bs, bp_h.copy(), bt_h.copy())
+        arch = sorted(hall.values(), key=lambda x: x[0])
     return arch, best_score
 
 
@@ -603,7 +622,9 @@ def bank_and_splice(binary, func, draft_src, opt, outdir):
 
 # ------------------------------------------------------------------- per func
 
-def process_one(binary, func, args, priors):
+def stage_a(binary, func, args, priors):
+    """CPU baseline + encode + GPU search.  Returns a finish-rec for skips,
+    or a state dict ("_state" key) for stage_b (verify)."""
     t0 = time.time()
     src, origin = find_draft(binary, func)
     if src is None:
@@ -618,10 +639,12 @@ def process_one(binary, func, args, priors):
         if o not in cand_opts:
             cand_opts.append(o)
     best_opt, baseline_tm = None, None
+    _tb = time.time()
     for o in cand_opts:
         s = AP.tm_score(binary, base_path, o, func, twords, tlines)
         if s is not None and (baseline_tm is None or s < baseline_tm):
             best_opt, baseline_tm = o, s
+    t_base = round(time.time() - _tb, 2)
     if baseline_tm is None:
         return {"bin": binary, "func": func, "skipped": "baseline-uncompilable",
                 "origin": origin}
@@ -651,8 +674,10 @@ def process_one(binary, func, args, priors):
     scorer = Scorer(enc, build_price_terms(src, vars_, kappa_T))
     coll = live_overlap_pairs(src, [v for v, _t in vars_])
     seed = int.from_bytes(hashlib.sha256(func.encode()).digest()[:4], "little")
+    _te = time.time()
     arch, pred_best = gpu_search(scorer, vars_, enc, coll,
                                  pop=args.pop, gens=args.gens, seed=seed)
+    t_es = round(time.time() - _te, 2)
     # profile filter state (never applied if the incumbent itself violates)
     filter_on = False
     try:
@@ -662,8 +687,6 @@ def process_one(binary, func, args, priors):
             src, func, binary, kappa_T)
     except Exception:
         filter_on = False
-    verified_best, verified_src, verified_opt = baseline_tm, None, best_opt
-    evals = 0
     # materialise a diverse candidate set (predicted-best clones are useless)
     cand_list, seen_src = [], set()
     _base_pinmap = SEG.pin_map(src)
@@ -674,6 +697,69 @@ def process_one(binary, func, args, priors):
             continue
         seen_src.add(cand_src)
         cand_list.append((pscore, cand_src))
+    # ---- stage A done: hand off to (pipelined) stage B verify ----
+    return {"_state": True, "binary": binary, "func": func, "origin": origin,
+            "src": src, "vars_": vars_, "twords": twords, "tlines": tlines,
+            "best_opt": best_opt, "baseline_tm": baseline_tm,
+            "cand_list": cand_list, "filter_on": filter_on, "kappa_T": kappa_T,
+            "pred_best": pred_best, "scorer_const": scorer.const,
+            "t0": t0, "t_base": t_base, "t_es": t_es}
+
+
+def _sha16(src):
+    return hashlib.sha256(src.encode()).hexdigest()[:16]
+
+
+def _verify_job(job):
+    """One candidate compile (pool worker; CPU-only, never touches CUDA)."""
+    binary, func, cand_src, opt, twords, tlines = job
+    try:
+        p = write_tmp(cand_src)
+        return AP.tm_score(binary, p, opt, func, twords, tlines)
+    except Exception:
+        return None
+
+
+def _pick_eval_cands(state):
+    """Profile-filter (host-side, cheap); fall back to unfiltered top-8 if
+    the filter rejects everything (textual liveness can false-reject)."""
+    cands = state["cand_list"]
+    if not state["filter_on"]:
+        return list(cands)
+    kept = []
+    for pscore, cand_src in cands:
+        try:
+            if SS.profile_reject(cand_src, state["func"], state["binary"],
+                                 state["kappa_T"]):
+                continue
+        except Exception:
+            pass
+        kept.append((pscore, cand_src))
+    return kept if kept else list(cands[:8])
+
+
+def stage_b_submit(state, pool):
+    """Submit phase-1 verifies (best_opt) to the pool; returns a pending
+    handle the main thread can collect after the next function's stage A."""
+    eval_cands = _pick_eval_cands(state)
+    jobs = [(state["binary"], state["func"], cand_src, state["best_opt"],
+             state["twords"], state["tlines"]) for _ps, cand_src in eval_cands]
+    async_res = None
+    if pool is not None and jobs:
+        try:
+            async_res = pool.map_async(_verify_job, jobs, chunksize=1)
+        except Exception:
+            async_res = None          # pool broke: collect() runs serially
+    return {"eval_cands": eval_cands, "jobs": jobs, "async": async_res,
+            "t_submit": time.time()}
+
+
+def stage_b_collect(state, pend, pool, args):
+    """Collect phase-1 results, run fallback opts for improvers (phase 2,
+    parallel), then assemble the progress record exactly as before."""
+    binary, func = state["binary"], state["func"]
+    best_opt = state["best_opt"]
+    baseline_tm = state["baseline_tm"]
     vlog = os.path.join(args.out, "verify_log.jsonl")
 
     def log_eval(opt_used, tm_v, pscore, cand_src):
@@ -683,49 +769,55 @@ def process_one(binary, func, args, priors):
             f.write(json.dumps({"bin": binary, "func": func, "opt": opt_used,
                                 "tm": tm_v, "pred": pscore,
                                 "pins": cand_src.count("__asm__"),
-                                "sha": hashlib.sha256(cand_src.encode()).hexdigest()[:16]}) + "\n")
+                                "sha": _sha16(cand_src)}) + "\n")
 
-    def try_verify(cands, use_filter):
-        nonlocal verified_best, verified_src, verified_opt, evals
-        for pscore, cand_src in cands:
-            if verified_best == 0:
-                break
-            if use_filter and filter_on:
-                try:
-                    if SS.profile_reject(cand_src, func, binary, kappa_T):
-                        continue
-                except Exception:
-                    pass
-            p = write_tmp(cand_src)
-            s = AP.tm_score(binary, p, best_opt, func, twords, tlines)
-            evals += 1
-            log_eval(best_opt, s, pscore, cand_src)
-            if s is not None and s < verified_best:
-                verified_best, verified_src, verified_opt = s, cand_src, best_opt
-                if s == 0:
-                    break
-                for o in OPT_FALLBACKS:
-                    if o == best_opt:
-                        continue
-                    s2 = AP.tm_score(binary, p, o, func, twords, tlines)
-                    evals += 1
-                    log_eval(o, s2, pscore, cand_src)
-                    if s2 is not None and s2 < verified_best:
-                        verified_best, verified_opt = s2, o
-                        if s2 == 0:
-                            break
-
-    try_verify(cand_list, use_filter=True)
-    if evals == 0 and cand_list:
-        # everything was profile-filtered (textual liveness can false-reject):
-        # verify the best few anyway rather than scoring nothing.
-        try_verify(cand_list[:8], use_filter=False)
-    rec = {"bin": binary, "func": func, "origin": origin, "opt": best_opt,
-           "baseline_tm": baseline_tm, "pred_best": pred_best,
+    eval_cands = pend["eval_cands"]
+    if pend["async"] is not None:
+        results1 = pend["async"].get()
+    else:
+        results1 = [_verify_job(j) for j in pend["jobs"]]
+    verified_best, verified_src, verified_opt = baseline_tm, None, best_opt
+    evals = 0
+    improvers = []
+    for (pscore, cand_src), s in zip(eval_cands, results1):
+        evals += 1
+        log_eval(best_opt, s, pscore, cand_src)
+        if s is not None and s < verified_best:
+            verified_best, verified_src, verified_opt = s, cand_src, best_opt
+        if s is not None and s < baseline_tm:
+            improvers.append((pscore, cand_src))
+    # Fallback opts for every candidate that beat the baseline at best_opt
+    # (a superset of the old sequential rule; identical sources are already
+    # deduped in cand_list, so no candidate is ever compiled twice).
+    if verified_best > 0 and improvers:
+        opts2 = [o for o in OPT_FALLBACKS if o != best_opt]
+        jobs2 = [(binary, func, cs, o, state["twords"], state["tlines"])
+                 for _ps, cs in improvers for o in opts2]
+        if pool is not None and jobs2:
+            try:
+                res2 = pool.map(_verify_job, jobs2, chunksize=1)
+            except Exception:
+                res2 = [_verify_job(j) for j in jobs2]
+        else:
+            res2 = [_verify_job(j) for j in jobs2]
+        idx = 0
+        for pscore, cand_src in improvers:
+            for o in opts2:
+                s2 = res2[idx]
+                idx += 1
+                evals += 1
+                log_eval(o, s2, pscore, cand_src)
+                if s2 is not None and s2 < verified_best:
+                    verified_best, verified_src, verified_opt = s2, cand_src, o
+    kappa_T = state["kappa_T"]
+    rec = {"bin": binary, "func": func, "origin": state["origin"], "opt": best_opt,
+           "baseline_tm": baseline_tm, "pred_best": state["pred_best"],
            "verified_best": verified_best, "cpu_evals": evals,
-           "pred_const_floor": scorer.const, "vars": len(vars_),
+           "pred_const_floor": state["scorer_const"], "vars": len(state["vars_"]),
            "kappa_sum": (sum(kappa_T) if kappa_T else None),
-           "secs": round(time.time() - t0, 1)}
+           "t_base": state["t_base"], "t_es": state["t_es"],
+           "t_verify": round(time.time() - pend["t_submit"], 1),
+           "secs": round(time.time() - state["t0"], 1)}
     if verified_best == 0 and verified_src is not None:
         rec["exact_opt"] = verified_opt
         bestdir = os.path.join(args.out, "best")
@@ -750,6 +842,14 @@ def process_one(binary, func, args, priors):
     return rec
 
 
+def process_one(binary, func, args, priors, pool=None):
+    """Serial convenience wrapper (stage A + B); main() pipelines instead."""
+    st = stage_a(binary, func, args, priors)
+    if "_state" not in st:
+        return st
+    return stage_b_collect(st, stage_b_submit(st, pool), pool, args)
+
+
 # ------------------------------------------------------------------------- main
 
 def main():
@@ -758,14 +858,16 @@ def main():
                     choices=["civ2", "slus", "both"])
     ap.add_argument("--funcs", nargs="*", default=None)
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--pop", type=int, default=8192)
-    ap.add_argument("--gens", type=int, default=60)
+    ap.add_argument("--pop", type=int, default=16384)
+    ap.add_argument("--gens", type=int, default=30)
     ap.add_argument("--topk", type=int, default=48)
     ap.add_argument("--out", default=os.path.join(ROOT, "gpu_out"))
     ap.add_argument("--force", action="store_true",
                     help="reprocess functions already in progress.jsonl")
     ap.add_argument("--pack", action="store_true",
                     help="after running, zip the hand-back bundle")
+    ap.add_argument("--no-pool", action="store_true",
+                    help="serial stage-B verify (no multiprocessing pool)")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     logp = os.path.join(args.out, "progress.jsonl")
@@ -802,26 +904,68 @@ def main():
     log(f"device={DEVICE} tasks={len(tasks)} out={args.out}")
     t0 = time.time()
     n_exact = n_imp = 0
-    with open(logp, "a") as lf:
+    # Stage-B verify pool: fork workers run the CPU compiles for func N
+    # while the main thread runs GPU stage A for func N+1 (depth-1 pipeline).
+    nw = int(os.environ.get("CIV2_VERIFY_WORKERS", "0")) or min(4, os.cpu_count() or 1)
+    pool = None
+    if nw >= 2 and not args.no_pool:
+        try:
+            pool = mp.get_context("fork").Pool(nw)
+            log(f"verify pool: {nw} fork workers (pipelined stage-B)")
+        except Exception as e:
+            pool = None
+            log(f"verify pool unavailable ({e!r}); serial stage-B")
+    pending = [None]        # (i, binary, func, state, pend)
+    lf = open(logp, "a")
+
+    def write_rec(i, binary, func, rec):
+        nonlocal n_exact, n_imp
+        lf.write(json.dumps(rec) + "\n")
+        lf.flush()
+        if rec.get("verified_best") == 0:
+            n_exact += 1
+        elif (rec.get("verified_best") is not None
+              and rec.get("baseline_tm") is not None
+              and rec["verified_best"] < rec["baseline_tm"]):
+            n_imp += 1
+        log(f"[{i + 1}/{len(tasks)}] {func} ({binary}) "
+            f"tm {rec.get('baseline_tm')}->{rec.get('verified_best')} "
+            f"pred={rec.get('pred_best')} evals={rec.get('cpu_evals')} "
+            f"tB={rec.get('t_base')} tE={rec.get('t_es')} tV={rec.get('t_verify')} "
+            f"splice={rec.get('splice', '')} ({time.time() - t0:.0f}s elapsed)")
+
+    def flush_pending():
+        if pending[0] is not None:
+            i, b, f, st, pd = pending[0]
+            pending[0] = None
+            try:
+                rec = stage_b_collect(st, pd, pool, args)
+            except Exception as e:
+                rec = {"bin": b, "func": f, "error": repr(e)}
+            write_rec(i, b, f, rec)
+
+    try:
         for i, (binary, func) in enumerate(tasks):
             try:
-                rec = process_one(binary, func, args, priors)
+                st = stage_a(binary, func, args, priors)
             except Exception as e:
-                rec = {"bin": binary, "func": func, "error": repr(e)}
-            lf.write(json.dumps(rec) + "\n")
-            lf.flush()
-            if rec.get("verified_best") == 0:
-                n_exact += 1
-            elif (rec.get("verified_best") is not None
-                  and rec.get("baseline_tm") is not None
-                  and rec["verified_best"] < rec["baseline_tm"]):
-                n_imp += 1
-            log(f"[{i + 1}/{len(tasks)}] {func} ({binary}) "
-                f"tm {rec.get('baseline_tm')}->{rec.get('verified_best')} "
-                f"pred={rec.get('pred_best')} evals={rec.get('cpu_evals')} "
-                f"splice={rec.get('splice', '')} ({time.time() - t0:.0f}s elapsed)")
-            if args.pack and i == len(tasks) - 1:
-                pack(args.out)
+                flush_pending()
+                write_rec(i, binary, func,
+                          {"bin": binary, "func": func, "error": repr(e)})
+                continue
+            flush_pending()
+            if "_state" in st:
+                pending[0] = (i, binary, func, st, stage_b_submit(st, pool))
+            else:
+                write_rec(i, binary, func, st)
+        flush_pending()
+    finally:
+        lf.close()
+        if pool is not None:
+            pool.close()
+            pool.join()
+    if args.pack:
+        pack(args.out)
     log(f"DONE exacts={n_exact} improved={n_imp} elapsed={time.time() - t0:.0f}s")
 
 

@@ -148,3 +148,35 @@ memo §5 pebble profile. What ATG adds over §5:
    "alphabet" is registers, not field elements. The honest claim is a
    shared skeleton — *sharing across a cut has a price, local moves can't
    discount it* — not an equivalence.
+
+## 7. T4 perf revision (2026-12-29, side branch)
+
+Diagnosis: the T4 (Turing, CC 7.5, 16 GB / 320 GB/s, no BF16/TF32 tensor
+cores) is not the bottleneck — the scorer is gather/compare/sum over
+integers (bandwidth + launch + sync bound; tensor-core FLOPS irrelevant),
+and per function the phases ran strictly serially (CPU baseline -> GPU ES
+-> CPU verifies), leaving the GPU idle through every verify round.
+
+Changes in `tools/gpu_swarm.py`:
+- **Pipelined stage-B verify.** `stage_a` (baseline + encode + GPU search)
+  and stage-B (real-compiler verifies) are split; a fork pool
+  (`--no-pool` disables, `CIV2_VERIFY_WORKERS` overrides, cap 4) compiles
+  func N's candidates while the main thread runs stage A for func N+1
+  (depth-1 pipeline, rows still written in order). Phase 1 evaluates all
+  profile-surviving candidates at `best_opt` in parallel; phase 2 runs the
+  fallback opts for every candidate that beat the baseline (superset of
+  the old sequential rule). Identical sources are deduped before compile,
+  so nothing is compiled twice. Pool workers are CPU-only (never touch
+  CUDA); scratch dirs are per-call mkdtemp, so compiles are file-safe.
+- **Sync cuts.** ES loop: one `.tolist()` for scores + one batched elite
+  copy per generation (~66 syncs/gen -> ~3). Polish: host shadow genomes,
+  all single-mutation neighbours scored in ONE batched call per
+  steepest-descent step (1 sync/step, stops at a true local optimum).
+- **int32 scorer value tensors** (index tensors stay long): halves the
+  (P,n,S) intermediate traffic; all ids/counts are far inside int32.
+- **Phase timings** in every progress row: `t_base`, `t_es`, `t_verify`
+  (wall, submit->collect), keeping `secs` total.
+- **pop 16384 x gens 30** (was 8192x60): at similar wall time, more hall
+  diversity feeding the fixed top-48 verifies (Pebble 1: generation >>
+  selection). Notebook CONFIG updated to match; timings cell reports
+  medians so the phase split is measured, not assumed.
