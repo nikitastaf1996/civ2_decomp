@@ -118,3 +118,23 @@
 {"bin": "slus", "func": "func_8001BCC0", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 71, "pred_best": 67, "verified_best": 60, "cpu_evals": 16, "pred_const_floor": 37, "vars": 8, "secs": 4.0, "improved_opt": "-O1 -G8"}
 {"bin": "slus", "func": "func_80019118", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 81, "pred_best": 110, "verified_best": 81, "cpu_evals": 16, "pred_const_floor": 30, "vars": 17, "secs": 4.2}
 {"bin": "civ2", "func": "func_8006DF00", "skipped": "no-draft"}
+{"bin": "slus", "func": "func_8002B300", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 65, "pred_best": 33, "verified_best": 65, "cpu_evals": 12, "pred_const_floor": 16, "vars": 9, "secs": 3.5}
+{"bin": "slus", "func": "func_800207EC", "skipped": "no-declared-vars", "baseline_tm": 62, "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_80020D2C", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 83, "pred_best": 23, "verified_best": 69, "cpu_evals": 30, "pred_const_floor": 23, "vars": 7, "secs": 5.6, "improved_opt": "-O1 -G8"}
+{"bin": "slus", "func": "func_80020F40", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 83, "pred_best": 23, "verified_best": 78, "cpu_evals": 20, "pred_const_floor": 23, "vars": 7, "secs": 4.7, "improved_opt": "-O1 -G8"}
+{"bin": "slus", "func": "func_80027EC4", "skipped": "no-declared-vars", "baseline_tm": 62, "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_8002A87C", "skipped": "no-declared-vars", "baseline_tm": 62, "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_80019A24", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_800198A4", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 62, "pred_best": 10, "verified_best": 62, "cpu_evals": 2, "pred_const_floor": 8, "vars": 3, "secs": 1.3}
+{"bin": "slus", "func": "func_80020990", "skipped": "no-declared-vars", "baseline_tm": 54, "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_8002AA20", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 52, "pred_best": 5, "verified_best": 52, "cpu_evals": 0, "pred_const_floor": 3, "vars": 1, "secs": 0.9}
+{"bin": "civ2", "func": "func_800708C4", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_8007ED08", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_8001C860", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 94, "pred_best": 55, "verified_best": 86, "cpu_evals": 25, "pred_const_floor": 28, "vars": 9, "secs": 5.9, "improved_opt": "-O1 -G8"}
+{"bin": "slus", "func": "func_8001D5D8", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 94, "pred_best": 55, "verified_best": 86, "cpu_evals": 30, "pred_const_floor": 28, "vars": 9, "secs": 6.4, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_800962D0", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_800186E4", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 89, "pred_best": 49, "verified_best": 87, "cpu_evals": 20, "pred_const_floor": 27, "vars": 11, "secs": 4.7, "improved_opt": "-O2 -G8"}
+{"bin": "slus", "func": "func_8001A004", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 100, "pred_best": 57, "verified_best": 100, "cpu_evals": 15, "pred_const_floor": 38, "vars": 9, "secs": 4.4}
+{"bin": "slus", "func": "func_8001E8E8", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 72, "pred_best": 87, "verified_best": 72, "cpu_evals": 15, "pred_const_floor": 16, "vars": 12, "secs": 3.8}
+{"bin": "slus", "func": "func_8001AB34", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 102, "pred_best": 49, "verified_best": 93, "cpu_evals": 20, "pred_const_floor": 27, "vars": 11, "secs": 4.7, "improved_opt": "-O1 -G0"}
+{"bin": "slus", "func": "func_8001AEC4", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 107, "pred_best": 42, "verified_best": 94, "cpu_evals": 22, "pred_const_floor": 12, "vars": 11, "secs": 5.7, "improved_opt": "-O1 -G8"}
