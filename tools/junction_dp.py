@@ -123,7 +123,13 @@ def variable_elimination(variables, domains, factors):
 # ------------------------------------------------------------------- factors
 
 def _norm_reg(r):
-    return r.lstrip("$")
+    return str(r).lstrip("$")
+
+
+def _norm_pin_reg(r):
+    """pin_map value -> SREG name ('30'->'s8', 's8'->'s8', '$s1'->'s1')."""
+    r = _norm_reg(r)
+    return AP.NUM2NAME.get(r, r)
 
 
 def _remap_token(tok, repl):
@@ -293,6 +299,12 @@ def run(func, binary, src, opt, rounds=3, cand_budget=14):
         reg2var = (AP.reg2var_map(AP.first_def_events(asm, func),
                                   AP.draft_assignments(cur_src))
                    if asm else {})
+        # Pinned vars: the draft's own __asm__ pins are authoritative
+        # attribution (first-def matching misses them, e.g. func_80094544
+        # var_v0; it mapped only arg saves on func_800C67FC).
+        for v, r in SEG.pin_map(cur_src).items():
+            if v in dp_vars_all:
+                reg2var[_norm_pin_reg(r)] = v
         pairs = SEG.aligned_pairs(cand_norm, tgt_norm)
         pfactors, const, used = pair_factors(
             pairs, cand_norm, tgt_norm, reg2var, dp_vars_all, domains)
@@ -308,13 +320,9 @@ def run(func, binary, src, opt, rounds=3, cand_budget=14):
         factors = pfactors + [f for f in ifactors
                               if f[0][0] in used and f[0][1] in used]
         ve_cost, assign = variable_elimination(variables, sub_domains, factors)
-        inv_r2v = {}
-        for r, v in reg2var.items():
-            if v in used and _norm_reg(r) in AP.SREGS:
-                inv_r2v.setdefault(v, _norm_reg(r))
-        cur_pins = SEG.pin_map(cur_src)
-        incumbent = {v: cur_pins.get(v) or inv_r2v.get(v) or assign[v]
-                     for v in variables}
+        pm = SEG.pin_map(cur_src)
+        # Sparse incumbent: respect current pins; surrogate fills the rest.
+        incumbent = {v: _norm_pin_reg(pm[v]) for v in variables if v in pm}
         cands = ranked_candidates(variables, sub_domains, factors, assign,
                                   incumbent, cand_budget)
         best_t, best_cand_src = None, None
@@ -331,6 +339,7 @@ def run(func, binary, src, opt, rounds=3, cand_budget=14):
                    f"interference={len(factors) - len(pfactors)} "
                    f"surrogate_min={ve_cost}+const{const} "
                    f"pairs={len(pairs)} reg2var={len(reg2var)} "
+                   f"pinned={len(pm)} "
                    f"cands_tried={len(tried)} best_trial_tm={best_t} "
                    f"(cur {cur_tm})")
         if best_t is not None and best_t < cur_tm:
