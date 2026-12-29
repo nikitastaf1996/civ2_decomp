@@ -98,3 +98,23 @@
 {"bin": "slus", "func": "func_8002AD74", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
 {"bin": "slus", "func": "func_8002BED4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
 {"bin": "slus", "func": "func_80018F24", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001C1D4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80019C94", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80019EFC", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001BE14", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001C2D8", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8002C32C", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001BF20", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001C670", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800A7880", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80019DD4", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80027244", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001B124", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001A924", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001C3E8", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800B9010", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_800B918C", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80019270", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_8001BCC0", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "slus", "func": "func_80019118", "error": "ModuleNotFoundError(\"No module named 'elftools'\")"}
+{"bin": "civ2", "func": "func_8006DF00", "skipped": "no-draft"}
