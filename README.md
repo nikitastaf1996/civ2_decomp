@@ -6,9 +6,9 @@ Both retail PS-X executables on the disc are split, rebuilt from C + assembly, a
 
 | Executable | Role | Retail Size | SHA-1 | Game Functions | PsyQ 4.2 SDK Symbols | Matched C Functions | Total Accounted |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **94 / 208 (45.2%)** | **469 / 583 (80.4%)** |
-| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **802 / 1,427 (56.2%)** | **1,189 / 1,827 (65.1%)** |
-| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **896 / 1,635 (54.8%)** | **1,658 / 2,410 (68.8%)** |
+| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **99 / 208 (47.6%)** | **474 / 583 (81.3%)** |
+| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **836 / 1,427 (58.6%)** | **1,226 / 1,827 (67.1%)** |
+| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **935 / 1,635 (57.2%)** | **1,700 / 2,410 (70.5%)** |
 
 *(Note: every matched C function is now spliced directly into `src/slus/game.c` and
 `src/civ2/game.c` — including the last three holdouts, whose `.rodata` (a `"+"` string blob
@@ -501,6 +501,64 @@ Background: `docs/PRIVATE_complexity_memo.md` (why matching is a
 compile-or-not decision problem, and which parts of the search are
 polynomial vs NP-hard) and `docs/papers_fall2026_notes.md` (primary-source
 notes on the Fall-2026 AI complexity results).
+
+### 3d. End-of-Day Status, 28.12 Fold (resume here)
+
+Snapshot at commit `a460358` (dry version: `docs/fold_status_28.12.md`;
+narrative: `docs/history_28.12.md`). Counts: **CIV2 836/1427, SLUS 99/208,
+combined 935/1635** (stubs: `grep -c INCLUDE_ASM` = 591 + 109). Match bank:
+**41 keys** (`bank.json`). Branches: `main` == `colab-notebook-fixes` ==
+`a460358`; `gpu-swarm-run` (`1c5c037`) is fully merged, 0 unique commits.
+
+What the day added on top of §3c:
+
+* **GPU Colab swarm** (`tools/gpu_swarm.py`, notebook `civ2_gpu_colab.ipynb`):
+  739 functions, 590 scored, **250 improved** (`gpu_out/best/*.gpu.c`), 0 exact.
+  Two empirical laws fell out (`docs/math_pebbles_gpu_atg.md`,
+  `docs/theory_gpu_atg_validation.md`): generation >> selection (within-function
+  argmin-by-pred matched argmin-by-tm in 1/28 cases; regret 32.2 vs 34.7 random)
+  and bucket inversion (improvement rate 5% at baseline <=20 rising to 100% at
+  201+). The cut-price lemma (`A = T => kappa_A(c) = kappa_T(c)` at every cut)
+  survived as exactness logic; kappa_sum triage and source-side deficit as
+  ranking signals were both falsified and recorded as such.
+* **Graph pass** (`docs/graph_theory_swarm.md`): segment gluing as a choice
+  system; treewidth triage v2 on compiled liveness over 204 improved drafts
+  (tw<=1: 103, 2-3: 47, 4-6: 45, >=7: 9 -- the span approximation had inflated
+  the >=7 bucket ~10x); `tools/junction_dp.py` exact-over-pinning DP (1/14
+  improved -- residuals are structural, not allocation); KB cache poisoning
+  found and fixed (`bec76ff`: the canonical cache key hid pin variants --
+  acceptance is exact-compile only, priors only order candidates).
+* **Leverage graph** (`tools/leverage_graph.py`, `docs/leverage_graph.md`):
+  stub call graph joined with verified scores -- manual-15 band, wholesale-50
+  (batch drafts, `pred_best` unreliable: always rescore locally), hidden-easy
+  (`func_8001CE74` slus 200->48, `func_8009BF0C` civ2 563->53), feedback hubs
+  (`func_800B7D48` fanin 60, `func_800B80B0` fanin 49; leaf-up, small first).
+* **Hand-splice exacts #805-#841** (37 functions), each banked, spliced and
+  committed individually. Reusable lemmas: `"" : "=r"(x) : "0"(x)` asm barriers
+  block cse2/anti-fold where `"memory"` clobbers do not; addu operand order via
+  s32 casts on both operands, or a fresh intermediate when the accumulator dies
+  at the add (the fresh-intermediate form fails when the destination is pinned
+  `$2` -- use casts there); `D_...D2` must be spelled `D_...D0+2` (Sym+off
+  relocation naming, a separate extern scores 6 bogus diffs); loop forms are
+  per-function (while+break, do-while top-decrement, goto top-test,
+  break-before-decrement). Parked residuals: `func_800A25A0` @9 @-O2,
+  `func_80014638` @2 @-O1, `func_800C8368` @14 @-O1 (drafts in
+  `gpu_out/search_drafts/`). `func_800E02BC`/`func_800E02F4` are fragments --
+  skip permanently.
+* **Preserved draft corpora** (recheck fold, `a460358`): `gpu_out/search_drafts/`
+  (292), `gpu_out/autopin_drafts/` (198), `gpu_out/autopin_drafts_frontier/`
+  (17), `gpu_out/segment_drafts/` (114), `gpu_out/best/` (250 GPU),
+  `gpu_out/seg2/` (41 exact seg bodies), `gpu_out/manual50/` (wholesale-50
+  generic drafts + survey), `gpu_out/swarm_snapshot/game.c.pre-splice`.
+  4,490 tracked files total. Retail exes (`disks/us/`) and the local cc1
+  binaries (`bin/gcc-2.7.2-psx/`) stay gitignored -- restore per §5b.
+
+**Next goal:** score the unscored hand draft `gpu_out/manual50/func_80028F0C.hand.c`
+(slus, 347 insns; generic draft 231 @-O1), then fix by aligned-diff rounds --
+assert every replacement, score each delta, pins last one at a time. Then
+`func_80022170`, `func_80026044`, and the wholesale-50 smallest-first
+(`gpu_out/manual50/survey.json`). Manual-first: light automated passes only,
+bank/splice/commit each exact.
 
 ---
 
