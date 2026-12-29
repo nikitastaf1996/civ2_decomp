@@ -1,24 +1,57 @@
 #include "common.h"
 #include "m2c_macros.h"
 void *memcpy();
-M2C_UNK func_800FB59C(s32, s32, M2C_UNK, s32, s32, s32, s32); /* extern */
-extern M2C_UNK D_80010F0C;
-extern M2C_UNK D_80010F0E;
-extern M2C_UNK D_80010F10;
-extern M2C_UNK D_80010F12;
+void *func_80094BD4(void *, s32);                   /* extern */
+void *func_800A2364();                              /* extern */
+M2C_UNK func_800A25A0(void *);                      /* extern */
+M2C_UNK func_800E1E94(void *, s32);                 /* extern */
+s32 func_800E1EB4(s32);                             /* extern */
 
-void func_80090F24(s32 arg0, s32 arg1, s32 arg2) {
-    s32 temp_a0;
-    s32 temp_s0;
-    s32 temp_v0;
+void *func_800A26F8(void *arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4) {
+    s32 temp_v0_2;
+    u16 var_a1;
+    void *temp_v0;
+    void *temp_v0_3;
+    void *var_s1;
+    void *var_v1;
 
-    if (arg1 >= 0) {
-        temp_s0 = (arg1 * 0x94) + 0x1FC;
-        temp_s0 = arg0 + temp_s0;
-        temp_a0 = (arg2 - 1) * 2;
-        temp_v0 = (u16)(*(&D_80010F0C + temp_a0));
-        func_800FB59C(temp_s0, arg0 + 0x174, 9, (s32) ((s16) temp_v0 + ((u32) (temp_v0 << 0x10) >> 0x1F)) >> 1, (s16) *(&D_80010F0E + temp_a0) / 2, (s32) (s16) (((s16) *(&D_80010F10 + temp_a0) / 2) - 1), (s16) *(&D_80010F12 + temp_a0) / 2);
-        M2C_FIELD(((arg1 * 4) + arg0), s32 *, 0x24AC) = temp_s0;
+    var_s1 = NULL;
+    temp_v0 = func_800A2364();
+    if (temp_v0 != NULL) {
+        var_s1 = func_80094BD4(arg0, 0x1C);
+        if (M2C_FIELD(temp_v0, void **, 0x18) == NULL) {
+            M2C_FIELD(temp_v0, void **, 0x18) = var_s1;
+            M2C_FIELD(var_s1, void **, 0x14) = NULL;
+        } else {
+            var_v1 = M2C_FIELD(temp_v0, void **, 0x18);
+            if (M2C_FIELD(var_v1, s32 *, 0x10) != 0) {
+                do {
+                    var_v1 = M2C_FIELD(var_v1, void **, 0x10);
+                } while (M2C_FIELD(var_v1, s32 *, 0x10) != 0);
+            }
+            M2C_FIELD(var_v1, void **, 0x10) = var_s1;
+            M2C_FIELD(var_s1, void **, 0x14) = var_v1;
+        }
+        M2C_FIELD(var_s1, s32 *, 0x18) = 0;
+        M2C_FIELD(var_s1, s32 *, 0x10) = 0;
+        M2C_FIELD(var_s1, s32 *, 8) = 0;
+        M2C_FIELD(var_s1, s32 *, 4) = arg2;
+        M2C_FIELD(var_s1, s32 *, 0xC) = 0;
+        if (arg3 != 0) {
+            temp_v0_2 = func_800E1EB4(arg3);
+            var_a1 = arg4;
+            if (arg4 < temp_v0_2) {
+                var_a1 = temp_v0_2;
+            }
+            temp_v0_3 = func_80094BD4(arg0, (var_a1 + 1) & 0xFFFF);
+            M2C_FIELD(var_s1, void **, 0) = temp_v0_3;
+            func_800E1E94(temp_v0_3, arg3);
+            func_800A25A0(M2C_FIELD(var_s1, void **, 0));
+        } else {
+            M2C_FIELD(var_s1, void **, 0) = NULL;
+        }
+        M2C_FIELD(arg0, s32 *, 0x14) = (s32) (M2C_FIELD(arg0, s32 *, 0x14) & 0xFFFF7FFF);
     }
+    return var_s1;
 }
 
