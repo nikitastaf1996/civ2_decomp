@@ -382,3 +382,25 @@ Next band: func_8001C78C@6 (slus, 39 insns, NO draft anywhere --
 needs hand-draft or m2c), func_800C67FC@7 (DP draft folded @7,
 structural), func_8009270C@8, func_80016138@8, func_80089648@8,
 then the 149-unscored recovery pass (now feasible sandbox-locally).
+
+§17 Five-func band cracked sandbox-locally (#808-#812), 2026-12-29.
+All residuals were width/split/scheduling source-shape issues:
+#808 func_8009270C (civ2): u8 arg0 -> s32 + var_s0=arg0-0x3E8
+assigned pre-call so (s16)cast targets s0 (sll/sra16, not
+andi255-1000); temp_a1 pinned $5; temp_ptr accumulator form fixes
+addu operand order. #809 func_80016138 (civ2): D_8010BA3C/48 as
+s32 arrays (x4 scale; u16 temp_v0 masked the store) + temp_acc
+accumulator variable pins addu loaded-first order. #810
+func_80089648 (civ2): s16->s32 arg0 (raw copy), var_v0 unpinned,
+single var_s1 pinned $17 (m2c split var_s1_c1->$20/s4 removed),
+asm memory barrier + temp_a0 pinned $4 assigned pre-if so arg
+setup lands in bgez delay slot and jal delay stays nop.
+#811 func_800C67FC (civ2, -O2 -G8): u8 pinned temp -> plain s32
+(lw a0 direct, no lbu/andi) + explicit temp_s1=arg0+0x304 pre-if
+(s1 hoist). #812 func_8001C78C (slus): NO draft existed anywhere;
+hand-drafted from the 39-insn listing -- s16 loop var do-while
+with (s16) index sign-extension shared across three array stores
+is exact @-O1 -G8 first try (do-while s32 variant 11, for-loop 2).
+Counts: CIV2 810/1,427, SLUS 96/208, combined 906/1,635; stubs
+617+112=729; bank 12 entries. Next band: func_80072AD8@9,
+func_80088BD8@9, func_80094544@9, func_800D8C58@10.
