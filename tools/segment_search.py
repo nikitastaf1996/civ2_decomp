@@ -300,11 +300,16 @@ def segment_scores(cand_norm, tgt_norm, bounds):
     """Aligned edited-insn count per target segment (split at bounds)."""
     edges = [0] + bounds + [len(tgt_norm)]
     scores = [0] * (len(edges) - 1)
+    if not tgt_norm or not scores:
+        return scores
     sm = difflib.SequenceMatcher(None, cand_norm, tgt_norm)
     for op, i1, i2, j1, j2 in sm.get_opcodes():
         if op == "equal":
             continue
-        seg = next(si for si in range(len(scores)) if edges[si] <= j1 < edges[si + 1])
+        # insert-at-end opcodes have j1 == len(tgt_norm): clamp into range
+        jj = min(j1, len(tgt_norm) - 1)
+        seg = next((si for si in range(len(scores))
+                    if edges[si] <= jj < edges[si + 1]), len(scores) - 1)
         scores[seg] += max(i2 - i1, j2 - j1)
     return scores
 
@@ -332,7 +337,12 @@ def process(task):
     # than rejecting the incumbent (hits real search-best drafts).
     filter_on = SS.PROFILE_FILTER and not SS.profile_reject(start_src, func, binary, kappa_T)
 
-    kb_cache = KB.get_cache()
+    # kb score/words caches are NOT used for acceptance here: their
+    # canonical key quotients register assignment, so pin variants
+    # collide (observed live: func_800C67FC $19->$17 flip invisible --
+    # cache returned pre-flip 11; func_80094544 returned baseline 23
+    # vs true 9).  Exact compiles only below; prior still guides order.
+    kb_cache = None
     kb_prior = KB.get_prior()
 
     def tm(src):

@@ -1,0 +1,13 @@
+{"func": "func_80059E04", "bin": "civ2", "draft": "/content/civ2_drafts/func_80059E04.best.c", "start_exact": 1, "opt": "-O1 -G8", "process_best": 1, "secs": 7.1}
+{"func": "func_80090F24", "bin": "civ2", "draft": "/content/civ2_drafts/func_80090F24.best.c", "start_exact": 3, "opt": "-O1 -G8", "process_best": 2, "best_exact": 2, "wrote": "/content/civ2_decomp/gpu_out/seg2/func_80090F24.seg.c", "secs": 8.3}
+{"func": "func_800A1510", "bin": "civ2", "draft": "/content/civ2_drafts/func_800A1510.best.c", "start_exact": 6, "opt": "-O1 -G8", "process_best": 6, "secs": 3.3}
+{"func": "func_800A26F8", "bin": "civ2", "draft": "/content/civ2_drafts/func_800A26F8.best.c", "start_exact": 6, "opt": "-O1 -G8", "process_best": 6, "secs": 7.9}
+{"func": "func_8001C78C", "bin": "slus", "draft": null, "error": "no-draft", "secs": 0.0}
+{"func": "func_8009270C", "bin": "civ2", "draft": "/content/civ2_drafts/func_8009270C.best.c", "start_exact": 8, "opt": "-O1 -G8", "process_best": 8, "secs": 7.0}
+{"func": "func_80016138", "bin": "civ2", "draft": "/content/civ2_drafts/func_80016138.best.c", "start_exact": 8, "opt": "-O1 -G8", "process_best": 8, "secs": 12.6}
+{"func": "func_80089648", "bin": "civ2", "draft": "/content/civ2_drafts/func_80089648.best.c", "start_exact": 8, "opt": "-O1 -G8", "process_best": 8, "secs": 2.9}
+{"func": "func_80072AD8", "bin": "civ2", "draft": "/content/civ2_drafts/func_80072AD8.best.c", "start_exact": 9, "opt": "-O1 -G8", "process_best": 9, "secs": 23.3}
+{"func": "func_80088BD8", "bin": "civ2", "draft": "/content/civ2_drafts/func_80088BD8.best.c", "start_exact": 9, "opt": "-O1 -G8", "process_best": 9, "secs": 5.5}
+{"func": "func_800D8C58", "bin": "civ2", "draft": "/content/civ2_drafts/func_800D8C58.best.c", "start_exact": 10, "opt": "-O1 -G8", "process_best": 10, "secs": 19.2}
+{"func": "func_80094544", "bin": "civ2", "draft": "/content/civ2_decomp/gpu_out/best/func_80094544.gpu.c", "start_exact": 9, "opt": "-O1 -G8", "process_best": 23, "secs": 5.4}
+{"func": "func_800C67FC", "bin": "civ2", "draft": "/content/civ2_decomp/gpu_out/jdp/func_800C67FC.jdp.c", "start_exact": 7, "opt": "-O2 -G8", "process_best": 11, "secs": 5.3}
