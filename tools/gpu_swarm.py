@@ -36,6 +36,7 @@ Resume-safe: functions already in <out>/progress.jsonl are skipped.
 import argparse
 import collections
 import difflib
+import hashlib
 import json
 import os
 import random
