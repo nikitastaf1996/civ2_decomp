@@ -460,6 +460,40 @@ def gpu_search(scorer, vars_, enc, coll_pairs, pop=8192, gens=60, seed=0):
     return arch, best_score
 
 
+def select_diverse(arch, topk):
+    """Greedy max-diversity subset of the hall-of-fame (by predicted score).
+
+    Predicted-best genomes cluster (near-duplicates differing in neutral
+    traits); verifying 48 near-identical sources wastes the CPU budget and
+    misses the modes where the simulator's aligned metric diverges from the
+    positional one. Accept a genome only if it differs in >=2 traits from
+    every already-picked one; backfill by score order afterwards.
+    """
+    if not arch or topk <= 0:
+        return []
+    picked, picked_ids, picked_vecs = [], set(), []
+
+    def vec(item):
+        return item[1].tolist() + item[2].tolist()
+
+    for item in arch:
+        if len(picked) >= topk:
+            break
+        v = vec(item)
+        if all(sum(a != b for a, b in zip(v, pv)) >= 2 for pv in picked_vecs):
+            picked.append(item)
+            picked_ids.add(id(item))
+            picked_vecs.append(v)
+    if len(picked) < topk:
+        for item in arch:
+            if len(picked) >= topk:
+                break
+            if id(item) not in picked_ids:
+                picked.append(item)
+                picked_ids.add(id(item))
+    return picked
+
+
 # ---------------------------------------------------------------- verification
 
 def bank_and_splice(binary, func, draft_src, opt, outdir):
@@ -560,36 +594,56 @@ def process_one(binary, func, args, priors):
         kappa_T = None
     verified_best, verified_src, verified_opt = baseline_tm, None, best_opt
     evals = 0
-    seen_src = set()
-    for pscore, gp, gt in arch[:args.topk]:
+    # materialise a diverse candidate set (predicted-best clones are useless)
+    cand_list, seen_src = [], set()
+    for pscore, gp, gt in select_diverse(arch, args.topk):
         cand_src = apply_genome(src, vars_, [int(x) for x in gp], [int(x) for x in gt])
         if cand_src == src or cand_src in seen_src:
             continue
         seen_src.add(cand_src)
-        if filter_on:
-            try:
-                if SS.profile_reject(cand_src, func, binary, kappa_T):
-                    continue
-            except Exception:
-                pass
-        p = write_tmp(cand_src)
-        s = AP.tm_score(binary, p, best_opt, func, twords, tlines)
-        evals += 1
-        if s is not None and s < verified_best:
-            verified_best, verified_src, verified_opt = s, cand_src, best_opt
-            if s == 0:
+        cand_list.append((pscore, cand_src))
+    vlog = os.path.join(args.out, "verify_log.jsonl")
+
+    def log_eval(opt_used, tm_v, pscore, cand_src):
+        with open(vlog, "a") as f:
+            f.write(json.dumps({"bin": binary, "func": func, "opt": opt_used,
+                                "tm": tm_v, "pred": pscore, "src": cand_src}) + "\n")
+
+    def try_verify(cands, use_filter):
+        nonlocal verified_best, verified_src, verified_opt, evals
+        for pscore, cand_src in cands:
+            if verified_best == 0:
                 break
-            for o in OPT_FALLBACKS:
-                if o == best_opt:
-                    continue
-                s2 = AP.tm_score(binary, p, o, func, twords, tlines)
-                evals += 1
-                if s2 is not None and s2 < verified_best:
-                    verified_best, verified_opt = s2, o
-                    if s2 == 0:
-                        break
-        if verified_best == 0:
-            break
+            if use_filter and filter_on:
+                try:
+                    if SS.profile_reject(cand_src, func, binary, kappa_T):
+                        continue
+                except Exception:
+                    pass
+            p = write_tmp(cand_src)
+            s = AP.tm_score(binary, p, best_opt, func, twords, tlines)
+            evals += 1
+            log_eval(best_opt, s, pscore, cand_src)
+            if s is not None and s < verified_best:
+                verified_best, verified_src, verified_opt = s, cand_src, best_opt
+                if s == 0:
+                    break
+                for o in OPT_FALLBACKS:
+                    if o == best_opt:
+                        continue
+                    s2 = AP.tm_score(binary, p, o, func, twords, tlines)
+                    evals += 1
+                    log_eval(o, s2, pscore, cand_src)
+                    if s2 is not None and s2 < verified_best:
+                        verified_best, verified_opt = s2, o
+                        if s2 == 0:
+                            break
+
+    try_verify(cand_list, use_filter=True)
+    if evals == 0 and cand_list:
+        # everything was profile-filtered (textual liveness can false-reject):
+        # verify the best few anyway rather than scoring nothing.
+        try_verify(cand_list[:8], use_filter=False)
     rec = {"bin": binary, "func": func, "origin": origin, "opt": best_opt,
            "baseline_tm": baseline_tm, "pred_best": pred_best,
            "verified_best": verified_best, "cpu_evals": evals,
@@ -627,7 +681,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pop", type=int, default=8192)
     ap.add_argument("--gens", type=int, default=60)
-    ap.add_argument("--topk", type=int, default=16)
+    ap.add_argument("--topk", type=int, default=48)
     ap.add_argument("--out", default=os.path.join(ROOT, "gpu_out"))
     ap.add_argument("--force", action="store_true",
                     help="reprocess functions already in progress.jsonl")
