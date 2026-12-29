@@ -7,8 +7,8 @@ Both retail PS-X executables on the disc are split, rebuilt from C + assembly, a
 | Executable | Role | Retail Size | SHA-1 | Game Functions | PsyQ 4.2 SDK Symbols | Matched C Functions | Total Accounted |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
 | **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **94 / 208 (45.2%)** | **469 / 583 (80.4%)** |
-| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **799 / 1,427 (56.0%)** | **1,186 / 1,827 (64.9%)** |
-| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **890 / 1,635 (54.4%)** | **1,655 / 2,410 (68.7%)** |
+| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **802 / 1,427 (56.2%)** | **1,189 / 1,827 (65.1%)** |
+| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **896 / 1,635 (54.8%)** | **1,658 / 2,410 (68.8%)** |
 
 *(Note: every matched C function is now spliced directly into `src/slus/game.c` and
 `src/civ2/game.c` — including the last three holdouts, whose `.rodata` (a `"+"` string blob
@@ -61,7 +61,7 @@ To maximize automated byte-for-byte matching before manual decompilation, severa
 
 ### 3b. Remaining Near-Misses (resume here)
 
-**Status of the current pass (civ2 799/1427, SLUS 94/208).** The full 1427-function
+**Status of the current pass (civ2 802/1427, SLUS 94/208).** The full 1427-function
 draft cache was rebuilt (`gen_m2c_cache.py --force`) and swept in three flag sets
 (`-O1 -G8`, `-O1 -G8 -fschedule-insns -fschedule-insns2`,
 `-O2 -G8 -fno-strength-reduce`): **the raw m2c drafts match nothing exactly** — every
@@ -448,6 +448,61 @@ Idioms that have resolved other near-misses (re-apply before rewriting logic):
    cannot see the `...` and prints a four-parameter prototype, so the draft compiles
    to two instructions and never reaches the queue (its compiled size is 0x10 bytes
    short).  This is the first entry the new `--size-tolerance` mode finds.
+
+### 3c. Search Machinery & Swarm Pass (2026-12-29)
+
+Beyond `pin_retail.py`, the matching search is now automated end-to-end
+(acceptance is always exact compile-and-compare against retail):
+
+* **`tools/cluster_diffs.py`** -- clusters positional diffs across the near-miss
+  queue; found 223 immfold-identical regions in 81 functions (the
+  `sll v0,v0,5` vs `addiu` factoring class) and the register-cascade mechanism
+  behind most of them.
+* **`tools/auto_pin.py`** -- votes on register assignments from the candidate and
+  retail token streams, trials pins with cc1, accepts only strict positional
+  improvement (`tm_score`, mirroring `try_match.py`).
+* **`tools/segment_search.py`** -- treats pin assignment as a joint CSP over
+  call-free segments (single-pin greedy provably fails when a copy chain moves
+  jointly). Solved `func_80089724` exactly (tm 3->0), spliced via a local alias
+  declaration: a callee declaration's parameter widths change *caller* codegen,
+  so the in-file definition's types must not be rewritten to fit a draft.
+* **`tools/stochastic_search.py`** -- mutation hill-climbing (sideways moves +
+  kicks, pairs mode) over casts, pointer casts, param/type widths, pins,
+  extern-declaration types (`decltype`), opt flags, and a pebble-profile filter
+  that skips functions whose call-boundary live-width makes them hopeless at
+  this budget.Two mechanism findings worth knowing:
+  * **Pinned subword loads**: GCC 2.7.2 picks load signedness from the
+    *destination variable's declared type* -- loads into `register s16
+    __asm__(...)` temps come out `lhu` (+ sign-extend) where retail has `lh`.
+    Declaring the pinned temp `s32` and casting the load (`(s16)(*p)`) emits
+    `lh` directly (`func_80059E04`: tm 4->2 from this alone).
+  * **Deref-targeted casts**: wrapping only the load operand (`(s8)(*p)`)
+    changes load width without disturbing the surrounding expression, where a
+    whole-RHS cast does (`castadd` family; `func_80059E04` tm 5->4).
+* **`tools/kb.py`** -- the knowledge layer: an $S_8$-canonicalised
+  compile/score cache plus Thompson-sampled family priors mined from every
+  prior run (`docs/kb_report.md`). The cache pickle is ~50 MB and growing --
+  prune or LFS it before it becomes a problem.
+* **`tools/swarm_driver.py`** -- full-corpus runner: smallest-first,
+  segment->stochastic per function, exacts banked/spliced/re-verified live,
+  progress logged per function (`docs/swarm_progress.jsonl`, summary in
+  `docs/swarm_summary.md`). First pass: 463/740 stubs processed, 251 improved
+  (mean -11.9 diffs over scored functions, 63.0->51.1), +1 exact
+  (`func_800B98D0` @ `-O2 -G8`); near misses parked at `func_80059E04`@1,
+  `func_80090F24`@2. SLUS scores nothing until an m2c cache exists for it
+  (`tools/gen_m2c_cache.py --bin slus`). Resume with
+  `python3 tools/swarm_driver.py` (skips everything in
+  `~/swarm/progress.jsonl`; restore `docs/swarm_progress.jsonl` there first).
+  Requirements: the section-5b toolchain (`bin/gcc-2.7.2-psx/cc1`, MIPS binutils
+  on `PATH`, `pyelftools`) and retail exes in `disks/us/`; drafts default to
+  `~/civ2_search_drafts` / `~/civ2_segment_drafts` (`--drafts-dir` overrides).
+
+Background: `docs/PRIVATE_complexity_memo.md` (why matching is a
+compile-or-not decision problem, and which parts of the search are
+polynomial vs NP-hard) and `docs/papers_fall2026_notes.md` (primary-source
+notes on the Fall-2026 AI complexity results).
+
+---
 
 ### 4. Call-Graph Impact Analysis & Manual Decompilation of Core Engine Hubs
 Using `tools/callgraph_impact.py`, all unmatched functions in `SLUS_007.92` and `CIV2.EXE` were ranked by caller fan-in, total call sites, and global data array access frequency. The **38 highest-impact hub functions** (9 in `SLUS_007.92` and 29 in `CIV2.EXE`, accounting for **2,369 call sites** across both executables) were manually decompiled, verified to 100% byte-for-byte identity with `tools/try_match.py`, and spliced into `src/slus/game.c` and `src/civ2/game.c`:
