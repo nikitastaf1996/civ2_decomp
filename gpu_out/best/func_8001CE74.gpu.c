@@ -1,0 +1,126 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+M2C_UNK func_8001B074(M2C_UNK *, M2C_UNK *, M2C_UNK); /* extern */
+M2C_UNK func_8001CAFC(M2C_UNK);                     /* extern */
+extern M2C_UNK D_8012A0E0;
+extern s16 D_8012A294;
+extern s16 D_8012A296;
+extern s16 D_8012A298;
+extern s16 D_8012A29A;
+extern s8 D_8012A29E;
+extern s8 D_8012A29F;
+extern s16 D_8012A2AA;
+extern u16 D_8012A2AE;
+extern s16 D_8012A2B8;
+extern s16 D_8012A2BA;
+extern s16 D_8012A2BC;
+extern s16 D_8012A2BE;
+extern s8 D_8012A2C2;
+extern s8 D_8012A2C3;
+extern s8 D_8012A2C8;
+extern s16 D_8012A2CC;
+extern s16 D_8012A2CE;
+extern s16 D_8012A2D0;
+extern u16 D_8012A2D2;
+extern s16 D_8012A2DC;
+extern s16 D_8012A2DE;
+extern s16 D_8012A2E0;
+extern s16 D_8012A2E2;
+extern s8 D_8012A2E6;
+extern s8 D_8012A2E7;
+extern s8 D_8012A2EC;
+extern s16 D_8012A2F0;
+extern s16 D_8012A2F2;
+extern s16 D_8012A2F4;
+extern u16 D_8012A2F6;
+extern s16 D_8012A300;
+extern s16 D_8012A302;
+extern s16 D_8012A304;
+extern s16 D_8012A306;
+extern s8 D_8012A30A;
+extern s8 D_8012A30B;
+extern s8 D_8012A310;
+extern s16 D_8012A314;
+extern s16 D_8012A316;
+extern s16 D_8012A318;
+extern u16 D_8012A31A;
+extern M2C_UNK D_8014C1E4;
+
+void func_8001CE74(void) {
+    register s16 temp_v0 __asm__("$23");
+    s16 temp_v0_2;
+    register s16 var_s0 __asm__("$20");
+    register s16 var_s0_2 __asm__("$19");
+
+    func_8001B074(&D_8012A0E0, &D_8014C1E4, 0xC);
+    D_8012A294 = 0x74;
+    D_8012A296 = 0x68;
+    D_8012A298 = 0x50;
+    D_8012A29A = 0x18;
+    D_8012A29E = 0x58;
+    D_8012A29F = 0x50;
+    D_8012A2AA = 0x18;
+    D_8012A2AE = 0;
+    func_8001B074(&D_8012A0E0, &D_8014C1E4, 0xD);
+    D_8012A2B8 = 0x9C;
+    D_8012A2BA = 0x88;
+    D_8012A2BC = 0x50;
+    D_8012A2BE = 0x18;
+    D_8012A2C2 = 0x58;
+    D_8012A2C3 = 0x68;
+    D_8012A2CC = 0x28;
+    D_8012A2CE = 0x18;
+    D_8012A2D0 = 0xF00;
+    D_8012A2D2 = 0;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x1EA) = 0x40;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x1E9) = 0x40;
+    D_8012A2C8 = 0x40;
+    func_8001B074(&D_8012A0E0, &D_8014C1E4, 0xE);
+    D_8012A2DC = 0x9C;
+    D_8012A2DE = 0xA8;
+    D_8012A2E0 = 0x50;
+    D_8012A2E2 = 0x18;
+    D_8012A2E6 = 0x58;
+    D_8012A2E7 = 0x80;
+    D_8012A2F0 = 0x28;
+    D_8012A2F2 = 0x18;
+    D_8012A2F4 = 0xF00;
+    D_8012A2F6 = 0;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x20E) = 0x40;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x20D) = 0x40;
+    D_8012A2EC = 0x40;
+    func_8001B074(&D_8012A0E0, &D_8014C1E4, 0xF);
+    D_8012A300 = 0x9C;
+    D_8012A302 = 0xC8;
+    D_8012A304 = 0x60;
+    D_8012A306 = 0x18;
+    D_8012A30A = 0x58;
+    D_8012A30B = 0x98;
+    D_8012A314 = 0x30;
+    D_8012A316 = 0x18;
+    D_8012A318 = 0xF00;
+    D_8012A31A = 0;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x232) = 0x40;
+    M2C_FIELD(&D_8012A0E0, s8 *, 0x231) = 0x40;
+    D_8012A310 = 0x40;
+    var_s0 = 0;
+    do {
+        func_8001CAFC(1);
+        D_8012A2AE += 0x80;
+        D_8012A2D2 += 0x80;
+        D_8012A2F6 += 0x80;
+        D_8012A31A += 0x80;
+        temp_v0 = var_s0 + 1;
+        var_s0 = temp_v0;
+    } while (temp_v0 < 0x1E);
+    var_s0_2 = 0;
+    do {
+        func_8001CAFC(1);
+        D_8012A2AE += 0x80;
+        temp_v0_2 = var_s0_2 + 1;
+        var_s0_2 = temp_v0_2;
+    } while (temp_v0_2 < 2);
+    func_8001CAFC(1);
+}
+
