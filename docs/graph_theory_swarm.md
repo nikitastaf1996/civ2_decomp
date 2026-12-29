@@ -367,3 +367,18 @@ Also folded: junction-DP draft func_800C67FC @7 (-O2 -G8) into
 gpu_out/best (was @11) @1fedade. Band continues: func_8001C78C@6
 (slus), func_8002C32C@7, func_800C67FC@7, func_8009270C@8,
 func_80016138@8, func_80089648@8.
+
+§16 func_8002C32C (slus) exact #807; C67FC folded. The u16 local
+var_a3 (param already s32) caused andi-65535 masking at both uses
+and andi/beqz where target has a bare blez a3; s32 decl alone
+scored 40 (cc1 allocated the 0xD constant to v0 and the byte load
+to v1, target opposite, plus a missing load-delay nop). Exact fix:
+s32 var_a3 + restructure the goto loop as while(*var_a2 != 0) {
+if (var_a3 <= 0) break; ... } -- block order flips temp allocation
+(byte->v0, const->v1 hoisted before blez, nop in blez delay).
+Banked EXE-mode + spliced, INCLUDE_ASM slus 114->113. Counts:
+CIV2 806/1,427, SLUS 95/208, combined 901/1,635; stubs 621+113=734.
+Next band: func_8001C78C@6 (slus, 39 insns, NO draft anywhere --
+needs hand-draft or m2c), func_800C67FC@7 (DP draft folded @7,
+structural), func_8009270C@8, func_80016138@8, func_80089648@8,
+then the 149-unscored recovery pass (now feasible sandbox-locally).
