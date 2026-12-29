@@ -9,7 +9,7 @@ M2C_UNK func_800F8530(void *, M2C_UNK);             /* extern */
 extern M2C_UNK D_80012658;
 
 void func_800C67FC(void *arg0, M2C_UNK arg1) {
-    register u8 temp_a0 __asm__("$19");
+    register u8 temp_a0 __asm__("$17");
 
     temp_a0 = M2C_FIELD(arg0, s32 *, 0x318);
     M2C_FIELD(arg0, M2C_UNK **, 0x28) = &D_80012658;
