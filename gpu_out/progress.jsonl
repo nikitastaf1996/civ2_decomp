@@ -372,3 +372,23 @@
 {"bin": "civ2", "func": "func_800C8810", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
 {"bin": "civ2", "func": "func_8001C364", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 411, "pred_best": 334, "verified_best": 390, "cpu_evals": 58, "pred_const_floor": 274, "vars": 26, "kappa_sum": 26, "secs": 16.0, "improved_opt": "-O1 -G0"}
 {"bin": "civ2", "func": "func_800866B0", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_80024E44", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 344, "pred_best": 394, "verified_best": 324, "cpu_evals": 57, "pred_const_floor": 316, "vars": 55, "kappa_sum": 27, "secs": 15.2, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_80069960", "origin": "draft:.pinned.c", "opt": "-O2 -G8", "baseline_tm": 442, "pred_best": 381, "verified_best": 435, "cpu_evals": 53, "pred_const_floor": 301, "vars": 27, "kappa_sum": 36, "secs": 16.4, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_8007EFE0", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 403, "pred_best": 357, "verified_best": 384, "cpu_evals": 56, "pred_const_floor": 290, "vars": 33, "kappa_sum": 170, "secs": 13.5, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_800AD14C", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 454, "pred_best": 345, "verified_best": 444, "cpu_evals": 67, "pred_const_floor": 333, "vars": 51, "kappa_sum": 82, "secs": 17.7, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_800AA668", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 447, "pred_best": 368, "verified_best": 447, "cpu_evals": 46, "pred_const_floor": 314, "vars": 24, "kappa_sum": 54, "secs": 10.8}
+{"bin": "civ2", "func": "func_800D456C", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 454, "pred_best": 298, "verified_best": 441, "cpu_evals": 41, "pred_const_floor": 277, "vars": 13, "kappa_sum": 58, "secs": 9.5, "improved_opt": "-O1 -G0"}
+{"bin": "civ2", "func": "func_800A403C", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_80048F5C", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "slus", "func": "func_8001F0B8", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 491, "pred_best": 437, "verified_best": 462, "cpu_evals": 72, "pred_const_floor": 364, "vars": 51, "kappa_sum": 7, "secs": 20.8, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_80080A24", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_800766C8", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_8001770C", "origin": "draft:.pinned.c", "opt": "-O2 -G8", "baseline_tm": 497, "pred_best": 497, "verified_best": 443, "cpu_evals": 63, "pred_const_floor": 412, "vars": 26, "kappa_sum": 106, "secs": 23.9, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_800436F8", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 487, "pred_best": 406, "verified_best": 475, "cpu_evals": 56, "pred_const_floor": 362, "vars": 34, "kappa_sum": 44, "secs": 13.8, "improved_opt": "-O1 -G8"}
+{"bin": "civ2", "func": "func_80044824", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 512, "pred_best": 266, "verified_best": 498, "cpu_evals": 52, "pred_const_floor": 238, "vars": 38, "kappa_sum": 12, "secs": 14.5, "improved_opt": "-O2 -G8 -fno-strength-reduce"}
+{"bin": "civ2", "func": "func_800DBBA0", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 163, "pred_best": 325, "verified_best": 163, "cpu_evals": 47, "pred_const_floor": 50, "vars": 100, "kappa_sum": 55, "secs": 93.3}
+{"bin": "civ2", "func": "func_800C0C80", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 508, "pred_best": 403, "verified_best": 502, "cpu_evals": 52, "pred_const_floor": 323, "vars": 58, "kappa_sum": 73, "secs": 14.1, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_8006632C", "skipped": "baseline-uncompilable", "origin": "raw-m2c"}
+{"bin": "civ2", "func": "func_800BBDAC", "origin": "raw-m2c", "opt": "-O2 -G8", "baseline_tm": 524, "pred_best": 464, "verified_best": 516, "cpu_evals": 52, "pred_const_floor": 408, "vars": 37, "kappa_sum": 217, "secs": 15.2, "improved_opt": "-O1 -G0"}
+{"bin": "civ2", "func": "func_80042E98", "origin": "raw-m2c", "opt": "-O1 -G8", "baseline_tm": 523, "pred_best": 325, "verified_best": 509, "cpu_evals": 40, "pred_const_floor": 305, "vars": 18, "kappa_sum": 260, "secs": 9.8, "improved_opt": "-O2 -G8"}
+{"bin": "civ2", "func": "func_800B80B0", "origin": "draft:.pinned.c", "opt": "-O1 -G8", "baseline_tm": 488, "pred_best": 459, "verified_best": 481, "cpu_evals": 35, "pred_const_floor": 419, "vars": 24, "kappa_sum": 284, "secs": 11.0, "improved_opt": "-O1 -G8"}
