@@ -250,3 +250,27 @@ structure; residual diffs after optimal pinning are structural
 (expressions/literals) and need KB-family edits, not more search.
 CPU near-miss drafts (80059E04@1 etc.) are NOT in this set — pass 2
 should union gpu_out/best with civ2_search_drafts.
+
+## 11. Junction-DP first run (6 drafts, 2026-12-29)
+
+Ran tools/junction_dp.py (v3) rounds=3 budget=14 on func_8002C32C,
+func_80094544, func_800C67FC, func_8001B8E4, func_8001B9A0,
+func_80018F24. Exactly one strict improvement (tool writes output
+only when best<start by exact tm_score):
+
+- **func_800C67FC**: temp_a0 pin $19 (s3) -> $17 (s1); start 11,
+  best <11 (exact value lost to a truncated paste; single-func
+  rerun pending). Draft: gpu-swarm-run @1e4c28d
+  gpu_out/jdp/func_800C67FC.jdp.c. Note this is the var=1 func
+  whose attribution failed in v1/v2 -- pin_map union fixed it.
+
+Other five flat (no output file). func_8002C32C known from the v2
+run: all 8 surrogate-ranked candidates verified worse (best 16 vs
+7) -- ES incumbent is a pin-local optimum there.
+
+Interpretation: on ES-optimized drafts the DP mostly *checks*
+pin optima rather than beating them; gains are single flips ES
+sampling missed. Residual diffs on the flat five are structural.
+GPU progress at last checkpoint: 522 rows / 376 scored / 204
+improved / 0 exact (unchanged by the DP run; jdp draft not yet
+spliced or folded into progress).
