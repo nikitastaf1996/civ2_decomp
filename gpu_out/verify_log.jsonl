@@ -12798,3 +12798,704 @@
 {"bin": "civ2", "func": "func_800DF23C", "opt": "-O1 -G8", "tm": 67, "pred": 23, "pins": 5, "sha": "92ab822abc5e8a5c"}
 {"bin": "civ2", "func": "func_800DF23C", "opt": "-O1 -G8", "tm": 67, "pred": 23, "pins": 5, "sha": "2803b1026144bc26"}
 {"bin": "civ2", "func": "func_800DF23C", "opt": "-O1 -G8", "tm": 63, "pred": 23, "pins": 1, "sha": "f7dbe025e5fee095"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "620b7c2f0b85940e"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "6b72ffa5f7fd398e"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "c59bb800b69e6ef1"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 70, "pred": 49, "pins": 3, "sha": "3e4d3ef5e47d95c1"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 69, "pred": 49, "pins": 3, "sha": "f8ab11a8d6d618ea"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "b8fda84e7af94203"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "806d0bdb47372c2b"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 81, "pred": 49, "pins": 3, "sha": "81719d2421b0b06b"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 3, "sha": "83077ee20d5aa872"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 4, "sha": "15dd73c4fc8b002c"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 4, "sha": "ff0e3288289ec3c2"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 69, "pred": 49, "pins": 4, "sha": "07a03f1a80f5399f"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "e7c843329a4524d0"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 4, "sha": "9dde2ff2af7c1051"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "70479e5efc3791b9"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 69, "pred": 49, "pins": 4, "sha": "64d6e8fae89e547e"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 4, "sha": "d01464cee6aaa6eb"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "ab66787f580d0d17"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "6e6ef79c41840c8e"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 71, "pred": 49, "pins": 4, "sha": "22a11e6f88996555"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "a29dc3be915ffa99"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "49d27331395f3cf8"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 74, "pred": 49, "pins": 3, "sha": "43fad12871a436f8"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 3, "sha": "2b4ab8a4c1f4fc64"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "efc27d7d83056bb8"}
+{"bin": "civ2", "func": "func_800AC278", "opt": "-O1 -G8", "tm": 63, "pred": 49, "pins": 4, "sha": "1b30499904ffe030"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 100, "pred": 49, "pins": 3, "sha": "7f277ef9304a8289"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 92, "pred": 49, "pins": 3, "sha": "99d4210d11d4f412"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 103, "pred": 49, "pins": 3, "sha": "40b133d9766d9c12"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 98, "pred": 49, "pins": 3, "sha": "2c253699d47f7f63"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 106, "pred": 49, "pins": 3, "sha": "47d10e588e162258"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 105, "pred": 49, "pins": 3, "sha": "c22f1fb34244a09c"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 93, "pred": 49, "pins": 3, "sha": "47318ad086b5b2f4"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 99, "pred": 49, "pins": 3, "sha": "e82b28a46929c2aa"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 92, "pred": 49, "pins": 3, "sha": "7f43f8d688b0fc7f"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 105, "pred": 49, "pins": 4, "sha": "84ef4fd36b81279b"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 100, "pred": 49, "pins": 4, "sha": "7b2e19323a32a0ef"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "c4e3b74e9a205b9c"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "c1978377fc056032"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 103, "pred": 49, "pins": 4, "sha": "d7fbf10c9e2ca705"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "cbcb17ce12bda017"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 103, "pred": 49, "pins": 4, "sha": "0e93eebb86a72045"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 103, "pred": 49, "pins": 4, "sha": "856c940be7e09121"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "ed1e96739a5bb373"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 103, "pred": 49, "pins": 4, "sha": "a16d6f8627b61b6d"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 75, "pred": 49, "pins": 4, "sha": "ae804167863eb236"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "e3836fd3a1c4ab66"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 4, "sha": "a66e5f30825383eb"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 100, "pred": 49, "pins": 4, "sha": "0ecd960d33fab627"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 5, "sha": "ae4e708b83391d16"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 5, "sha": "63dfc04757933ebf"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 5, "sha": "05b65e263c87cd8b"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 104, "pred": 49, "pins": 5, "sha": "5aa0da942e054888"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 104, "pred": 49, "pins": 5, "sha": "ac06931a0f36bb19"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 5, "sha": "33fd73f05487da09"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 5, "sha": "f481923580cc2d4a"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": 98, "pred": 49, "pins": 5, "sha": "7a440d62003128b4"}
+{"bin": "civ2", "func": "func_8004E004", "opt": "-O1 -G8", "tm": null, "pred": 49, "pins": 6, "sha": "b397683079c86dc6"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 1, "sha": "d6d5d3125a6eb3ff"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "8d2cdc323d317d2c"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "51cc7fd97905a888"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "1292cdedc686f041"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "76de7fc2fd23b952"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 2, "sha": "875ff33329afb00b"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 66, "pred": 35, "pins": 2, "sha": "8c8cd7596d189286"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 2, "sha": "8e8556d90dfda74e"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 2, "sha": "f6f7d8a094e8d3ba"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 2, "sha": "3219dabc09c828fa"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 66, "pred": 35, "pins": 2, "sha": "26200c7095bc81ed"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 2, "sha": "60c0e3bd194431ff"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 3, "sha": "37f5a78ae1ec296c"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 3, "sha": "81dc0fb317c62f1e"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 3, "sha": "53c34bae14219568"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 3, "sha": "31a653b71716a7e7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "66113ab8a9f260d2"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "d888fca2582bb524"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 1, "sha": "95489a0d22376dbf"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 2, "sha": "5a89099c6ba4087f"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 2, "sha": "6dc5c73782c4fbc3"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 65, "pred": 35, "pins": 2, "sha": "c1c5aa3d4ab1c1af"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8", "tm": 64, "pred": 35, "pins": 2, "sha": "e8bd802084467667"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G0", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 60, "pred": 35, "pins": 2, "sha": "5d67df6c56224d75"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G0", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 61, "pred": 35, "pins": 3, "sha": "8fb2d686810923a7"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G0", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_8002E70C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 62, "pred": 35, "pins": 3, "sha": "652731a167cc54fb"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "39b49fca45e1d89f"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "2fdb6dd2c699e0d4"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 65, "pred": 16, "pins": 1, "sha": "3ce2e606b685019f"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "016aee473513cefe"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 65, "pred": 16, "pins": 1, "sha": "deadf2556f5d0b98"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 65, "pred": 16, "pins": 1, "sha": "50a9844ea0b2bffd"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "8abbc90770b2c767"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 1, "sha": "1d11a833c737b3b5"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "4b854234d35cffc7"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 2, "sha": "834cf997a523d3a8"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 65, "pred": 16, "pins": 2, "sha": "38c72ddc43c533e1"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 2, "sha": "2209cf8d2bae9bcb"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 2, "sha": "151bc024eb1b228b"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 2, "sha": "fd3e38669046402d"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 2, "sha": "eeecf54ec952a483"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 2, "sha": "10b1e8633c2f7d50"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 66, "pred": 16, "pins": 2, "sha": "df2c2e81c269e7ba"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 65, "pred": 16, "pins": 2, "sha": "ffdf7064b75357b6"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 2, "sha": "8d22663aee9a790e"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 3, "sha": "b46b2f1b31e042de"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 3, "sha": "36060f4ca33b803b"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 3, "sha": "3d3e8b5f4e33a229"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 3, "sha": "e00d90ebce954e8d"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 3, "sha": "77d31b8091b4ccc2"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 3, "sha": "e4c830f00c3d5d89"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 4, "sha": "60782e7f39a171fc"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 4, "sha": "90214b1340ae863a"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 68, "pred": 16, "pins": 4, "sha": "3362fd39ddd51b73"}
+{"bin": "civ2", "func": "func_800C77EC", "opt": "-O1 -G8", "tm": 64, "pred": 16, "pins": 1, "sha": "9f0fdb37b357a9ce"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 93, "pred": 73, "pins": 8, "sha": "60c479e0931d71d5"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "c781635b75def348"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 73, "pins": 8, "sha": "14c3586919a92fca"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 100, "pred": 73, "pins": 8, "sha": "ce7e823c1fbd6c9b"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 86, "pred": 73, "pins": 8, "sha": "0ddb0d606f176aa7"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "ba770f680834934b"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 73, "pins": 8, "sha": "bec3224997a309e2"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "0db130abb27d1b93"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 73, "pins": 8, "sha": "d7ff928ab98eaffe"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 74, "pins": 8, "sha": "472b6e4bd8587d84"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 74, "pins": 8, "sha": "b8966d915a99b5fc"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 85, "pred": 74, "pins": 8, "sha": "bb6664f96a96db27"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 74, "pins": 8, "sha": "9acba23bc382b13a"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 57, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 74, "pins": 8, "sha": "730f463f1ef283e7"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 89, "pred": 74, "pins": 8, "sha": "d49ff4fce6251ad3"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 96, "pred": 74, "pins": 8, "sha": "5af06d412ab14fe7"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 98, "pred": 74, "pins": 8, "sha": "b8d9938410473ae6"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 74, "pins": 8, "sha": "cf46de71d65f65ba"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 74, "pins": 8, "sha": "f3a1acb76e8267ab"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 75, "pins": 8, "sha": "55bfb3a7267a2ad9"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 75, "pins": 8, "sha": "8974f8aeb20d07d6"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 101, "pred": 75, "pins": 8, "sha": "8fbae25a668ea2c3"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 75, "pins": 8, "sha": "ebcd567872710f62"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 92, "pred": 75, "pins": 8, "sha": "49fd591b6187dd2b"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 100, "pred": 75, "pins": 8, "sha": "0e7a07c12a93c965"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 82, "pred": 75, "pins": 8, "sha": "7219b1e3b54b3bfe"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 70, "pred": 75, "pins": 8, "sha": "f21270f791223dbb"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 75, "pins": 8, "sha": "ad4f2ce58e6ddf26"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 61, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 75, "pins": 8, "sha": "faf5c5045579e544"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 102, "pred": 75, "pins": 8, "sha": "cc98765bf56d0a29"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 75, "pins": 8, "sha": "3b89d7f8d37aaad0"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 96, "pred": 75, "pins": 8, "sha": "2a3fb7b10e9d13b8"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 64, "pred": 75, "pins": 8, "sha": "46df783749129786"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 93, "pred": 73, "pins": 8, "sha": "3cce9da742eb733e"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 73, "pins": 8, "sha": "6ee3ce25c7885292"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 99, "pred": 73, "pins": 8, "sha": "82f7f63017a16b66"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "428dc005c88845af"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "2de4b2a1224e992f"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 95, "pred": 73, "pins": 8, "sha": "0913b379af38fba5"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8", "tm": 97, "pred": 73, "pins": 8, "sha": "71eed7662baa7508"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O2 -G8", "tm": 71, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 57, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 71, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G0", "tm": 57, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 57, "pred": 74, "pins": 8, "sha": "f10f8225e5e1a121"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O2 -G8", "tm": 85, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 61, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 85, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G0", "tm": 61, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_800484A8", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 61, "pred": 75, "pins": 8, "sha": "67f543749c56a8bd"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 76, "pred": 45, "pins": 2, "sha": "6041dc6814534cec"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 67, "pred": 45, "pins": 2, "sha": "4728d37c970c78e5"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 45, "pins": 2, "sha": "bbd7af8c9aba1e9c"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 45, "pins": 2, "sha": "5dbdd049cf43c88d"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 2, "sha": "670cc02cf359bc31"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 2, "sha": "14c4bcf157549354"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 48, "pins": 2, "sha": "1dc81382625b92b5"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 48, "pins": 2, "sha": "fbba07ba45b2036a"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 48, "pins": 2, "sha": "6a64ec8e1ff906d9"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 44, "pins": 3, "sha": "60fffd3131ba3790"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 69, "pred": 44, "pins": 3, "sha": "b8ad7cbef7b82158"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 44, "pins": 3, "sha": "189d1b52ad366914"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 44, "pins": 3, "sha": "0be6b8f53faaa36a"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 44, "pins": 3, "sha": "30babff77f890e72"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 45, "pins": 3, "sha": "b24b6d504dc1b9ef"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 45, "pins": 3, "sha": "95f3b08c62c08a32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 45, "pins": 3, "sha": "8874c4ee26e77bf0"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 45, "pins": 3, "sha": "8ec9a86a3fb0071a"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 46, "pins": 3, "sha": "f8fd77aa92e0a286"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 46, "pins": 3, "sha": "44c3b93a7b22aecd"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 46, "pins": 3, "sha": "fddb819d81761961"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 46, "pins": 3, "sha": "af3fbcc177dae28c"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 65, "pred": 46, "pins": 3, "sha": "aff7f019b02a63e8"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 72, "pred": 47, "pins": 3, "sha": "24ef79dc63571826"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 3, "sha": "c1e3a446fc6759b7"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 74, "pred": 47, "pins": 3, "sha": "1321a00c13614c72"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 72, "pred": 47, "pins": 3, "sha": "7cb9daa05ce43fc6"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 3, "sha": "1a9426315ec2f6c8"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": null, "pred": 48, "pins": 3, "sha": "e48715bec81a285b"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 74, "pred": 48, "pins": 3, "sha": "a5c7b7abca8bf141"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 48, "pins": 3, "sha": "b6c593731d3f2b7a"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 48, "pins": 3, "sha": "55a371e8508038b1"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 80, "pred": 48, "pins": 3, "sha": "0d622572288dce60"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 75, "pred": 48, "pins": 3, "sha": "908fb29840d2144a"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 74, "pred": 45, "pins": 4, "sha": "ebd3b11c9fb181a5"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 61, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 72, "pred": 46, "pins": 4, "sha": "f8deb06531d70e56"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 4, "sha": "2d41a41943e78fae"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 72, "pred": 47, "pins": 2, "sha": "b6b6dcf69cb4cbfe"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 47, "pins": 2, "sha": "3e15207f8abc1c2e"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 73, "pred": 44, "pins": 3, "sha": "0fb50f9ef0d5b81b"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8", "tm": 76, "pred": 45, "pins": 3, "sha": "0cca46cdd27dd5e4"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O1 -G8", "tm": 78, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 78, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 61, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O1 -G0", "tm": 78, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_8008F4A8", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 78, "pred": 45, "pins": 4, "sha": "bcb89acb8adf3c32"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "5a103f4fac0be6b4"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 1, "sha": "dc94e0cd87901939"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 1, "sha": "d0935e7a2801eab2"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "1ec3232ed4e3657a"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "6544d479bb4ce750"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 75, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 1, "sha": "f8610bcd28111241"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "477627a0860abefe"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 79, "pred": 68, "pins": 2, "sha": "87aa2ed7ce13a9f7"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "671b2a6dea0d9437"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "23dede2b850774c9"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "506e5da4900fd3e5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "e180ec751a5f9985"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 2, "sha": "678093af35c4c0ed"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 2, "sha": "daf02d56f057aeb4"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 2, "sha": "38aa4547842720fb"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 2, "sha": "e8480ce0804b2c2a"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "f480a2ed6637f15d"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "630059e166a6811d"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 3, "sha": "23260456c4b7fd89"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 3, "sha": "eddc64e6c31eef75"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 77, "pred": 68, "pins": 3, "sha": "4f02e514d7f7d35e"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 3, "sha": "71e22a9347156f7a"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 0, "sha": "f97a40a230e41ced"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 1, "sha": "fd1f064fc763d13f"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "563d05e6b8d6323f"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 76, "pred": 68, "pins": 1, "sha": "3c74475ee59c4041"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8", "tm": 78, "pred": 68, "pins": 2, "sha": "daa252285aab718d"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O1 -G8", "tm": 78, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 78, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O1 -G0", "tm": 78, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_80026D68", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 78, "pred": 68, "pins": 1, "sha": "52d6968b1ccde3a5"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 80, "pred": 67, "pins": 7, "sha": "e39a495256fda8a6"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 91, "pred": 67, "pins": 7, "sha": "7bf0a010006bc76d"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 84, "pred": 67, "pins": 7, "sha": "46765c10b6aaaf60"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 85, "pred": 67, "pins": 7, "sha": "e01296d24648178c"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 73, "pred": 67, "pins": 7, "sha": "fd46ddc803102789"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 83, "pred": 67, "pins": 7, "sha": "aa4d7b2fefcfc8cc"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 94, "pred": 67, "pins": 7, "sha": "c6ff6d34548caefd"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 91, "pred": 67, "pins": 7, "sha": "329250afd497ca90"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 97, "pred": 67, "pins": 7, "sha": "db0b8af4d7a20afe"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 82, "pred": 67, "pins": 7, "sha": "b88e0cfc142c7af2"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 91, "pred": 67, "pins": 7, "sha": "8c3f4f21076ee045"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 67, "pins": 7, "sha": "68fbd0301dcc2aee"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 91, "pred": 67, "pins": 7, "sha": "29d55d3afb91f8d0"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 68, "pins": 7, "sha": "9de8a02f8be71382"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 101, "pred": 68, "pins": 7, "sha": "ad49a46245879e8b"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 94, "pred": 68, "pins": 7, "sha": "09cca129ee655788"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 68, "pins": 7, "sha": "8fa18cbed30f9617"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 68, "pins": 7, "sha": "26e76739030385c1"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 100, "pred": 68, "pins": 7, "sha": "d9370d1e5c7f1f77"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 100, "pred": 68, "pins": 7, "sha": "7f120e8d1fc81248"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 68, "pins": 7, "sha": "62455e7257a8b944"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 100, "pred": 68, "pins": 7, "sha": "d73b20330be180ba"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 68, "pins": 7, "sha": "91254dd6a6551c43"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 68, "pins": 7, "sha": "daee7df5ecaa31e5"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 97, "pred": 68, "pins": 7, "sha": "2cb323f0cca76ec3"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 68, "pins": 7, "sha": "0d0505c6cf56ae29"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 68, "pins": 7, "sha": "ebded317db1d3347"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 100, "pred": 68, "pins": 7, "sha": "5b39c830d2600f3d"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 69, "pins": 7, "sha": "f1ed420c73fd8b30"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 99, "pred": 70, "pins": 7, "sha": "8539fcffc0d163cb"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 70, "pins": 7, "sha": "d1215e6f02f686fc"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 97, "pred": 70, "pins": 7, "sha": "19b8014c0908f618"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 104, "pred": 70, "pins": 7, "sha": "9010c9b0ab51dc5c"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 94, "pred": 70, "pins": 7, "sha": "81853a3f8edfd6a9"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 88, "pred": 70, "pins": 7, "sha": "e9714dd8fb10f83d"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 70, "pins": 7, "sha": "f70c812a8a5cbb94"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 96, "pred": 70, "pins": 7, "sha": "82bda9b05ca9d0ee"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 97, "pred": 70, "pins": 7, "sha": "7350c37498e41d2b"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 86, "pred": 70, "pins": 7, "sha": "632eb2735dc43454"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 70, "pins": 7, "sha": "aa63042cbb170113"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 98, "pred": 70, "pins": 7, "sha": "c299e3b8b90082c8"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 95, "pred": 70, "pins": 7, "sha": "dee36eb5aac1d9a6"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 87, "pred": 70, "pins": 7, "sha": "8c708e5bbe4087f7"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 95, "pred": 71, "pins": 7, "sha": "759d6bb158239c85"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 71, "pred": 71, "pins": 7, "sha": "6e474e92aa3cf444"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 100, "pred": 71, "pins": 7, "sha": "07ba741ba16aa502"}
+{"bin": "civ2", "func": "func_800158A8", "opt": "-O1 -G8", "tm": 90, "pred": 71, "pins": 7, "sha": "62a50d4e1e6b3335"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 86, "pred": 67, "pins": 0, "sha": "6d67be833b652665"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 109, "pred": 67, "pins": 1, "sha": "6bedb8a6958536dd"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 104, "pred": 67, "pins": 1, "sha": "0f78cfff4e9a4ded"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 106, "pred": 67, "pins": 2, "sha": "27fc61d44e9c9023"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 107, "pred": 67, "pins": 2, "sha": "f179af2ad5bf19e2"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 108, "pred": 67, "pins": 2, "sha": "46e047c43599f8c1"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 110, "pred": 67, "pins": 2, "sha": "32b90c094022e495"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 105, "pred": 67, "pins": 2, "sha": "87c6439af5c3e6b2"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 96, "pred": 67, "pins": 2, "sha": "08c4e5754a7e7ef8"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 106, "pred": 67, "pins": 3, "sha": "6c7ffea59a18fa4f"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 112, "pred": 67, "pins": 3, "sha": "d755f6375c7786f2"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 110, "pred": 67, "pins": 3, "sha": "57add89b032dc550"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 108, "pred": 67, "pins": 3, "sha": "9a6d09e92e69280b"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 118, "pred": 67, "pins": 3, "sha": "286bcbe160871670"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 108, "pred": 67, "pins": 3, "sha": "cc020eda4cac58a6"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 117, "pred": 67, "pins": 4, "sha": "bd49a7492009f8d7"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 111, "pred": 67, "pins": 4, "sha": "f9c82bbbdfcf91fa"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 109, "pred": 67, "pins": 4, "sha": "4253cca3d78d26df"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 105, "pred": 67, "pins": 4, "sha": "657e9b4f112ce025"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 110, "pred": 67, "pins": 4, "sha": "2e302b6f4dae6d57"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 109, "pred": 67, "pins": 4, "sha": "61038c1178afbf57"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 107, "pred": 67, "pins": 4, "sha": "1496137600dea1c0"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 112, "pred": 67, "pins": 4, "sha": "feca66d795a95e59"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 112, "pred": 67, "pins": 4, "sha": "ab7b0c51f7c0b51a"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 117, "pred": 67, "pins": 5, "sha": "5b40a8175db38cce"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 103, "pred": 67, "pins": 5, "sha": "dbee4e1134e6a0e6"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 118, "pred": 67, "pins": 5, "sha": "36b17da9537ba07a"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 118, "pred": 67, "pins": 5, "sha": "cc16c80966c07ade"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 119, "pred": 67, "pins": 6, "sha": "48555f440f641ec0"}
+{"bin": "civ2", "func": "func_8007B9EC", "opt": "-O1 -G8", "tm": 118, "pred": 67, "pins": 6, "sha": "4e81d11f0c363b9c"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 67, "pred": 63, "pins": 1, "sha": "6863e4e4947520cc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 67, "pred": 63, "pins": 1, "sha": "bdecd1fa766447ec"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 67, "pred": 63, "pins": 1, "sha": "984b324163879d31"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 67, "pred": 63, "pins": 1, "sha": "8d3b0c86c751515f"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 67, "pred": 63, "pins": 1, "sha": "d561732b7aab0682"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8", "tm": 64, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O1 -G8", "tm": 34, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 34, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 64, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O1 -G0", "tm": 34, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_800A3BB0", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 34, "pred": 63, "pins": 1, "sha": "52f663e5dc237fdc"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 98, "pred": 63, "pins": 0, "sha": "eb1657c73af2477e"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 85, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 95, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 97, "pred": 63, "pins": 0, "sha": "9a9cb92f82581703"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 85, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8", "tm": 95, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8", "tm": 95, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 85, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 95, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G0", "tm": 75, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 85, "pred": 63, "pins": 0, "sha": "3a106c0d0c62ea09"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8", "tm": 95, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 85, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 95, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G0", "tm": 74, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 85, "pred": 63, "pins": 0, "sha": "c81f4be946c73066"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8", "tm": 96, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 88, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 96, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G0", "tm": 74, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 88, "pred": 63, "pins": 0, "sha": "2e2613425f849891"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8", "tm": 97, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 95, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 97, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G0", "tm": 66, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 95, "pred": 63, "pins": 0, "sha": "e4db084ca0092f3d"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8", "tm": 97, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 95, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 97, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G0", "tm": 66, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8004DD34", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 95, "pred": 63, "pins": 0, "sha": "02f1e2458b9c0f58"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 66, "pred": 66, "pins": 0, "sha": "f4932f5f3f6bc2f4"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 66, "pred": 66, "pins": 0, "sha": "b16b7d295b6a43b5"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 1, "sha": "da52fd0b41363025"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 70, "pred": 66, "pins": 1, "sha": "6f30188d7cb53005"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 69, "pred": 66, "pins": 1, "sha": "5d4cf8bf891ff220"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 1, "sha": "7422994f03e9104f"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 1, "sha": "a31215aea22b8aa2"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 70, "pred": 66, "pins": 1, "sha": "457f99a76b396c48"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 70, "pred": 66, "pins": 1, "sha": "30301c472c97bc62"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 1, "sha": "541e40b2e1187d5a"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 2, "sha": "aee66bea0e70aab9"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 2, "sha": "d09af9e93cbf34be"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 69, "pred": 66, "pins": 2, "sha": "ce31a8675a351607"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 2, "sha": "73f79eae427e7137"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 2, "sha": "c805b70075872246"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 2, "sha": "a8b0d73992644821"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 2, "sha": "9eb8e37e8023d809"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 70, "pred": 66, "pins": 2, "sha": "d1517d0aefb049e4"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "f8de06895a56c37d"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "29d1c72e11e04483"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "2edbe5b32952cc84"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "5ae4695d9dbac2b9"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 3, "sha": "c6ca788f05401055"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "0d04deef1ce1b1ef"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 3, "sha": "f42ff0162707aa1e"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "74dd95c4aa3dd524"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 70, "pred": 66, "pins": 3, "sha": "0e155605ee389988"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 68, "pred": 66, "pins": 3, "sha": "d71d3f7301476d2c"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 71, "pred": 66, "pins": 3, "sha": "77654dfed1022c18"}
+{"bin": "civ2", "func": "func_8006B7F8", "opt": "-O2 -G8", "tm": 69, "pred": 66, "pins": 0, "sha": "1b1c85ad96a44027"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "44b406a114856559"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "bcaf491fda347a9b"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "9d4b6ce4d708005a"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "4a117fc36d79b522"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "775dbdbda5b6c0d4"}
+{"bin": "civ2", "func": "func_800BE910", "opt": "-O2 -G8", "tm": 68, "pred": 37, "pins": 1, "sha": "ea5d0b3f4a205b55"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 68, "pred": 94, "pins": 0, "sha": "0d0c7dfc7d29eaca"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 68, "pred": 94, "pins": 0, "sha": "9d5af610e4ef238d"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 82, "pred": 94, "pins": 0, "sha": "bf834ed75f41c40e"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 78, "pred": 94, "pins": 1, "sha": "b2a431da166f0f2b"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 77, "pred": 94, "pins": 1, "sha": "b5b4638c65420587"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 72, "pred": 94, "pins": 1, "sha": "c33fb9607bdd274c"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 77, "pred": 94, "pins": 1, "sha": "ef765fe21a2ac5e7"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 78, "pred": 94, "pins": 1, "sha": "65217da18ae8d6b5"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 79, "pred": 94, "pins": 1, "sha": "9137b57f7409ad2f"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 79, "pred": 94, "pins": 1, "sha": "af1cd11efc66083c"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 85, "pred": 94, "pins": 2, "sha": "af008c756dee1d05"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 77, "pred": 94, "pins": 2, "sha": "29c47c9975c88daa"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 79, "pred": 94, "pins": 2, "sha": "e884f1abd439eff6"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 76, "pred": 94, "pins": 2, "sha": "2cea86170ab84337"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 76, "pred": 94, "pins": 2, "sha": "3c599e5ff30dd9da"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 78, "pred": 94, "pins": 2, "sha": "65dd40b389d50583"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 72, "pred": 94, "pins": 2, "sha": "78c116fc8722dd25"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 86, "pred": 94, "pins": 2, "sha": "98fd04d9de02ffcf"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 80, "pred": 94, "pins": 2, "sha": "ce5ed3fbe1502e3b"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 76, "pred": 94, "pins": 2, "sha": "62416719ae316153"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 83, "pred": 94, "pins": 3, "sha": "fd16ba5b04e3dc6c"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 79, "pred": 94, "pins": 3, "sha": "0d8648f632b2ac84"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 81, "pred": 94, "pins": 3, "sha": "42f74e8c602469da"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 80, "pred": 94, "pins": 3, "sha": "8b20a7b57d14eac5"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 84, "pred": 94, "pins": 3, "sha": "ae83f5a033152231"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 79, "pred": 94, "pins": 3, "sha": "2bef6b864217c6e0"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 77, "pred": 94, "pins": 3, "sha": "8f96b1556189be7a"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 81, "pred": 94, "pins": 3, "sha": "b4bb69780257bbdf"}
+{"bin": "civ2", "func": "func_8008D2FC", "opt": "-O2 -G8", "tm": 84, "pred": 94, "pins": 4, "sha": "7e6bf272b5cdcb61"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 71, "pred": 62, "pins": 7, "sha": "5505da72a33d435e"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 62, "pins": 7, "sha": "968219127622cfaf"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 63, "pins": 7, "sha": "f51e9dc97dea07d6"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 63, "pins": 7, "sha": "916da47b123ffe41"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 83, "pred": 63, "pins": 7, "sha": "d3a0caf744df4d0d"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 73, "pred": 65, "pins": 7, "sha": "f19ee9910412da09"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 70, "pred": 66, "pins": 7, "sha": "7774c906c597d63f"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 7, "sha": "3429b3d05a6c5d57"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 83, "pred": 66, "pins": 7, "sha": "b40f95fad0d6771f"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 72, "pred": 67, "pins": 7, "sha": "e22919348e688a35"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 88, "pred": 67, "pins": 7, "sha": "53135942ab7f187c"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 85, "pred": 67, "pins": 7, "sha": "ea9a1d5aedff5d68"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 72, "pred": 67, "pins": 7, "sha": "41131c9504d8ec3c"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 80, "pred": 67, "pins": 7, "sha": "e14d508288185f51"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 77, "pred": 67, "pins": 7, "sha": "addcad652ac3a435"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 91, "pred": 67, "pins": 7, "sha": "01664f36cc88f51e"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 83, "pred": 67, "pins": 7, "sha": "82523c50057ff412"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 57, "pins": 8, "sha": "d9c73647a3883d97"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 89, "pred": 57, "pins": 8, "sha": "e90a736622e71763"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 84, "pred": 57, "pins": 8, "sha": "883ae85832b917cf"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 57, "pins": 8, "sha": "61cd2271a411260e"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 82, "pred": 58, "pins": 8, "sha": "0a88b5e98966a1cb"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 58, "pins": 8, "sha": "3313d418f94c6f78"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 58, "pins": 8, "sha": "f4412eb411696279"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 70, "pred": 58, "pins": 8, "sha": "5dc25bde66318036"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 59, "pins": 8, "sha": "e14047a9852f07b7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 59, "pins": 8, "sha": "86c07c53f8e24ef3"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 59, "pins": 8, "sha": "ef84327c0724cd0d"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 59, "pins": 8, "sha": "089ddc04ac47b0cf"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 81, "pred": 59, "pins": 8, "sha": "30d6889eda933f0f"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 59, "pins": 8, "sha": "2dbeb6ae3e30ef63"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 90, "pred": 59, "pins": 8, "sha": "c0881c7b1d11d3cb"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 86, "pred": 59, "pins": 8, "sha": "828e8779f18beeba"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 81, "pred": 60, "pins": 8, "sha": "c3d858d61a4d8252"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 91, "pred": 60, "pins": 8, "sha": "8928d101851984ca"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 74, "pred": 60, "pins": 8, "sha": "a2fb4297e541c5a9"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 74, "pred": 61, "pins": 8, "sha": "913fa29add68e1b9"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 75, "pred": 62, "pins": 8, "sha": "0c06a886c3733fd3"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 73, "pred": 62, "pins": 8, "sha": "6850fbcb60e54f8a"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 78, "pred": 63, "pins": 8, "sha": "a2361cdfea4000ec"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 76, "pred": 63, "pins": 8, "sha": "2237835be3937832"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 76, "pred": 63, "pins": 8, "sha": "5cbd4282f386acdd"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 82, "pred": 63, "pins": 8, "sha": "2d9b615ebb4e1956"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 89, "pred": 63, "pins": 8, "sha": "167e4f86641cc7b8"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 75, "pred": 63, "pins": 8, "sha": "eda648e29a5a904d"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 61, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 79, "pred": 65, "pins": 8, "sha": "10868458d6043ba0"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 8, "sha": "bf1b0c1042771afd"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O2 -G8", "tm": 70, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 61, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 70, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G0", "tm": 61, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8008F758", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 61, "pred": 65, "pins": 8, "sha": "f3a662e24d0650e7"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "64dd7c67e875723f"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "46e8ad49c6e1f57d"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "9815fea1695e5a6f"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "3c50a51e152d23d4"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "8da6b357c0e9f4d3"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "f56839d98752dd98"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "460559fba936704e"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "7e66abd2220cefc5"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "9190807566276f0e"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 5, "sha": "61d37201da1542d7"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "4fb4ba66189ea957"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "4ecef34e64129d4e"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 5, "sha": "385f46cbc354a198"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "9fc677edb2291532"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "7764e82444ce8958"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "a1f22bc6fa0381b6"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "cc35445fe8609822"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "1cce9a9137d015f2"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "093f6aff3590a03e"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "9c7e27ac651de5ed"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "9dd8c8d4b5920e95"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "0d75a56acfb8b276"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 4, "sha": "47ab85220d84500e"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "b5e7fe1ac157c3f6"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 5, "sha": "52dc44e4dff22fed"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 5, "sha": "b531e293b3f53b07"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "446c5d64867d1815"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 82, "pred": 66, "pins": 5, "sha": "864bcab7e2dca845"}
+{"bin": "civ2", "func": "func_8009FED8", "opt": "-O1 -G8", "tm": 80, "pred": 66, "pins": 5, "sha": "2720bb701fc593e7"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "0677a98d1fa9b047"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "ce0dcbc2f8ad9236"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 85, "pred": 62, "pins": 2, "sha": "66978f750e0f87af"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 85, "pred": 62, "pins": 2, "sha": "6fe8c21088e25126"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 64, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "0d0ead13c75d1604"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "3c9fed098d9fe3de"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "5411831659809b89"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "df6653664c3d8ab3"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "ecf7244713588ac2"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 85, "pred": 62, "pins": 2, "sha": "3f3dc7c024942144"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 87, "pred": 62, "pins": 2, "sha": "e4c313ca6e231778"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 84, "pred": 62, "pins": 2, "sha": "cefd44facb164abf"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "569b6ed159850be1"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "ae880388c90816db"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "be82f1a968af1ccb"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "2796b3e089ca4340"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "b7187da33ba41194"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 85, "pred": 62, "pins": 2, "sha": "867aa0dd7aedf4ea"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "654b5c1b5ae70bf0"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 64, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 64, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "922e2ade48f4c77c"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 64, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 84, "pred": 62, "pins": 2, "sha": "8fec5eb4dc3ef327"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 85, "pred": 62, "pins": 2, "sha": "88374893898511c4"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "1baa72e7aa160d3e"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "e752badb9bf1487b"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "0c54685421fcb729"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 81, "pred": 62, "pins": 2, "sha": "a99a30f8f9d33655"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "f8096a1fc7b01982"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8", "tm": 83, "pred": 62, "pins": 2, "sha": "fadc81908d82ac02"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8", "tm": 94, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 64, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 94, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G0", "tm": 64, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 64, "pred": 62, "pins": 2, "sha": "349bbf89f693e1ab"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8", "tm": 94, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 64, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 94, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G0", "tm": 64, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 64, "pred": 62, "pins": 2, "sha": "2e08f28576f5be0d"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8", "tm": 94, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 64, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 94, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G0", "tm": 64, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 64, "pred": 62, "pins": 2, "sha": "3772a8086eb17628"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8", "tm": 94, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 64, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 94, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G0", "tm": 64, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800996A4", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 64, "pred": 62, "pins": 2, "sha": "b208ee36ad053af6"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 129, "pred": 42, "pins": 0, "sha": "10ba73430d4f0cd0"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 141, "pred": 42, "pins": 0, "sha": "a60ef8b44c1b4408"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 135, "pred": 42, "pins": 1, "sha": "9e398d5e530ae13a"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 133, "pred": 42, "pins": 1, "sha": "54a1e4ffe93fcc4b"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 131, "pred": 42, "pins": 1, "sha": "d101999339ec9026"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 99, "pred": 42, "pins": 1, "sha": "8c1f746c1b39c533"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 141, "pred": 42, "pins": 1, "sha": "f09038c6bc173218"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 143, "pred": 42, "pins": 1, "sha": "cbe407564486cd12"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 135, "pred": 42, "pins": 1, "sha": "15bff99c3042ad03"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 87, "pred": 42, "pins": 1, "sha": "bb7927c95377da31"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 87, "pred": 42, "pins": 2, "sha": "aabb3f1af58adc63"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 141, "pred": 42, "pins": 2, "sha": "48df77e4ad86bb65"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 136, "pred": 42, "pins": 2, "sha": "6d82488600702a0c"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 140, "pred": 42, "pins": 2, "sha": "77c9b3e644f681a6"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 99, "pred": 42, "pins": 2, "sha": "b687bb333e072bd7"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 143, "pred": 42, "pins": 2, "sha": "6c57598b9d270917"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 141, "pred": 42, "pins": 3, "sha": "e29e8786edb980e1"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 141, "pred": 42, "pins": 3, "sha": "12c9b1ba7ff27d19"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 137, "pred": 42, "pins": 0, "sha": "25a4c8df6221445f"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 131, "pred": 42, "pins": 0, "sha": "ffcf664932bb9b7b"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 135, "pred": 42, "pins": 0, "sha": "8a910a2379f9e203"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 87, "pred": 42, "pins": 1, "sha": "e345435783b05317"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 87, "pred": 42, "pins": 1, "sha": "7f28a8dd4dbb9d20"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 99, "pred": 42, "pins": 1, "sha": "cbf3a92440497a26"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 140, "pred": 42, "pins": 1, "sha": "e42034ef15639fa6"}
+{"bin": "civ2", "func": "func_800600D4", "opt": "-O1 -G8", "tm": 99, "pred": 42, "pins": 1, "sha": "036ce1ac5ee042dd"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 93, "pred": 57, "pins": 3, "sha": "f5c9156677e3785c"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 84, "pred": 57, "pins": 3, "sha": "51f6d8ef718f3a39"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 90, "pred": 57, "pins": 3, "sha": "f1c37626922e2eb6"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 88, "pred": 57, "pins": 3, "sha": "1108f7144cc2d829"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": null, "pred": 57, "pins": 3, "sha": "37d76f314f156db1"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 87, "pred": 57, "pins": 3, "sha": "b994d6cd5064af56"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 92, "pred": 55, "pins": 4, "sha": "cfa51d33f241b78b"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 89, "pred": 55, "pins": 4, "sha": "be86c0f6dab3d8ce"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 88, "pred": 55, "pins": 4, "sha": "5731ef28ead8ac29"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 87, "pred": 55, "pins": 4, "sha": "060f48c362ee6720"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 88, "pred": 55, "pins": 4, "sha": "769c094d5557c9dc"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 89, "pred": 55, "pins": 4, "sha": "e6ba0586366d451d"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 89, "pred": 55, "pins": 4, "sha": "96c1dfda4c9faadf"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 99, "pred": 55, "pins": 4, "sha": "9c9ea0ff5eed38f0"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 87, "pred": 55, "pins": 4, "sha": "42f78bf48d22c895"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 89, "pred": 55, "pins": 4, "sha": "fe9a72ee24cb258b"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 87, "pred": 56, "pins": 4, "sha": "4348e505f82d0170"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 87, "pred": 56, "pins": 4, "sha": "3a0de4133c558b09"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 89, "pred": 56, "pins": 4, "sha": "7bb65a1198e15c36"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": null, "pred": 56, "pins": 4, "sha": "2f4189fb77a830c7"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 96, "pred": 56, "pins": 4, "sha": "9e8fb6cb143a22f3"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 57, "pins": 4, "sha": "2205ce4c87271df1"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 91, "pred": 57, "pins": 4, "sha": "d900efefe26e6875"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": null, "pred": 57, "pins": 4, "sha": "3ce65d95f4cc0f29"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 90, "pred": 57, "pins": 4, "sha": "4769ec60ccb013c8"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 57, "pins": 4, "sha": "76a1b7560a529c3d"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 91, "pred": 57, "pins": 4, "sha": "fb0fa0e52b6ac4a3"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 91, "pred": 57, "pins": 4, "sha": "9942e487b3fa1553"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 96, "pred": 57, "pins": 4, "sha": "d439d56142002337"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "a218b63654034033"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 91, "pred": 53, "pins": 5, "sha": "b6aa8bf1759e489a"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 99, "pred": 53, "pins": 5, "sha": "815930f1ce00c826"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "63e7c6bbc3667484"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 105, "pred": 53, "pins": 5, "sha": "f8cfa9f9b658a0cf"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 105, "pred": 53, "pins": 5, "sha": "b2eec8ca0417cde9"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "eafa531b55e17e3e"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": null, "pred": 53, "pins": 5, "sha": "b2f40c8995be5df2"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 90, "pred": 53, "pins": 5, "sha": "f265daa75829c6f3"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": null, "pred": 53, "pins": 5, "sha": "fc764e3d561067fd"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 83, "pred": 57, "pins": 3, "sha": "7d3678d0ce7ebc00"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "0ca2de55eedf96d4"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 90, "pred": 53, "pins": 5, "sha": "18f2bb1f9898ba61"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "24f2bf6cd3274e8b"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 100, "pred": 53, "pins": 5, "sha": "6f077ad3ddf1a10a"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 99, "pred": 53, "pins": 5, "sha": "dffe9c42d1e44d3b"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 92, "pred": 53, "pins": 5, "sha": "c83f890b96b42786"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 95, "pred": 53, "pins": 5, "sha": "73f9a0dcd5f099b4"}
+{"bin": "civ2", "func": "func_80071828", "opt": "-O2 -G8", "tm": 92, "pred": 53, "pins": 5, "sha": "8ae270ae23d89164"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 87, "pred": 63, "pins": 2, "sha": "70e6b0c40ff4618e"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 3, "sha": "af16f64fd36e55b7"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "4b821e605d3021b1"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 3, "sha": "e735a85301c81053"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 89, "pred": 63, "pins": 4, "sha": "0974c0ecf8fb9d44"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 4, "sha": "b8c96dc6d9e9fba4"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 74, "pred": 63, "pins": 4, "sha": "66fb449543b788ba"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 4, "sha": "d9e358587269b07a"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 3, "sha": "f5a8ffa496551f5c"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 3, "sha": "8b67086cfc46d637"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 89, "pred": 63, "pins": 3, "sha": "c7140f2afa06f832"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 88, "pred": 63, "pins": 3, "sha": "1f92b1cd69959c06"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8", "tm": 68, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 2, "sha": "2cd6163fc1e21c27"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 3, "sha": "ad59aa648eb794ab"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 3, "sha": "65a8787dd229b4b3"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 3, "sha": "32704c14626d7bcf"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 3, "sha": "0aa53ca40357dcbc"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8", "tm": 75, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns2", "tm": 68, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O2 -G8 -fno-strength-reduce", "tm": 75, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G0", "tm": 68, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
+{"bin": "civ2", "func": "func_800D831C", "opt": "-O1 -G8 -fno-schedule-insns", "tm": 68, "pred": 63, "pins": 3, "sha": "7690cfc884ff1818"}
