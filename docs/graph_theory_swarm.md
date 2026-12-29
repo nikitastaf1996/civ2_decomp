@@ -275,3 +275,11 @@ sampling missed. Residual diffs on the flat five are structural.
 GPU progress at last checkpoint: 522 rows / 376 scored / 204
 improved / 0 exact (unchanged by the DP run; jdp draft not yet
 spliced or folded into progress).
+
+Addendum: sweep of the remaining tw<=1 diff<=30 cohort (func_800184C0,
+800A8F94, 8001B428, 80095F14, 8001CBB8, 800857CC, 8001C2D8, 800B097C)
+produced no new jdp drafts -- all flat. DP total: 1 improvement in
+14 funcs tried (func_800C67FC 11->7). On ES-optimized drafts pinning
+is exhausted; residuals are structural (expressions/literals) and
+belong to segment-local mutation search (segment_search Phase B /
+KB families), exact-verified.
