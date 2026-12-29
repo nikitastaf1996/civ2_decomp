@@ -1,0 +1,7 @@
+{
+ "func_80089724": {
+  "bin": "civ2",
+  "opt": "-O1 -G8",
+  "code": "void *memcpy();\ns32 func_800894F4(M2C_UNK);                         /* extern */\nM2C_UNK func_800C6E70__func_80089724(s32, s32) __asm__(\"func_800C6E70\");                    /* extern */\nM2C_UNK func_800E1E64(s32, M2C_UNK *);              /* extern */\nextern M2C_UNK D_80158804;\nextern M2C_UNK D_80158808;\nextern M2C_UNK D_8015880C;\n\nvoid func_80089724(s32 arg0, M2C_UNK arg1) {\n    register s32 temp_ret __asm__(\"$16\");\n    register s32 var_s1 __asm__(\"$17\");\n    register M2C_UNK var_s2 __asm__(\"$18\");\n    register s32 var_s1_c1 __asm__(\"$17\");\n    register s32 temp_ret_c1 __asm__(\"$17\");\n    var_s2 = arg0;\n\n    temp_ret = (s32)(func_800894F4(arg1));\n    temp_ret_c1 = temp_ret;\n    var_s1 = (u32)(temp_ret_c1);\n    if (var_s1 >= 0x64) {\n        func_800C6E70__func_80089724(var_s2, temp_ret_c1 / 100);\n        func_800E1E64(var_s2, &D_80158804);\n        var_s1 = (s32)(temp_ret_c1 % 100);\n    var_s1_c1 = var_s1;\n        if (var_s1_c1 < 0xA) {\n            func_800E1E64(var_s2, &D_80158808);\n        }\n    }\n    func_800C6E70__func_80089724(var_s2, var_s1_c1);\n    func_800E1E64(var_s2, &D_8015880C);\n}\n\n"
+ }
+}

@@ -176,7 +176,19 @@ def main():
         # Drop trailing alignment padding, but never the delay-slot nop of the final
         # `jr $ra`: trimming it makes every function look one instruction short.
         if len(cand) > len(tgt):
+            # Trim only *excess* trailing zero words: popping every trailing zero
+            # also removes the genuine delay-slot nop after the final `jr $ra`
+            # whenever the candidate is longer than the target, which then reads
+            # as a phantom missing-nop diff at the end of the function.
+            tgt_zeros = 0
+            while tgt_zeros < len(tgt) and tgt[-1 - tgt_zeros][0] == 0:
+                tgt_zeros += 1
             while len(cand) > len(tgt) and cand[-1][0] == 0:
+                cand_zeros = 0
+                while cand_zeros < len(cand) and cand[-1 - cand_zeros][0] == 0:
+                    cand_zeros += 1
+                if cand_zeros <= tgt_zeros:
+                    break
                 cand.pop()
         a = [norm(t) for _w, t in cand]
         b = [norm(t) for _w, t in tgt]
