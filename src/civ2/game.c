@@ -4,6 +4,7 @@ void *memcpy();
 register u32 var_s6 __asm__("$22");
 register s32 var_s7 __asm__("$23");
 register u32 *var_a0 __asm__("$4");
+register u32 *var_a1 __asm__("$5");
 register s32 var_zero __asm__("$0");
 
 
@@ -15597,13 +15598,76 @@ void func_800E026C() {
     } while (var_v1 != 0);
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800E028C);
+void func_800E028C(M2C_UNK arg0, u32 *arg1) {
+    void *memcpy();
+    register u32 var_v0 __asm__("$2");
+    s32 temp_v1;
+    var_a1 = arg1;
+    var_v0 &= 1;
+    var_v0 <<= var_s7;
+    var_s7 += 1;
+    temp_v1 = (u32)var_s7 < 0x20;
+    var_s6 |= var_v0;
+    if (temp_v1 == 0) {
+        *var_a1 = var_s6;
+        var_a1++;
+        var_s6 = 0;
+        var_s7 = 0;
+    }
+}
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800E02BC);
+void func_800E02BC(M2C_UNK arg0, u32 *arg1) {
+    void *memcpy();
+    register u32 var_v0 __asm__("$2");
+    s32 temp_v1;
+    var_a1 = arg1;
+    var_v0 &= 0xFF;
+    temp_v1 = var_v0 << var_s7;
+    var_s6 |= temp_v1;
+    var_s7 += 8;
+    temp_v1 = (u32)var_s7 < 0x20;
+    if (temp_v1 == 0) {
+        *var_a1 = var_s6;
+        var_a1++;
+        var_s7 -= 0x20;
+        temp_v1 = 8 - var_s7;
+        var_s6 = var_v0 >> temp_v1;
+    }
+}
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800E02F4);
+void func_800E02F4(M2C_UNK arg0, u32 *arg1) {
+    void *memcpy();
+    register u32 var_v0 __asm__("$2");
+    s32 temp_v1;
+    var_a1 = arg1;
+    var_v0 &= 0xFFF;
+    temp_v1 = var_v0 << var_s7;
+    var_s6 |= temp_v1;
+    var_s7 += 0xC;
+    temp_v1 = (u32)var_s7 < 0x20;
+    if (temp_v1 == 0) {
+        *var_a1 = var_s6;
+        var_a1++;
+        var_s7 -= 0x20;
+        temp_v1 = 0xC - var_s7;
+        var_s6 = var_v0 >> temp_v1;
+    }
+}
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800E032C);
+s32 func_800E032C(u32 *arg0) {
+    void *memcpy();
+    register s32 var_v0 __asm__("$2");
+    var_a0 = arg0;
+    var_v0 = var_s6 & 1;
+    var_s7 -= 1;
+    var_s6 >>= 1;
+    if (var_s7 == 0) {
+        var_s6 = *var_a0;
+        var_a0++;
+        var_s7 = 0x20;
+    }
+    return var_v0;
+}
 
 s32 func_800E0350(u32 *arg0) {
     void *memcpy();
