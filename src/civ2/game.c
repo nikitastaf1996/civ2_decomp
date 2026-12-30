@@ -1877,7 +1877,7 @@ s32 func_8005B750(s32 arg0, s32 arg1) {
 /* @CFLAGS: -O1 -G0 */
 
 s32 func_8005B7F4(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
-    s32 func_80089B20(s32 arg0, s32 arg1);
+    s32 func_80089B20();
     s32 func_800CEE9C();
     extern M2C_UNK D_80113ED0;
     extern M2C_UNK D_80113ED2;
