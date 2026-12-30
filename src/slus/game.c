@@ -2678,7 +2678,7 @@ void func_8002B590(s32 arg0) {
 }
 
 void func_8002B5E8() {
-
+    void *memcpy();
 }
 
 
