@@ -7484,7 +7484,7 @@ s32 func_80098848(arg0, arg1)
     s32 arg1;
 {
     u32 func_80098404();
-    u8 func_800985A4();
+    s32 func_800985A4();
     if ((func_800985A4(arg0, arg1) & 0x42) == 2) {
         return func_80098404(arg0, arg1);
     }
@@ -7493,7 +7493,7 @@ s32 func_80098848(arg0, arg1)
 
 s32 func_80098898(s32 arg0, s32 arg1) {
     u32 func_80098404();
-    u8 func_800985A4();
+    s32 func_800985A4();
     if ((func_800985A4(arg0, arg1) & 0x42) == 0x42) {
         return func_80098404(arg0, arg1);
     }
@@ -7502,7 +7502,7 @@ s32 func_80098898(s32 arg0, s32 arg1) {
 
 s32 func_800988E8(s32 arg0, s32 arg1) {
     u32 func_80098404();
-    u8 func_800985A4();
+    s32 func_800985A4();
     s32 res;
 
     if (func_800985A4(arg0, arg1) & 1) {
@@ -7530,7 +7530,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80098BB4);
 
 
 void func_80098CB8(s32 arg0, M2C_UNK arg1) {
-    u8 func_800985A4();
+    s32 func_800985A4();
     void func_800985C8(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
     void func_80098624(s32 arg0, M2C_UNK arg1, s32 arg2);
     extern u16 D_8011A27C[];
