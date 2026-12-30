@@ -104,6 +104,11 @@
   "code": "void func_80016AF4(s32 arg0) {\n    void *memcpy();\n    extern s32 *D_80158864;\n    s32 temp_v1;\n    s32 temp_a1;\n\n    if (arg0 >= 0) {\n        if (arg0 != 0) {\n            temp_v1 = (s32)D_80158864;\n            do {\n                M2C_FIELD((void *)temp_v1, s32 *, 0x34) += 0x4000000;\n                arg0 -= 1;\n            } while (arg0 != 0);\n        }\n    } else {\n        temp_a1 = (s32)D_80158864;\n        do {\n            temp_v1 = M2C_FIELD((void *)temp_a1, s32 *, 0x34);\n            if (0x3FFFFFFU < (u32)temp_v1) {\n                M2C_FIELD((void *)temp_a1, s32 *, 0x34) = temp_v1 + 0xFC000000;\n            }\n            arg0 += 1;\n        } while (arg0 != 0);\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_80016B6C": {
+  "bin": "civ2",
+  "code": "void func_80016B6C(void) {\n    void *memcpy();\n    extern s32 D_80158588;\n    extern s32 D_8015858C;\n    extern s32 func_8001470C(s32 arg0);\n    extern void func_800146C8(s32 arg0, s32 arg1);\n    s32 temp_s0;\n    s32 temp_v0;\n    s32 temp_sp[2];\n\n    D_8015858C = D_80158588;\n    if (D_80158588 > 0) {\n        temp_s0 = 0;\n        do {\n            if (func_8001470C(temp_s0) == 0) {\n                func_800146C8(temp_s0, 1);\n            }\n            temp_s0 += 1;\n        } while (temp_s0 < D_8015858C);\n    }\n    temp_s0 = D_8015858C;\n    if (temp_s0 < 0x10) {\n        do {\n            func_800146C8(temp_s0, 0);\n            temp_s0 += 1;\n        } while (temp_s0 < 0x10);\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80016BFC": {
   "bin": "civ2",
   "code": "s32 func_80016BFC(s32 arg0) {\n    void *memcpy();\n    s32 temp_v1;\n\n    temp_v1 = 4;\n    if (arg0 > 0) {\n        temp_v1 = 5;\n    }\n    if (arg0 >= 2) {\n        temp_v1 += 1;\n    }\n    if (arg0 >= 3) {\n        temp_v1 += 1;\n    }\n    if (arg0 >= 5) {\n        temp_v1 += 1;\n    }\n    return temp_v1;\n}\n",
@@ -552,6 +557,16 @@
  "func_8007D6C4": {
   "bin": "civ2",
   "code": "void func_8007D6C4(s32 arg0) {\n    void *memcpy();\n    extern s16 D_8010D6B4[];\n    extern s16 D_8010D6B6[];\n    extern s32 func_8007D464(s32 arg0, s32 arg1, s32 arg2);\n    extern void func_8007CEDC(s32 arg0, s32 arg1);\n    s32 temp_a0;\n    s32 temp_a1;\n    s32 temp_s0;\n    s32 temp_s1;\n    s32 temp_s2;\n    s32 temp_v0;\n\n    temp_s2 = arg0;\n    temp_s0 = 1;\n    temp_v0 = temp_s2 << 1;\n    temp_v0 += temp_s2;\n    temp_v0 <<= 2;\n    temp_v0 += temp_s2;\n    temp_s1 = temp_v0 << 1;\n    do {\n        temp_a0 = *(s16 *)((s32)&D_8010D6B4[0] + temp_s1);\n        temp_a1 = *(s16 *)((s32)&D_8010D6B6[0] + temp_s1);\n        if (func_8007D464(temp_a0, temp_a1, temp_s0) != 0) {\n            func_8007CEDC(temp_s2, temp_s0);\n        }\n        temp_s0 += 1;\n    } while (temp_s0 < 8);\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_8007D750": {
+  "bin": "civ2",
+  "code": "s32 func_8007D750(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern u8 D_8010D6BA[];\n    extern s32 func_8007B798(s32 arg0);\n    extern s32 func_8007B6FC(s32 arg0);\n    s32 temp_a0;\n    s32 temp_s0;\n    s32 temp_s1;\n    s32 temp_v0;\n\n    temp_s1 = arg1;\n    temp_s0 = 0;\n    temp_a0 = func_8007B798(arg0);\n    while (temp_a0 >= 0) {\n        temp_v0 = temp_a0 << 1;\n        temp_v0 += temp_a0;\n        temp_v0 <<= 2;\n        temp_v0 += temp_a0;\n        temp_v0 <<= 1;\n        if (D_8010D6BA[temp_v0] == temp_s1) {\n            temp_s0 = 1;\n            break;\n        }\n        temp_a0 = func_8007B6FC(temp_a0);\n    }\n    return temp_s0;\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_8007DBC8": {
+  "bin": "civ2",
+  "code": "s32 func_8007DBC8(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern u8 D_8010D6BA[];\n    extern s8 D_8010D28E[];\n    extern s32 func_8007B798(s32 arg0);\n    extern s32 func_8007B6FC(s32 arg0);\n    s32 temp_a0;\n    s32 temp_s0;\n    s32 temp_s1;\n    register s32 temp_v0 __asm__(\"$2\");\n    s32 temp_v1;\n\n    temp_s1 = arg1;\n    temp_s0 = 0;\n    temp_a0 = func_8007B798(arg0);\n    while (temp_a0 >= 0) {\n        temp_v0 = temp_a0 << 1;\n        temp_v0 += temp_a0;\n        temp_v0 <<= 2;\n        temp_v0 += temp_a0;\n        temp_v0 <<= 1;\n        temp_v1 = D_8010D6BA[temp_v0];\n        temp_v0 = temp_v1 << 2;\n        temp_v0 += temp_v1;\n        temp_v0 <<= 2;\n        if (*(s8 *)((s32)&D_8010D28E[0] + temp_v0) == temp_s1) {\n            temp_s0 += 1;\n        }\n        temp_a0 = func_8007B6FC(temp_a0);\n    }\n    return temp_s0;\n}\n",
   "opt": "-O1 -G8"
  },
  "func_8007E648": {
