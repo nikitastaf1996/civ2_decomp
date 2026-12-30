@@ -13671,7 +13671,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800C7D04);
 
 void func_800C7F40(void *arg0, s32 arg1) {
     s32 func_80066074(s16);                             /* extern */
-    void func_800662B4(s32 arg0, s32 arg1);
+    void func_800662B4();
     void func_800C6B2C();
     void func_800C6B34();
     void func_800C6BDC(s32 arg0);
