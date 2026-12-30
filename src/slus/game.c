@@ -2540,7 +2540,32 @@ INCLUDE_RODATA("asm/us/slus/nonmatchings/game", D_800172E0);
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002B300);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002B45C);
+void func_8002B45C(s32 arg0, s32 arg1, s32 arg2) {
+    void *memcpy();
+    s32 VSync();
+    void ClearImage(void *, s32, s32, s32);
+    void SetDispMask(s32);
+    s16 temp_sp[4];
+    register s32 var_s0 __asm__("$16");
+    register s32 var_s1 __asm__("$17");
+    register s32 var_s2 __asm__("$18");
+
+    var_s0 = arg0;
+    var_s1 = arg1;
+    var_s2 = arg2;
+    VSync(0);
+    temp_sp[0] = 0;
+    temp_sp[1] = 0;
+    temp_sp[2] = 0x200;
+    temp_sp[3] = 0x1E0;
+    ClearImage(temp_sp, var_s0 & 0xFF, var_s1 & 0xFF, var_s2 & 0xFF);
+    SetDispMask(1);
+    var_s0 = 0;
+    do {
+        VSync(0);
+        var_s0 += 1;
+    } while (var_s0 < 0x1E);
+}
 
 void func_8002B4F0() {
 
