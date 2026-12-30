@@ -1,0 +1,61 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+extern u16 D_8012A0E4[];
+extern u16 D_8012A0E6[];
+extern u16 D_8012A0E0[];
+extern u16 D_8014C228[];
+extern s32 D_8012C888;
+extern s16 D_8012C88C;
+extern s16 D_8012C88E;
+extern s16 D_8012C890;
+extern s16 D_8012C892;
+extern u8 D_8012C896;
+extern u8 D_8012C897;
+void func_8001B074(s32 arg0, s32 arg1, s32 arg2);
+void func_800270FC(s32 arg0, s32 arg1) {
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+
+    temp_a1 = arg1 & 0xFFFF;
+    temp_a1 += 0x11E;
+    temp_v1 = temp_a1 << 3;
+    temp_v1 += temp_a1;
+    temp_v1 <<= 2;
+    temp_v0 = *(u16 *)((s32)D_8012A0E4 + temp_v1);
+    temp_v0 += 4;
+    *(u16 *)((s32)D_8012A0E4 + temp_v1) = temp_v0;
+    temp_v0 = *(u16 *)((s32)D_8012A0E6 + temp_v1);
+    temp_v0 += 4;
+    *(u16 *)((s32)D_8012A0E6 + temp_v1) = temp_v0;
+    temp_a1 = arg0 & 0xFFFF;
+    temp_a1 += 0x11E;
+    temp_v1 = temp_a1 << 3;
+    temp_v1 += temp_a1;
+    temp_v1 <<= 2;
+    temp_s0 = *(u16 *)((s32)D_8012A0E4 + temp_v1);
+    temp_s1 = *(u16 *)((s32)D_8012A0E6 + temp_v1);
+    temp_v0 = temp_s0 - 4;
+    *(u16 *)((s32)D_8012A0E4 + temp_v1) = temp_v0;
+    temp_v0 = *(u16 *)((s32)D_8012A0E6 + temp_v1);
+    temp_v0 -= 4;
+    *(u16 *)((s32)D_8012A0E6 + temp_v1) = temp_v0;
+    temp_a0 = (s32)D_8012A0E0;
+    temp_a1 = (s32)D_8014C228;
+    temp_a2 = 0x11A;
+    func_8001B074(temp_a0, temp_a1, temp_a2);
+    temp_v0 = D_8012C888;
+    temp_v0 |= 0x40000000;
+    D_8012C888 = temp_v0;
+    D_8012C88C = temp_s0;
+    D_8012C88E = temp_s1;
+    D_8012C890 = 0x50;
+    D_8012C892 = 0x14;
+    D_8012C896 = 0x50;
+    D_8012C897 = 0xB4;
+}
