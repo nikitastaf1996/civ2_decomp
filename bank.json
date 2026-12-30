@@ -9,6 +9,11 @@
   "code": "void func_800142A4(void) {\n    void *memcpy();\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800144FC": {
+  "bin": "civ2",
+  "code": "void func_800144FC(void) {\n    void *memcpy();\n    u8 temp_sp[24];\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80014514": {
   "bin": "civ2",
   "code": "void func_80014514(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    __asm__ volatile(\"sw %0,0($sp)\\n\\tsw %1,4($sp)\\n\\tsw %2,8($sp)\\n\\tsw %3,12($sp)\" :: \"r\"(arg0), \"r\"(arg1), \"r\"(arg2), \"r\"(arg3));\n}\n",
