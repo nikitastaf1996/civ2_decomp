@@ -1534,7 +1534,7 @@ void func_800473D4() {
 
 
 void func_800473FC() {
-    s8 * func_800A2310();
+    s32 func_800A2310();
     extern M2C_UNK D_8010BC94;
     func_800A2310(&D_8010BC94, 0x1000);
 }
@@ -3289,7 +3289,7 @@ void func_8007BEAC(s32 arg0, s32 arg1, s32 arg2) {
 
 void func_8007BF24(s32 arg0, s32 arg1) {
     void func_800CEBFC();
-    void func_800CEC14(s16 *arg0, u16 *arg1);
+    void func_800CEC14();
     s32 func_8007B6FC();
     extern M2C_UNK D_8010D6CC;
     extern u8 D_8010D6CA[];
