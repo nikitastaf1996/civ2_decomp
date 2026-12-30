@@ -4484,7 +4484,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80088898);
 /* @CFLAGS: -O2 -G8 -fno-schedule-insns2 */
 
 void func_80088B78(s32 arg0, M2C_UNK arg1) {
-    void func_800CEF1C(s32 arg0, s32 *arg1, s32 *arg2);
+    void func_800CEF1C();
     extern M2C_UNK D_8010CC6B;
     s32 sp10;
     u8 sp14;
@@ -7554,7 +7554,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80098D4C);
 /* Same shape as the matched func_80088B78: the chained address arithmetic has to be
    split into two statements, and the byte is read through a u8 pointer. */
 s32 func_80099004(s32 arg0, M2C_UNK arg1) {
-    void func_800CEF1C(s32 arg0, s32 *arg1, s32 *arg2);
+    void func_800CEF1C();
     extern M2C_UNK D_8010CC6B;
     s32 sp10;
     s32 sp14;
