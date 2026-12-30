@@ -514,6 +514,11 @@
   "code": "s32 func_800CEBD4(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    if (arg0 < arg1) {\n        arg0 = arg1;\n    }\n    if (arg2 < arg0) {\n        arg0 = arg2;\n    }\n    return arg0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800CED94": {
+  "bin": "civ2",
+  "code": "s32 func_800CED94(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    extern u16 D_8011A250;\n    extern u16 D_8011C308;\n    s32 temp_v0;\n    s32 temp_v0_2;\n    arg0 -= arg2;\n    if (arg0 <= 0) {\n        arg0 = ~arg0 + 1;\n    }\n    if ((D_8011A250 & 0x8000) == 0) {\n        temp_v0 = D_8011C308;\n        temp_v0_2 = (s16)temp_v0;\n        temp_v0 = ((s32)(temp_v0 << 0x10)) >> 0x11;\n        if (temp_v0 < arg0) {\n            arg0 = temp_v0_2 - arg0;\n        }\n    }\n    arg1 -= arg3;\n    if (arg1 <= 0) {\n        arg1 = ~arg1 + 1;\n    }\n    return (arg0 + arg1) >> 1;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800CEE38": {
   "bin": "civ2",
   "code": "s32 func_800CEE38(s32 arg0, s32 arg1) {\n    void *memcpy();\n    s32 temp_v1;\n    s32 temp_v0;\n\n    temp_v0 = arg0;\n    if (arg0 <= 0) {\n        temp_v0 = ~arg0 + 1;\n    }\n    arg0 = temp_v0;\n    temp_v0 = arg1;\n    if (arg1 <= 0) {\n        temp_v0 = ~arg1 + 1;\n    }\n    arg1 = temp_v0;\n    temp_v1 = (s32) (arg0 + arg1) >> 1;\n    if (arg1 >= arg0) {\n        return arg1 - ((s32) ((temp_v1 - arg0) + 1) >> 1);\n    }\n    return arg0 - ((s32) ((temp_v1 - arg1) + 1) >> 1);\n}\n",
