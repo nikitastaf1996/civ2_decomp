@@ -119,6 +119,11 @@
   "code": "void func_800185CC(s32 arg0) {\n    void *memcpy();\n    extern s32 CdControl(s32 arg0, s32 arg1, s32 arg2);\n    extern s32 VSync(s32 arg0);\n    extern s32 CdRead2(s32 arg0);\n    s32 temp_s0;\n    u8 temp_sp[8];\n\n    temp_s0 = arg0;\nloop_1:\n    while (CdControl(2, temp_s0, 0) == 0) {\n    }\n    temp_sp[0] = 0;\n    while (CdControl(0xE, (s32)temp_sp, 0) == 0) {\n    }\n    VSync(3);\n    if (CdRead2(0x160) == 0) {\n        goto loop_1;\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001863C": {
+  "bin": "slus",
+  "code": "void func_8001863C(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    extern u8 D_80056598[];\n    extern void SsSetSerialAttr(s32 arg0, s32 arg1, s32 arg2);\n    extern void SsSetSerialVol(s32 arg0, s32 arg1, s32 arg2);\n    extern void SsSetMVol(s32 arg0, s32 arg1);\n    extern void DecDCTReset(s32 arg0);\n    extern void DecDCToutCallback(s32 arg0);\n    extern void StSetRing(void *arg0, s32 arg1);\n    extern void StSetStream(s32 arg0, s32 arg1, s32 arg2, s32 arg3);\n    extern void func_800185CC(s32 arg0);\n    s32 temp_s0;\n    s32 temp_s1;\n    s32 temp_s2;\n    s32 temp_sp;\n    s32 temp_sp_pad[2];\n\n    temp_s2 = arg0;\n    temp_s1 = arg1;\n    temp_s0 = arg2;\n    SsSetSerialAttr(0, 0, 1);\n    SsSetSerialVol(0, 0x5F, 0x5F);\n    SsSetMVol(0x7F, 0x7F);\n    DecDCTReset(0);\n    DecDCToutCallback(temp_s1);\n    StSetRing(&D_80056598[0], 0x20);\n    __asm__ volatile(\"sw $zero, 16($sp)\" ::: \"memory\");\n    StSetStream(M2C_FIELD(temp_s0, s32 *, 4), M2C_FIELD(temp_s0, s32 *, 8), -1, 0);\n    func_800185CC(temp_s2);\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80019D9C": {
   "bin": "slus",
   "code": "void func_80019D9C(void) {\n    void *memcpy();\n    extern u8 D_8012A038;\n    extern void func_8001B608(void *arg0, s32 arg1);\n    extern s32 CdGetToc(void *arg0);\n    func_8001B608(&D_8012A038, 0x60);\n    CdGetToc(&D_8012A038);\n}\n",
