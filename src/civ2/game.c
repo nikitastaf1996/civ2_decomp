@@ -1396,7 +1396,7 @@ void func_80045CA0() {
     void func_800A28D0();
     void func_800A28F0();
     M2C_UNK func_800A29BC(); /* extern */
-    M2C_UNK func_800A2A68(); /* extern */
+    void func_800A2A68();
     void func_800A83A4();
     s32 func_800A83F0();
     void * func_800A8560();
@@ -1500,7 +1500,7 @@ void func_80045CA0() {
 
 
 void func_80046688(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
-    M2C_UNK func_800A2A68(); /* extern */
+    void func_800A2A68();
     void func_800A2C28();
     extern M2C_UNK D_8010BC94;
     func_800A2C28(&D_8010BC94, arg0, arg1);
@@ -1508,7 +1508,7 @@ void func_80046688(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
 }
 
 void func_800466E4(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
-    M2C_UNK func_800A2A68(M2C_UNK *, s32, M2C_UNK);
+    void func_800A2A68();
     M2C_UNK func_800A2C28(M2C_UNK *, s32, M2C_UNK *);
     M2C_UNK func_800AB0CC(M2C_UNK *, M2C_UNK *);
     M2C_UNK func_800C6B2C(M2C_UNK *);
@@ -9719,7 +9719,40 @@ void func_800A29BC(void *arg0, s32 arg1, s32 arg2) {
 }
 
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A2A68);
+void func_800A2A68(arg0, arg1, arg2)
+    void *arg0;
+    M2C_UNK arg1;
+    s32 arg2;
+{
+    void *memcpy();
+    void * func_800A2444__func_800A2A68() __asm__("func_800A2444");
+    void func_800A28E0__func_800A2A68(void *, M2C_UNK) __asm__("func_800A28E0");
+    s32 temp_a1;
+    s32 temp_s0;
+    register s32 temp_v0_2 __asm__("$2");
+    s32 temp_v0_3;
+    s32 var_v0;
+    void *temp_v0;
+
+    temp_v0 = func_800A2444__func_800A2A68();
+    temp_s0 = arg2 != 0;
+    if (temp_v0 != NULL) {
+        temp_v0_2 = M2C_FIELD(temp_v0, s32 *, 8);
+        temp_a1 = temp_v0_2 & 1;
+        if (temp_s0 != 0) {
+            var_v0 = temp_v0_2 | 1;
+        } else {
+            var_v0 = temp_v0_2 & -2;
+        }
+        M2C_FIELD(temp_v0, s32 *, 8) = var_v0;
+        if (M2C_FIELD(arg0, s32 *, 0x14) & 0x8000) {
+            __asm__ volatile("lw %0,8(%1)" : "=r"(temp_v0_3) : "r"(temp_v0));
+            if (!(temp_v0_3 & 2) && (temp_s0 != temp_a1)) {
+                func_800A28E0__func_800A2A68(arg0, arg1);
+            }
+        }
+    }
+}
 
 void func_800A2B0C(void *arg0, M2C_UNK arg1, s32 arg2) {
     void *memcpy();
@@ -9752,7 +9785,7 @@ void func_800A2B0C(void *arg0, M2C_UNK arg1, s32 arg2) {
 
 void func_800A2BB8(s32 arg0, s32 arg1, M2C_UNK arg2) {
     s32 func_800A2364__func_800A2BB8() __asm__("func_800A2364");
-    M2C_UNK func_800A2A68(s32, s32, M2C_UNK);           /* extern */
+    void func_800A2A68();
     void *temp_v0;
     void *var_s0;
 
