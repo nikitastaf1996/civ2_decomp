@@ -10748,7 +10748,7 @@ void func_800A8F94(void *arg0, M2C_UNK arg1) {
     void func_80097A24();
     void func_8009D158();
     void func_800B1C28(s32 arg0, s32 arg1);
-    void func_800CAF0C(s32 arg0, s32 arg1);
+    void func_800CAF0C();
     void func_800DA338();
     M2C_UNK func_800F82A4(s32, M2C_UNK, M2C_UNK);       /* extern */
     M2C_UNK func_800F8530(void *, M2C_UNK);             /* extern */
@@ -14364,7 +14364,7 @@ void *func_800CB5A4(void *arg0, s16 arg1) {
 
 void func_800CB828(void *arg0, M2C_UNK arg1) {
     void *memcpy();
-    void func_800CAF0C(s32 arg0, s32 arg1);
+    void func_800CAF0C();
     M2C_UNK func_800F8530(void *, M2C_UNK);             /* extern */
     M2C_UNK func_800FA7D4(void *, M2C_UNK);             /* extern */
     M2C_UNK func_800FB448(void *, M2C_UNK);             /* extern */
