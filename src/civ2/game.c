@@ -15005,7 +15005,7 @@ void func_800D085C(arg0)
 
 void *func_800D088C(void *arg0) {
     s32 func_800CAF04();
-    void func_800D07A0(arg0);
+    void func_800D07A0();
     M2C_UNK func_800F8268();                            /* extern */
     M2C_UNK func_800FA7BC(s32);                         /* extern */
     extern M2C_UNK D_800138BC;
