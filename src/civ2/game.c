@@ -3529,7 +3529,7 @@ s32 func_8007D464(s32 arg0, s32 arg1, s32 arg2) {
     void *memcpy();
     s32 func_80098848(arg0, arg1);
     s32 func_800988E8(s32 arg0, s32 arg1);
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern M2C_UNK D_8011AC24;
     extern M2C_UNK D_8011AC30;
     extern s16 D_8011C308;
@@ -4029,7 +4029,7 @@ void func_800808E4(s32 arg0, s32 arg1, s32 arg2) {
     s32 func_800983DC__func_800808E4(s32, s32) __asm__("func_800983DC");
     s32 func_800988E8(s32 arg0, s32 arg1);
     void func_8009BC2C(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4);
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern s8 D_8011AC24[];
     extern s8 D_8011AC30[];
     extern s32 D_8011ACB4;
@@ -4433,7 +4433,7 @@ s32 func_80088788(s32 arg0, s32 arg1, s32 *arg2, s32 *arg3, s32 arg4) {
     void *memcpy();
     s32 func_800983DC__func_80088788(s32, s32) __asm__("func_800983DC");
     s32 func_80098494__func_80088788(s32, s32) __asm__("func_80098494");
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern s16 D_8011C308;
     extern s16 D_8011C30A;
     register s32 var_s5 __asm__("$21");
@@ -4502,7 +4502,7 @@ void func_80088BD8() {
     void func_80088B78(s32 arg0, M2C_UNK arg1);
     s32 func_800983DC__func_80088BD8(s32, s32) __asm__("func_800983DC");
     s32 func_80098494__func_80088BD8(s32, s32) __asm__("func_80098494");
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern s8 D_8010CC6B;
     extern s8 D_8011AC24[];
     extern s8 D_8011AC30[];
@@ -4847,7 +4847,7 @@ void func_8008C924(s32 arg0) {
     void func_80098564(s32 arg0, s32 arg1, s32 arg2);
     s32 func_80098744__func_8008C924(s32, s32) __asm__("func_80098744");
     void func_80098768(s32 arg0, s32 arg1, s32 arg2);
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern M2C_UNK D_80113ED0;
     extern M2C_UNK D_80113ED2;
     extern M2C_UNK D_80113ED8;
@@ -6991,7 +6991,7 @@ s32 func_80097504() {
 }
 
 void func_8009750C() {
-
+    void *memcpy();
 }
 
 void func_80097514() {
@@ -7635,7 +7635,7 @@ void func_80099828(arg0, arg1, arg2, arg3, arg4)
     s32 arg3;
     s32 arg4;
 {
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     s32 temp_s1;
     s32 temp_v0;
 
@@ -8008,7 +8008,7 @@ void func_8009BF0C(void *arg0, s32 arg1, s32 arg2, M2C_UNK arg3) {
     void func_80099828(arg0, arg1, arg2, arg3, arg4);
     M2C_UNK func_8009A92C(void *, s32, s32, s32, s32);  /* extern */
     M2C_UNK func_8009ADF8(void *, s32, s32, s32, s32);  /* extern */
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     M2C_UNK func_800FBA24(M2C_UNK *, M2C_UNK *, void *, s16, s32); /* extern */
     extern s16 D_8011C308;
     extern s16 D_8011C30A;
@@ -9950,7 +9950,7 @@ void func_800A3650() {
 }
 
 void func_800A36BC() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A36C4);
@@ -10263,7 +10263,7 @@ void func_800A4938() {
 s32 func_800A4958(s32 arg0, s32 arg1, s32 *arg2, s32 *arg3, s32 arg4) {
     void *memcpy();
     s32 func_800983DC__func_800A4958(s32, s32) __asm__("func_800983DC");
-    s32 func_800CEC5C(s32 arg0);
+    s32 func_800CEC5C();
     extern s16 D_8011C308;
     extern s16 D_8011C30A;
     s32 temp_s0;
@@ -10911,8 +10911,8 @@ void func_800AD88C() {
     M2C_UNK func_800B26A0(M2C_UNK *, s32, s32);         /* extern */
     s32 func_800B7D48(M2C_UNK *, M2C_UNK);              /* extern */
     M2C_UNK func_800B80B0(M2C_UNK *, s32, M2C_UNK, M2C_UNK, s32, s32, s32, s32, s32); /* extern */
-    void func_800B8AB0(void *arg0, s16 arg1, s16 arg2, s16 arg3);
-    void func_800B8AC0(void *arg0, s16 arg1, s16 arg2, s16 arg3);
+    void func_800B8AB0();
+    void func_800B8AC0();
     s32 func_800CEA98();
     extern s32 D_8010D064;
     extern s8 D_8010D06A;
@@ -15271,7 +15271,7 @@ void func_800D8678(void *arg0, s32 arg1) {
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D86B4);
 
 void func_800D8888() {
-
+    void *memcpy();
 }
 
 
