@@ -9074,7 +9074,32 @@ void func_800A29BC(void *arg0, s32 arg1, s32 arg2) {
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A2A68);
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A2B0C);
+void func_800A2B0C(void *arg0, M2C_UNK arg1, s32 arg2) {
+    void *memcpy();
+    void * func_800A2444__func_800A2B0C() __asm__("func_800A2444");
+    void func_800A28E8__func_800A2B0C(void *, M2C_UNK) __asm__("func_800A28E8");
+    s32 temp_s0;
+    register u32 temp_v0_2 __asm__("$2");
+    s32 temp_a1;
+    void *temp_v0;
+    register s32 temp_v0_3 __asm__("$2");
+    temp_v0 = func_800A2444__func_800A2B0C();
+    temp_s0 = arg2 != 0;
+    if (temp_v0 != NULL) {
+        temp_v0_2 = M2C_FIELD(temp_v0, u32 *, 8);
+        temp_a1 = (temp_v0_2 >> 2) & 1;
+        if (temp_s0 != 0) {
+            temp_v0_2 |= 4;
+        } else {
+            temp_v0_2 &= ~4;
+        }
+        M2C_FIELD(temp_v0, u32 *, 8) = temp_v0_2;
+        temp_v0_3 = M2C_FIELD(arg0, s32 *, 0x14);
+        if ((temp_v0_3 & 0x8000) && !(M2C_FIELD(temp_v0, u32 *, 8) & 2) && (temp_s0 != temp_a1)) {
+            func_800A28E8__func_800A2B0C(arg0, arg1);
+        }
+    }
+}
 
 /* @CFLAGS: -O2 -G8 -fno-schedule-insns2 */
 
