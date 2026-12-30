@@ -7448,7 +7448,7 @@ void func_80098768(s32 arg0, s32 arg1, s32 arg2) {
 
 s32 func_800987D8(s32 arg0, M2C_UNK arg1) {
     void *memcpy();
-    u32 func_80098540();
+    s32 func_80098540();
     s32 func_80098744__func_800987D8(s32, M2C_UNK) __asm__("func_80098744");
     s32 temp_a0;
     s32 temp_v0;
