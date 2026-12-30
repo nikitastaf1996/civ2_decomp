@@ -12115,7 +12115,7 @@ s32 func_800B3268(void *arg0) {
 
 
 void func_800B32C4(void *arg0, s32 arg1) {
-    void * func_800B322C();
+    s32 func_800B322C();
     func_800B322C(arg0, arg1 * M2C_FIELD(arg0, s32 *, 0x44));
 }
 
@@ -12270,7 +12270,7 @@ void func_800B5FF8() {
 
 
 void func_800B6000(s16 arg0) {
-    void * func_800B322C();
+    s32 func_800B322C();
     extern void * D_80158F40;
     s32 temp_v0;
 
@@ -12284,7 +12284,7 @@ void func_800B6000(s16 arg0) {
 
 
 void func_800B6054(s16 arg0) {
-    void * func_800B322C();
+    s32 func_800B322C();
     extern void * D_80158F40;
     s32 temp_v0;
 
