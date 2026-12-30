@@ -1109,6 +1109,11 @@
   "code": "void func_800CEF1C(s32 arg0, s32 *arg1, s32 *arg2) {\n    void *memcpy();\n    *arg1 = arg0 >> 3;\n    *arg2 = 1 << (arg0 & 7);\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800CEF38": {
+  "bin": "civ2",
+  "code": "s32 func_800CEF38(s32 arg0, s32 arg1) {\n    void *memcpy();\n    s32 temp_v0;\n\n    if (arg1 == 0) {\n        temp_v0 = arg0;\n        goto block_1;\n    }\n    if (arg1 > 0) {\n        temp_v0 = arg0 << arg1;\n        goto block_1;\n    }\n    temp_v0 = ~arg1 + 1;\n    temp_v0 = arg0 >> temp_v0;\nblock_1:\n    return temp_v0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800D0788": {
   "bin": "civ2",
   "code": "void func_800D0788(void) {\n    void *memcpy();\n}\n",
