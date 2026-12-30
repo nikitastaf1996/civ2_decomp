@@ -3288,7 +3288,7 @@ void func_8007BEAC(s32 arg0, s32 arg1, s32 arg2) {
 
 
 void func_8007BF24(s32 arg0, s32 arg1) {
-    void func_800CEBFC(s32 *arg0, s32 *arg1);
+    void func_800CEBFC();
     void func_800CEC14(s16 *arg0, u16 *arg1);
     s32 func_8007B6FC();
     extern M2C_UNK D_8010D6CC;
@@ -13483,7 +13483,7 @@ s32 func_800C7B74(void *arg0, s32 arg1) {
     void *memcpy();
     void func_800C6B2C();
     void func_800C7F40(void *arg0, s32 arg1);
-    void func_800C81A4(void *arg0, s32 arg1);
+    void func_800C81A4();
     M2C_UNK func_800F7ACC(void *, M2C_UNK *, M2C_UNK, M2C_UNK, s32, s32, s32, void *); /* extern */
     M2C_UNK func_800F7E08(void *, M2C_UNK *);           /* extern */
     M2C_UNK func_800F82A4(void *, M2C_UNK, M2C_UNK);    /* extern */
@@ -13623,7 +13623,7 @@ void func_800C81A4(void *arg0, s32 arg1) {
 void func_800C81B8(u8 *arg0) {
     void func_800F8FB4(s32, s32, s32, s32);
     void func_800A74AC(s32, s32, s32, s32);
-    void func_800C81A4(void *arg0, s32 arg1);
+    void func_800C81A4();
     void func_80104A38(void);
     u8 *var_s0;
     s32 var_s1;
