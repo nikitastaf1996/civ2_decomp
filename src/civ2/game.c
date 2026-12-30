@@ -963,7 +963,7 @@ block_15:
 }
 
 void func_8002FE7C() {
-
+    void *memcpy();
 }
 
 void func_8002FE84() {
@@ -1511,7 +1511,7 @@ void func_800466E4(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
     void func_800A2A68();
     M2C_UNK func_800A2C28(M2C_UNK *, s32, M2C_UNK *);
     M2C_UNK func_800AB0CC(M2C_UNK *, M2C_UNK *);
-    M2C_UNK func_800C6B2C(M2C_UNK *);
+    void func_800C6B2C();
     M2C_UNK func_800C6DCC(M2C_UNK *, M2C_UNK);
     extern M2C_UNK D_8010BC94;
     extern M2C_UNK D_80121340;
@@ -1754,7 +1754,7 @@ void func_80059E04(s32 arg0, s32 arg1, s32 arg2) {
     void *memcpy();
     M2C_UNK func_8007C810(s32);                         /* extern */
     s32 func_8008CA58(s16, s16, s8);                    /* extern */
-    s32 func_800982F4(arg0, arg1);
+    s32 func_800982F4();
     void func_8009BC2C(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4);
     s32 func_8009F1B4(s32 arg0, s32 arg1, s32 arg2);
     M2C_UNK func_800E1E94(void *, s32);                 /* extern */
@@ -3921,7 +3921,7 @@ void func_8007EAF8(s32 arg0) {
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8007EB40);
 
 s32 func_8007EC64(s32 arg0) {
-    s32 func_800CEA98(s32 arg0);
+    s32 func_800CEA98();
     extern s8 D_8010D6C4;
     extern s32 D_8015894C;
     extern u8 D_80113EF2;
@@ -4393,7 +4393,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80086268);
 /* @CFLAGS: -O1 -G0 */
 
 s32 func_8008658C(s32 arg0, s32 arg1) {
-    s32 func_800982F4(arg0, arg1);
+    s32 func_800982F4();
     s32 func_800983DC__func_8008658C(s32, s32) __asm__("func_800983DC");
     extern M2C_UNK D_8011C308;
     extern s16 D_8011C30A;
@@ -6416,7 +6416,7 @@ void func_80095444(s32 arg0, M2C_UNK arg1) {
 s32 func_80095498(void *arg0, s32 arg1) {
     void func_800A74A4();
     void func_800A7D94__func_80095498() __asm__("func_800A7D94");
-    void func_800C6B2C(s8 *arg0);
+    void func_800C6B2C();
     M2C_UNK func_800E1E64(M2C_UNK *, M2C_UNK *);        /* extern */
     M2C_UNK func_800F5EE0(void *, M2C_UNK *, M2C_UNK, M2C_UNK, s32); /* extern */
     M2C_UNK func_800F5FE8(void *, M2C_UNK *);           /* extern */
@@ -7425,7 +7425,7 @@ s32 func_80098744() {
 
 
 void func_80098768(s32 arg0, s32 arg1, s32 arg2) {
-    s32 func_800982F4(s32, s32);
+    s32 func_800982F4();
     register s32 var_s0 __asm__("$16");
     register s32 var_s1 __asm__("$17");
     register s32 var_s2 __asm__("$18");
@@ -9250,7 +9250,7 @@ void func_800A1510(void *arg0) {
     void *memcpy();
     M2C_UNK func_80092A2C();
     s32 func_80095228(s32);                             /* extern */
-    void func_800C6B2C(s8 *arg0);
+    void func_800C6B2C();
     void func_800C6B34(s32 arg0);
     void func_800C6BDC(s32 arg0);
     void func_800C6DCC(s32 arg0, s32 arg1);
@@ -10224,7 +10224,7 @@ INCLUDE_RODATA("asm/us/civ2/nonmatchings/game", D_80011CB8);
 
 
 s32 func_800A4828(void *arg0) {
-    void func_800C6B2C(s8 *arg0);
+    void func_800C6B2C();
     M2C_UNK func_800E1E64(M2C_UNK *, M2C_UNK *);        /* extern */
     M2C_UNK func_800F8268(M2C_UNK *);                   /* extern */
     M2C_UNK func_800F8530(M2C_UNK *, M2C_UNK);          /* extern */
@@ -10913,7 +10913,7 @@ void func_800AD88C() {
     M2C_UNK func_800B80B0(M2C_UNK *, s32, M2C_UNK, M2C_UNK, s32, s32, s32, s32, s32); /* extern */
     void func_800B8AB0(void *arg0, s16 arg1, s16 arg2, s16 arg3);
     void func_800B8AC0(void *arg0, s16 arg1, s16 arg2, s16 arg3);
-    s32 func_800CEA98(s32 arg0);
+    s32 func_800CEA98();
     extern s32 D_8010D064;
     extern s8 D_8010D06A;
     extern s32 D_80158D78;
@@ -11204,7 +11204,7 @@ void func_800B12C0() {
     void *memcpy();
     s32 func_800A83F0(arg0, arg1);
     void func_800A86B8();
-    s32 func_800CEA98(s32 arg0);
+    s32 func_800CEA98();
     extern s8 D_801208E0;
     extern M2C_UNK D_80120C8C;
     extern M2C_UNK D_80158F4C;
@@ -13248,7 +13248,7 @@ void func_800C6E00() {
    put it in s0 (matching retail) instead of s1. */
 void func_800C6E20(s32 arg0, M2C_UNK arg1) {
     void func_800C6CA4(s32 arg0);
-    s32 func_800CEA98(s32 arg0);
+    s32 func_800CEA98();
     void func_800C6CCC(s32 arg0);
     M2C_UNK func_800E1E64(s32, s32);                  /* extern */
     func_800C6CA4(arg0);
@@ -13481,7 +13481,7 @@ void func_800C7AC8(void *arg0, M2C_UNK arg1) {
 
 s32 func_800C7B74(void *arg0, s32 arg1) {
     void *memcpy();
-    void func_800C6B2C(s8 *arg0);
+    void func_800C6B2C();
     void func_800C7F40(void *arg0, s32 arg1);
     void func_800C81A4(void *arg0, s32 arg1);
     M2C_UNK func_800F7ACC(void *, M2C_UNK *, M2C_UNK, M2C_UNK, s32, s32, s32, void *); /* extern */
@@ -13544,10 +13544,10 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800C7D04);
 void func_800C7F40(void *arg0, s32 arg1) {
     s32 func_80066074(s16);                             /* extern */
     void func_800662B4(s32 arg0, s32 arg1);
-    void func_800C6B2C(s8 *arg0);
+    void func_800C6B2C();
     void func_800C6B34(s32 arg0);
     void func_800C6BDC(s32 arg0);
-    s32 func_800CEA98(s32 arg0);
+    s32 func_800CEA98();
     M2C_UNK func_800E1E64(M2C_UNK *, M2C_UNK *);        /* extern */
     M2C_UNK func_800F8FB4(M2C_UNK *, s32, s32, s32);    /* extern */
     M2C_UNK func_801030F8(M2C_UNK);                     /* extern */
@@ -13742,7 +13742,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800C83D4);
 M2C_UNK func_800C84F0(s32 arg0, s32 arg1) {
     void *memcpy();
     s32 func_800C83D4(s32, s32, void *);
-    s32 func_800CEBD4(s32 arg0, s32 arg1, s32 arg2);
+    s32 func_800CEBD4();
     typedef struct { s16 f[0x2BC]; } Rec;
     extern Rec D_80117A7C[];
     s32 temp_s0;
@@ -15863,7 +15863,7 @@ s32 func_800DD784(arg0, arg1)
 }
 
 void func_800DD7BC(s32 arg0, s32 arg1, s32 arg2) {
-    s32 func_800CEBD4(s32 arg0, s32 arg1, s32 arg2);
+    s32 func_800CEBD4();
     extern u8 D_801176D4__func_800DD7BC __asm__("D_801176D4");
     s32 var_s0;
     s32 var_s1;
