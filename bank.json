@@ -39,6 +39,11 @@
   "code": "s32 func_80014448(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern u8 D_801584F4;\n    u8 temp_sp[8];\n    s32 temp_v0;\n\n    memcpy(temp_sp, &D_801584F4, 5);\n    temp_v0 = temp_sp[arg1];\n    return (u32)(arg0 & temp_v0) < 1;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_80014494": {
+  "bin": "civ2",
+  "code": "void func_80014494(void) {\n    void *memcpy();\n    extern s8 D_801584D8[];\n    register s32 temp_v1 __asm__(\"$3\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_a0 __asm__(\"$4\");\n\n    temp_v1 = (s32)D_801584D8;\n    temp_v0 = 2;\n    temp_a0 = -1;\nloop_start:\n    *(s8 *)temp_v1 = 0;\n    temp_v0 -= 1;\n    temp_v1 += 1;\n    if (temp_v0 != temp_a0) {\n        goto loop_start;\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800144D4": {
   "bin": "civ2",
   "code": "void func_800144D4(void) {\n    void *memcpy();\n    extern void func_8001416C(s32 arg0, s32 arg1, s32 arg2);\n    func_8001416C(0xFF, 0, 0);\n}\n",
@@ -52,6 +57,11 @@
  "func_80014514": {
   "bin": "civ2",
   "code": "void func_80014514(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    __asm__ volatile(\"sw %0,0($sp)\\n\\tsw %1,4($sp)\\n\\tsw %2,8($sp)\\n\\tsw %3,12($sp)\" :: \"r\"(arg0), \"r\"(arg1), \"r\"(arg2), \"r\"(arg3));\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_8001452C": {
+  "bin": "civ2",
+  "code": "void func_8001452C(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    __asm__ volatile(\"sw %0,0x0($sp)\\n\\tsw %1,0x4($sp)\\n\\tsw %2,0x8($sp)\\n\\tsw %3,0xC($sp)\" : : \"r\"(arg0), \"r\"(arg1), \"r\"(arg2), \"r\"(arg3));\n}\n",
   "opt": "-O1 -G8"
  },
  "func_80014544": {
@@ -304,6 +314,11 @@
   "code": "s32 func_8001B540(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    register s32 temp_a0 __asm__(\"$4\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n    char pad[8];\n\n    __asm__ volatile(\"\" : : \"m\"(pad[0]));\n    temp_v1 = 0;\n    if (arg2 <= 0) {\n        goto ret0;\n    }\n    __asm__ volatile(\"andi %0,%1,0xFF\" : \"=r\"(temp_a0) : \"r\"(arg0));\nloop_start:\n    temp_v0 = arg1 + temp_v1;\n    temp_v0 = *(u8 *)temp_v0;\n    temp_v1 += 1;\n    if (temp_v0 != temp_a0) {\n        goto next;\n    }\n    temp_v0 = 1;\n    goto ret;\nnext:\n    temp_v0 = (temp_v1 < arg2);\n    if (temp_v0 != 0) {\n        goto loop_start;\n    }\n    temp_v0 = arg1 + temp_v1;\nret0:\n    temp_v0 = 0;\nret:\n    return temp_v0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001B5C8": {
+  "bin": "slus",
+  "code": "s32 func_8001B5C8(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    register s32 temp_a0 __asm__(\"$4\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n    char pad[8];\n\n    __asm__ volatile(\"\" : : \"m\"(pad[0]));\n    temp_v1 = 0;\n    if (arg2 <= 0) {\n        goto ret;\n    }\n    __asm__ volatile(\"andi %0,%1,0xFF\" : \"=r\"(temp_a0) : \"r\"(arg0));\nloop_start:\n    temp_v0 = *(u8 *)arg1;\n    if (temp_v0 == temp_a0) {\n        goto ret;\n    }\n    temp_v0 = arg1;\n    temp_v1 += 1;\n    temp_v0 = (temp_v1 < arg2);\n    arg1 += 1;\n    if (temp_v0 != 0) {\n        goto loop_start;\n    }\nret:\n    return arg1;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8001B608": {
   "bin": "slus",
   "code": "void func_8001B608(u8 *arg0, s32 arg1) {\n    void *memcpy();\n    while (arg1 != 0) {\n        *arg0 = 0;\n        arg1 -= 1;\n        arg0 += 1;\n    }\n}\n",
@@ -347,6 +362,11 @@
  "func_8001B870": {
   "bin": "slus",
   "code": "void func_8001B870(void) {\n    void *memcpy();\n    extern void SpuInit(void);\n    extern void SsUtSetReverbType(s32 arg0);\n    SpuInit();\n    SsUtSetReverbType(0);\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_8001B898": {
+  "bin": "slus",
+  "code": "void func_8001B898(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern s16 D_80172F18;\n    s32 SsVabOpenHead(s32 arg0, s32 arg1);\n    s32 SsVabTransBody(s32 arg0, s16 arg1);\n    s32 SsVabTransCompleted(s32 arg0);\n    register s32 temp_s0 __asm__(\"$16\");\n    register s32 temp_v0 __asm__(\"$2\");\n\n    temp_s0 = arg1;\n    D_80172F18 = SsVabOpenHead(arg0, 0);\n    temp_v0 = D_80172F18;\n    temp_v0 <<= 16;\n    SsVabTransBody(temp_s0, temp_v0 >> 16);\n    SsVabTransCompleted(1);\n}\n",
   "opt": "-O1 -G8"
  },
  "func_8001B8E4": {
@@ -977,6 +997,11 @@
  "func_8007EC64": {
   "bin": "civ2",
   "code": "s32 func_8007EC64(s32 arg0) {\n    void *memcpy();\n    extern s8 D_8010D6C4[];\n    extern s32 *D_8015894C;\n    extern u8 D_80113EF2[];\n    extern s32 func_800CEA98(s32 arg0);\n    register s32 temp_v0 __asm__(\"$2\");\n    s32 temp_v1;\n\n    temp_v0 = ((((arg0 << 1) + arg0) << 2) + arg0) << 1;\n    temp_v1 = *(s8 *)((s32)&D_8010D6C4[0] + temp_v0);\n    if (temp_v1 == -1) {\n        temp_v0 = func_800CEA98(M2C_FIELD(D_8015894C, s32 *, 0x38));\n        goto end;\n    }\n    temp_v0 = ((((arg0 << 1) + arg0) << 2) + arg0) << 1;\n    temp_v1 = *(u8 *)((s32)&D_8010D6C4[0] + temp_v0);\n    temp_v0 = ((((temp_v1 << 1) + temp_v1) << 2) - temp_v1) << 3;\n    temp_v0 += (s32)&D_80113EF2[0];\nend:\n    return temp_v0;\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_8007EE94": {
+  "bin": "civ2",
+  "code": "s32 func_8007EE94(s32 arg0) {\n    void *memcpy();\n    extern s8 D_8010D6C3[];\n    extern u16 D_8010D6B8[];\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n\n    temp_v1 = -1;\n    if (arg0 < 0) {\n        goto end;\n    }\n    temp_v0 = arg0 << 1;\n    temp_v0 += arg0;\n    temp_v0 <<= 2;\n    temp_v0 += arg0;\n    temp_v0 <<= 1;\n    *(s8 *)((s32)D_8010D6C3 + temp_v0) = temp_v1;\n    temp_v1 = *(u16 *)((s32)D_8010D6B8 + temp_v0);\n    temp_v1 &= 0x7FFF;\n    *(s16 *)((s32)D_8010D6B8 + temp_v0) = temp_v1;\nend:\n    return 0;\n}\n",
   "opt": "-O1 -G8"
  },
  "func_8007EF2C": {
@@ -1773,6 +1798,11 @@
   "bin": "civ2",
   "code": "void *func_800A2444(void *arg0, s32 arg1) {\n    void *memcpy();\n    void *var_a0;\n    void *var_a2;\n    void *var_v1;\n\n    var_a0 = M2C_FIELD(arg0, void **, 0x18);\n    var_a2 = NULL;\n    while (var_a0 != NULL) {\n        if (M2C_FIELD(var_a0, s32 *, 4) == arg1) {\n            var_a2 = var_a0;\n            break;\n        }\n        var_v1 = M2C_FIELD(var_a0, void **, 0x18);\n        while (var_v1 != NULL) {\n            if (M2C_FIELD(var_v1, s32 *, 4) == arg1) {\n                var_a2 = var_v1;\n                break;\n            }\n            var_v1 = M2C_FIELD(var_v1, void **, 0x10);\n        }\n        var_a0 = M2C_FIELD(var_a0, void **, 0x10);\n    }\n    return var_a2;\n}\n",
   "opt": "-O2 -G8"
+ },
+ "func_800A24BC": {
+  "bin": "civ2",
+  "code": "s32 func_800A24BC(s32 arg0, s32 arg1) {\n    void *memcpy();\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n    register s32 temp_a0 __asm__(\"$4\");\n\n    temp_v0 = *(s32 *)((s32)arg1 + 0x18);\n    temp_v1 = *(s32 *)((s32)temp_v0 + 0x18);\n    temp_a0 = 1;\n    if (temp_v1 == 0) {\n        goto end;\n    }\nloop_start:\n    if (temp_v1 == arg1) {\n        goto end;\n    }\n    temp_v0 = *(s32 *)((s32)temp_v1 + 8) & 2;\n    if (temp_v0 != 0) {\n        goto next;\n    }\n    temp_a0 += 1;\nnext:\n    temp_v1 = *(s32 *)((s32)temp_v1 + 0x10);\n    if (temp_v1 != 0) {\n        goto loop_start;\n    }\nend:\n    return temp_a0;\n}\n",
+  "opt": "-O1 -G8"
  },
  "func_800A250C": {
   "bin": "civ2",
