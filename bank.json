@@ -214,6 +214,11 @@
   "code": "s32 func_800D8C58(s32 arg0) {\n    void *memcpy();\n    s32 func_80072A28(s32, M2C_UNK);                    /* extern */\n    register s32 var_s1 __asm__(\"$17\");\n    register s32 var_v0 __asm__(\"$2\");\n    register M2C_UNK var_s0 __asm__(\"$16\");\n    var_s0 = arg0;\n\n    var_s1 = 0;\n    if (func_80072A28(var_s0, 0x18) != 0) {\n        var_s1 = func_80072A28(var_s0, 5) != 0;\n    }\n    var_v0 = 3;\n    if (var_s1 == 0) {\n        if (func_80072A28(var_s0, 0x25) != 0) {\n            var_v0 = 2;\n        } else {\n            var_s1 = 0;\n            if (func_80072A28(var_s0, 0x26) != 0) {\n                var_s1 = func_80072A28(var_s0, 0x3C) != 0;\n            }\n            var_v0 = var_s1 != 0;\n        }\n    }\n    return var_v0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800D9C18": {
+  "bin": "civ2",
+  "code": "void func_800D9C18(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    extern u8 D_8013874C;\n    extern u8 D_8013877C;\n    s32 temp_a0;\n    s32 temp_a1;\n    s32 temp_v1;\n    u8 *temp_v0;\n\n    temp_v0 = &D_8013874C;\n    temp_a0 = arg0 * 8;\n    temp_v0 = temp_a0 + temp_v0;\n    temp_a1 = arg1 * 2;\n    __asm__(\"addu %0, %1, %2\" : \"=r\"(temp_v0) : \"r\"(temp_a1), \"r\"(temp_v0));\n    temp_v0 = temp_v0 + arg2;\n    temp_v1 = 0x10;\n    *temp_v0 = temp_v1;\n    temp_a0 = temp_a0 + &D_8013877C;\n    temp_a1 = temp_a1 + temp_a0;\n    temp_a1 = temp_a1 + arg2;\n    *(u8 *) temp_a1 = 4;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800D9C5C": {
   "bin": "civ2",
   "code": "void func_800D9C5C(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    extern u8 D_801387DC[];\n    extern u8 D_8013880C[];\n    s32 temp_a0;\n    s32 temp_a1;\n    s32 temp_v0;\n    s32 temp_v1;\n    temp_v0 = (s32) &D_801387DC[0];\n    temp_a0 = arg0 * 8;\n    temp_a1 = arg1 * 2;\n    temp_v0 = temp_a0 + temp_v0;\n    temp_v1 = temp_a1 + temp_v0;\n    temp_v0 = temp_v1 + arg2;\n    *(u8 *)temp_v0 = 0;\n    temp_v0 = (s32) &D_8013880C[0];\n    temp_a0 = temp_a0 + temp_v0;\n    temp_a1 = temp_a1 + temp_a0;\n    temp_a1 = temp_a1 + arg2;\n    *(u8 *)temp_a1 = 0;\n}\n",
