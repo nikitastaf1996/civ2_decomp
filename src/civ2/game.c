@@ -888,12 +888,12 @@ void func_8002FBE8(s32 arg0) {
     void *memcpy();
     s32 func_80089878(s32 arg0, s32 arg1);
     u8 func_800985A4__func_8002FBE8(s16, s16) __asm__("func_800985A4");
-    void func_800C6B34(s32 arg0);
+    void func_800C6B34();
     void func_800C6BB4(s32 arg0);
     void func_800C6C54(s32 arg0);
     void func_800C6C7C(s32 arg0);
     void func_800C6D94(s32 arg0, M2C_UNK arg1);
-    void func_800C6DCC(s32 arg0, s32 arg1);
+    void func_800C6DCC();
     void func_800C6E70();
     M2C_UNK func_800E1E64(M2C_UNK *, void *);           /* extern */
     extern M2C_UNK D_8010D6B4;
@@ -1512,7 +1512,7 @@ void func_800466E4(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
     M2C_UNK func_800A2C28(M2C_UNK *, s32, M2C_UNK *);
     M2C_UNK func_800AB0CC(M2C_UNK *, M2C_UNK *);
     void func_800C6B2C();
-    M2C_UNK func_800C6DCC(M2C_UNK *, M2C_UNK);
+    void func_800C6DCC();
     extern M2C_UNK D_8010BC94;
     extern M2C_UNK D_80121340;
     M2C_UNK sp10[20];
@@ -9251,9 +9251,9 @@ void func_800A1510(void *arg0) {
     M2C_UNK func_80092A2C();
     s32 func_80095228(s32);                             /* extern */
     void func_800C6B2C();
-    void func_800C6B34(s32 arg0);
+    void func_800C6B34();
     void func_800C6BDC(s32 arg0);
-    void func_800C6DCC(s32 arg0, s32 arg1);
+    void func_800C6DCC();
     void func_800C6E00__func_800A1510(M2C_UNK *, s32) __asm__("func_800C6E00");
     M2C_UNK func_800E1E64(M2C_UNK *, M2C_UNK *);        /* extern */
     extern s32 D_8011ACB4;
@@ -13126,7 +13126,7 @@ void func_800C6B34(s32 arg0) {
 /* The retail frame reserves 4 bytes that the function never references;
    an unused local of that size reproduces the frame and the $ra offset. */
 void func_800C6B5C(s32 arg0, s32 arg1) {
-    void func_800C6B34(s32 arg0);
+    void func_800C6B34();
     u8 dead_pad[4];
     s32 var_s0;
 
@@ -13545,7 +13545,7 @@ void func_800C7F40(void *arg0, s32 arg1) {
     s32 func_80066074(s16);                             /* extern */
     void func_800662B4(s32 arg0, s32 arg1);
     void func_800C6B2C();
-    void func_800C6B34(s32 arg0);
+    void func_800C6B34();
     void func_800C6BDC(s32 arg0);
     s32 func_800CEA98();
     M2C_UNK func_800E1E64(M2C_UNK *, M2C_UNK *);        /* extern */
