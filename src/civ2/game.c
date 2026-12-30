@@ -4499,7 +4499,7 @@ void func_80088B78(s32 arg0, M2C_UNK arg1) {
 
 void func_80088BD8() {
     void *memcpy();
-    void func_80088B78(s32 arg0, M2C_UNK arg1);
+    void func_80088B78();
     s32 func_800983DC__func_80088BD8(s32, s32) __asm__("func_800983DC");
     s32 func_80098494__func_80088BD8(s32, s32) __asm__("func_80098494");
     s32 func_800CEC5C();
