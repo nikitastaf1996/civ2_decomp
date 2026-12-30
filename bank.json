@@ -394,6 +394,11 @@
   "code": "s32 func_8007B6FC(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern s16 D_8010D6CC;\n    if (arg0 >= 0) {\n        arg0 = *(&D_8010D6CC + arg0 * 13);\n    }\n    return arg0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8007B72C": {
+  "bin": "civ2",
+  "code": "s32 func_8007B72C(s32 arg0) {\n    void *memcpy();\n    extern s8 D_8010D6CC;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    if (arg0 < 0) {\n        return arg0;\n    }\n    temp_v0 = arg0 * 2;\n    temp_v1 = temp_v0;\n    temp_v0 = temp_v0 + arg0;\n    goto loop_1;\nloop_2:\n    arg0 = *(s16 *)(&D_8010D6CC + (((temp_v1 + arg0) << 2) + arg0) * 2);\n    temp_v1 = arg0 * 2;\n    temp_v0 = temp_v1 + arg0;\nloop_1:\n    temp_v0 = *(s16 *)(&D_8010D6CC + ((temp_v0 << 2) + arg0) * 2);\n    if (temp_v0 >= 0) {\n        goto loop_2;\n    }\n    return arg0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8007B798": {
   "bin": "civ2",
   "code": "s32 func_8007B798(s32 arg0) {\n    void *memcpy();\n    extern s8 D_8010D6CA;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    if (arg0 < 0) {\n        return arg0;\n    }\n    temp_v0 = arg0 * 2;\n    temp_v1 = temp_v0;\n    temp_v0 = temp_v0 + arg0;\n    goto loop_1;\nloop_2:\n    temp_v0 = *(s16 *)(&D_8010D6CA + (((temp_v1 + arg0) << 2) + arg0) * 2);\n    if (arg0 == temp_v0) {\n        return arg0;\n    }\n    arg0 = temp_v0;\n    temp_v1 = arg0 * 2;\n    temp_v0 = temp_v1 + arg0;\nloop_1:\n    temp_v0 = *(s16 *)(&D_8010D6CA + ((temp_v0 << 2) + arg0) * 2);\n    if (temp_v0 >= 0) {\n        goto loop_2;\n    }\n    return arg0;\n}\n",
