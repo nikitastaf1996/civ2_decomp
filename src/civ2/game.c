@@ -8005,7 +8005,7 @@ void func_8009BE60(s32 arg0, s32 arg1) {
 void func_8009BF0C(void *arg0, s32 arg1, s32 arg2, M2C_UNK arg3) {
     void *memcpy();
     s32 func_80098684();
-    void func_80099828(arg0, arg1, arg2, arg3, arg4);
+    void func_80099828();
     M2C_UNK func_8009A92C(void *, s32, s32, s32, s32);  /* extern */
     M2C_UNK func_8009ADF8(void *, s32, s32, s32, s32);  /* extern */
     s32 func_800CEC5C();
