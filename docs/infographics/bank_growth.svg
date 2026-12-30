@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace"><defs><filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1e"/><stop offset="1" stop-color="#04040c"/></linearGradient></defs><rect width="1280" height="640" fill="url(#scan)"/><line x1="0" y1="0" x2="1280" y2="0" stroke="#15152e" stroke-width="1"/><line x1="0" y1="34" x2="1280" y2="34" stroke="#15152e" stroke-width="1"/><line x1="0" y1="68" x2="1280" y2="68" stroke="#15152e" stroke-width="1"/><line x1="0" y1="102" x2="1280" y2="102" stroke="#15152e" stroke-width="1"/><line x1="0" y1="136" x2="1280" y2="136" stroke="#15152e" stroke-width="1"/><line x1="0" y1="170" x2="1280" y2="170" stroke="#15152e" stroke-width="1"/><line x1="0" y1="204" x2="1280" y2="204" stroke="#15152e" stroke-width="1"/><line x1="0" y1="238" x2="1280" y2="238" stroke="#15152e" stroke-width="1"/><line x1="0" y1="272" x2="1280" y2="272" stroke="#15152e" stroke-width="1"/><line x1="0" y1="306" x2="1280" y2="306" stroke="#15152e" stroke-width="1"/><line x1="0" y1="340" x2="1280" y2="340" stroke="#15152e" stroke-width="1"/><line x1="0" y1="374" x2="1280" y2="374" stroke="#15152e" stroke-width="1"/><line x1="0" y1="408" x2="1280" y2="408" stroke="#15152e" stroke-width="1"/><line x1="0" y1="442" x2="1280" y2="442" stroke="#15152e" stroke-width="1"/><line x1="0" y1="476" x2="1280" y2="476" stroke="#15152e" stroke-width="1"/><line x1="0" y1="510" x2="1280" y2="510" stroke="#15152e" stroke-width="1"/><line x1="0" y1="544" x2="1280" y2="544" stroke="#15152e" stroke-width="1"/><line x1="0" y1="578" x2="1280" y2="578" stroke="#15152e" stroke-width="1"/><line x1="0" y1="612" x2="1280" y2="612" stroke="#15152e" stroke-width="1"/><line x1="0" y1="0" x2="0" y2="640" stroke="#15152e" stroke-width="1"/><line x1="34" y1="0" x2="34" y2="640" stroke="#15152e" stroke-width="1"/><line x1="68" y1="0" x2="68" y2="640" stroke="#15152e" stroke-width="1"/><line x1="102" y1="0" x2="102" y2="640" stroke="#15152e" stroke-width="1"/><line x1="136" y1="0" x2="136" y2="640" stroke="#15152e" stroke-width="1"/><line x1="170" y1="0" x2="170" y2="640" stroke="#15152e" stroke-width="1"/><line x1="204" y1="0" x2="204" y2="640" stroke="#15152e" stroke-width="1"/><line x1="238" y1="0" x2="238" y2="640" stroke="#15152e" stroke-width="1"/><line x1="272" y1="0" x2="272" y2="640" stroke="#15152e" stroke-width="1"/><line x1="306" y1="0" x2="306" y2="640" stroke="#15152e" stroke-width="1"/><line x1="340" y1="0" x2="340" y2="640" stroke="#15152e" stroke-width="1"/><line x1="374" y1="0" x2="374" y2="640" stroke="#15152e" stroke-width="1"/><line x1="408" y1="0" x2="408" y2="640" stroke="#15152e" stroke-width="1"/><line x1="442" y1="0" x2="442" y2="640" stroke="#15152e" stroke-width="1"/><line x1="476" y1="0" x2="476" y2="640" stroke="#15152e" stroke-width="1"/><line x1="510" y1="0" x2="510" y2="640" stroke="#15152e" stroke-width="1"/><line x1="544" y1="0" x2="544" y2="640" stroke="#15152e" stroke-width="1"/><line x1="578" y1="0" x2="578" y2="640" stroke="#15152e" stroke-width="1"/><line x1="612" y1="0" x2="612" y2="640" stroke="#15152e" stroke-width="1"/><line x1="646" y1="0" x2="646" y2="640" stroke="#15152e" stroke-width="1"/><line x1="680" y1="0" x2="680" y2="640" stroke="#15152e" stroke-width="1"/><line x1="714" y1="0" x2="714" y2="640" stroke="#15152e" stroke-width="1"/><line x1="748" y1="0" x2="748" y2="640" stroke="#15152e" stroke-width="1"/><line x1="782" y1="0" x2="782" y2="640" stroke="#15152e" stroke-width="1"/><line x1="816" y1="0" x2="816" y2="640" stroke="#15152e" stroke-width="1"/><line x1="850" y1="0" x2="850" y2="640" stroke="#15152e" stroke-width="1"/><line x1="884" y1="0" x2="884" y2="640" stroke="#15152e" stroke-width="1"/><line x1="918" y1="0" x2="918" y2="640" stroke="#15152e" stroke-width="1"/><line x1="952" y1="0" x2="952" y2="640" stroke="#15152e" stroke-width="1"/><line x1="986" y1="0" x2="986" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1020" y1="0" x2="1020" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1054" y1="0" x2="1054" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1088" y1="0" x2="1088" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1122" y1="0" x2="1122" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1156" y1="0" x2="1156" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1190" y1="0" x2="1190" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1224" y1="0" x2="1224" y2="640" stroke="#15152e" stroke-width="1"/><line x1="1258" y1="0" x2="1258" y2="640" stroke="#15152e" stroke-width="1"/><rect x="14" y="14" width="1252" height="612" fill="none" stroke="#00f0ff" stroke-width="1.5" opacity="0.55"/><text x="640.0" y="48" text-anchor="middle" fill="#00f0ff" font-size="26" font-weight="700" letter-spacing="3" filter="url(#glow)">// BANK GROWTH //  BATCH-BY-BATCH MATCH ACCUMULATION</text><text x="640.0" y="74" text-anchor="middle" fill="#d7e3ff" font-size="13" opacity="0.85">verified exact matches in bank.json after each commit  ·  #1267–#1282 (civ2 519 + slus 97 = 616)</text><line x1="90" y1="540.0" x2="1210" y2="540.0" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="544.0" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">0</text>
+<line x1="90" y1="500.9090909090909" x2="1210" y2="500.9090909090909" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="504.9090909090909" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">60</text>
+<line x1="90" y1="461.8181818181818" x2="1210" y2="461.8181818181818" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="465.8181818181818" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">120</text>
+<line x1="90" y1="422.72727272727275" x2="1210" y2="422.72727272727275" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="426.72727272727275" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">180</text>
+<line x1="90" y1="383.6363636363636" x2="1210" y2="383.6363636363636" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="387.6363636363636" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">240</text>
+<line x1="90" y1="344.54545454545456" x2="1210" y2="344.54545454545456" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="348.54545454545456" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">300</text>
+<line x1="90" y1="305.4545454545455" x2="1210" y2="305.4545454545455" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="309.4545454545455" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">360</text>
+<line x1="90" y1="266.3636363636364" x2="1210" y2="266.3636363636364" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="270.3636363636364" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">420</text>
+<line x1="90" y1="227.27272727272725" x2="1210" y2="227.27272727272725" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="231.27272727272725" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">480</text>
+<line x1="90" y1="188.1818181818182" x2="1210" y2="188.1818181818182" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="192.1818181818182" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">540</text>
+<line x1="90" y1="149.09090909090912" x2="1210" y2="149.09090909090912" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="153.09090909090912" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">600</text>
+<line x1="90" y1="110.0" x2="1210" y2="110.0" stroke="#15152e" stroke-width="1"/>
+<text x="80" y="114.0" text-anchor="end" fill="#d7e3ff" font-size="11" opacity="0.7">660</text>
+<rect x="96.0" y="188.1818181818182" width="58.0" height="351.8181818181818" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="125.0" y="180.1818181818182" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">540</text>
+<text x="125.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1267</text>
+<rect x="166.0" y="184.92424242424238" width="58.0" height="355.0757575757576" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="195.0" y="176.92424242424238" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">545</text>
+<text x="195.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1268</text>
+<rect x="236.0" y="181.66666666666663" width="58.0" height="358.33333333333337" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="265.0" y="173.66666666666663" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">550</text>
+<text x="265.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1269</text>
+<rect x="306.0" y="177.75757575757575" width="58.0" height="362.24242424242425" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="335.0" y="169.75757575757575" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">556</text>
+<text x="335.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1270</text>
+<rect x="376.0" y="174.5" width="58.0" height="365.5" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="405.0" y="166.5" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">561</text>
+<text x="405.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1271</text>
+<rect x="446.0" y="171.24242424242425" width="58.0" height="368.75757575757575" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="475.0" y="163.24242424242425" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">566</text>
+<text x="475.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1272</text>
+<rect x="516.0" y="167.33333333333331" width="58.0" height="372.6666666666667" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="545.0" y="159.33333333333331" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">572</text>
+<text x="545.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1273</text>
+<rect x="586.0" y="164.07575757575756" width="58.0" height="375.92424242424244" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="615.0" y="156.07575757575756" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">577</text>
+<text x="615.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1274</text>
+<rect x="656.0" y="160.8181818181818" width="58.0" height="379.1818181818182" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="685.0" y="152.8181818181818" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">582</text>
+<text x="685.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1275</text>
+<rect x="726.0" y="157.56060606060606" width="58.0" height="382.43939393939394" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="755.0" y="149.56060606060606" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">587</text>
+<text x="755.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1276</text>
+<rect x="796.0" y="153.65151515151518" width="58.0" height="386.3484848484848" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="825.0" y="145.65151515151518" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">593</text>
+<text x="825.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1277</text>
+<rect x="866.0" y="150.39393939393943" width="58.0" height="389.60606060606057" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="895.0" y="142.39393939393943" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">598</text>
+<text x="895.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1278</text>
+<rect x="936.0" y="147.13636363636363" width="58.0" height="392.8636363636364" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="965.0" y="139.13636363636363" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">603</text>
+<text x="965.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1279</text>
+<rect x="1006.0" y="143.87878787878788" width="58.0" height="396.1212121212121" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="1035.0" y="135.87878787878788" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">608</text>
+<text x="1035.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1280</text>
+<rect x="1076.0" y="140.62121212121212" width="58.0" height="399.3787878787879" rx="3" fill="#00f0ff" opacity="0.92" filter="url(#glow)"/>
+<text x="1105.0" y="132.62121212121212" text-anchor="middle" fill="#00f0ff" font-size="14" font-weight="700">613</text>
+<text x="1105.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1281</text>
+<rect x="1146.0" y="138.66666666666669" width="58.0" height="401.3333333333333" rx="3" fill="#ff2e88" opacity="0.92" filter="url(#glow)"/>
+<text x="1175.0" y="130.66666666666669" text-anchor="middle" fill="#ff2e88" font-size="14" font-weight="700">616</text>
+<text x="1175.0" y="562" text-anchor="middle" fill="#d7e3ff" font-size="11" opacity="0.8">#1282</text>
+<rect x="490.0" y="84" width="300" height="50" rx="10" fill="#0b0b1c" stroke="#39ff14" stroke-width="1.5" filter="url(#glow)"/>
+<text x="640.0" y="110" text-anchor="middle" fill="#39ff14" font-size="26" font-weight="700">616</text>
+<text x="640.0" y="126" text-anchor="middle" fill="#d7e3ff" font-size="10" opacity="0.85">verified exact matches</text>
+<text x="90" y="604" fill="#d7e3ff" font-size="13" opacity="0.8">batch commit (#847–#1265 banked 0→540 in prior history; this chart shows the final 16 commits)</text>
+</svg>

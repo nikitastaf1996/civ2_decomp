@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1358" viewBox="0 0 1280 1358" font-family="ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, monospace"><defs><filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0a1e"/><stop offset="1" stop-color="#04040c"/></linearGradient></defs><rect width="1280" height="1358" fill="url(#scan)"/><line x1="0" y1="0" x2="1280" y2="0" stroke="#15152e" stroke-width="1"/><line x1="0" y1="34" x2="1280" y2="34" stroke="#15152e" stroke-width="1"/><line x1="0" y1="68" x2="1280" y2="68" stroke="#15152e" stroke-width="1"/><line x1="0" y1="102" x2="1280" y2="102" stroke="#15152e" stroke-width="1"/><line x1="0" y1="136" x2="1280" y2="136" stroke="#15152e" stroke-width="1"/><line x1="0" y1="170" x2="1280" y2="170" stroke="#15152e" stroke-width="1"/><line x1="0" y1="204" x2="1280" y2="204" stroke="#15152e" stroke-width="1"/><line x1="0" y1="238" x2="1280" y2="238" stroke="#15152e" stroke-width="1"/><line x1="0" y1="272" x2="1280" y2="272" stroke="#15152e" stroke-width="1"/><line x1="0" y1="306" x2="1280" y2="306" stroke="#15152e" stroke-width="1"/><line x1="0" y1="340" x2="1280" y2="340" stroke="#15152e" stroke-width="1"/><line x1="0" y1="374" x2="1280" y2="374" stroke="#15152e" stroke-width="1"/><line x1="0" y1="408" x2="1280" y2="408" stroke="#15152e" stroke-width="1"/><line x1="0" y1="442" x2="1280" y2="442" stroke="#15152e" stroke-width="1"/><line x1="0" y1="476" x2="1280" y2="476" stroke="#15152e" stroke-width="1"/><line x1="0" y1="510" x2="1280" y2="510" stroke="#15152e" stroke-width="1"/><line x1="0" y1="544" x2="1280" y2="544" stroke="#15152e" stroke-width="1"/><line x1="0" y1="578" x2="1280" y2="578" stroke="#15152e" stroke-width="1"/><line x1="0" y1="612" x2="1280" y2="612" stroke="#15152e" stroke-width="1"/><line x1="0" y1="646" x2="1280" y2="646" stroke="#15152e" stroke-width="1"/><line x1="0" y1="680" x2="1280" y2="680" stroke="#15152e" stroke-width="1"/><line x1="0" y1="714" x2="1280" y2="714" stroke="#15152e" stroke-width="1"/><line x1="0" y1="748" x2="1280" y2="748" stroke="#15152e" stroke-width="1"/><line x1="0" y1="782" x2="1280" y2="782" stroke="#15152e" stroke-width="1"/><line x1="0" y1="816" x2="1280" y2="816" stroke="#15152e" stroke-width="1"/><line x1="0" y1="850" x2="1280" y2="850" stroke="#15152e" stroke-width="1"/><line x1="0" y1="884" x2="1280" y2="884" stroke="#15152e" stroke-width="1"/><line x1="0" y1="918" x2="1280" y2="918" stroke="#15152e" stroke-width="1"/><line x1="0" y1="952" x2="1280" y2="952" stroke="#15152e" stroke-width="1"/><line x1="0" y1="986" x2="1280" y2="986" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1020" x2="1280" y2="1020" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1054" x2="1280" y2="1054" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1088" x2="1280" y2="1088" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1122" x2="1280" y2="1122" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1156" x2="1280" y2="1156" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1190" x2="1280" y2="1190" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1224" x2="1280" y2="1224" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1258" x2="1280" y2="1258" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1292" x2="1280" y2="1292" stroke="#15152e" stroke-width="1"/><line x1="0" y1="1326" x2="1280" y2="1326" stroke="#15152e" stroke-width="1"/><line x1="0" y1="0" x2="0" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="34" y1="0" x2="34" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="68" y1="0" x2="68" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="102" y1="0" x2="102" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="136" y1="0" x2="136" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="170" y1="0" x2="170" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="204" y1="0" x2="204" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="238" y1="0" x2="238" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="272" y1="0" x2="272" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="306" y1="0" x2="306" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="340" y1="0" x2="340" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="374" y1="0" x2="374" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="408" y1="0" x2="408" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="442" y1="0" x2="442" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="476" y1="0" x2="476" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="510" y1="0" x2="510" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="544" y1="0" x2="544" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="578" y1="0" x2="578" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="612" y1="0" x2="612" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="646" y1="0" x2="646" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="680" y1="0" x2="680" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="714" y1="0" x2="714" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="748" y1="0" x2="748" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="782" y1="0" x2="782" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="816" y1="0" x2="816" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="850" y1="0" x2="850" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="884" y1="0" x2="884" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="918" y1="0" x2="918" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="952" y1="0" x2="952" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="986" y1="0" x2="986" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1020" y1="0" x2="1020" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1054" y1="0" x2="1054" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1088" y1="0" x2="1088" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1122" y1="0" x2="1122" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1156" y1="0" x2="1156" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1190" y1="0" x2="1190" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1224" y1="0" x2="1224" y2="1358" stroke="#15152e" stroke-width="1"/><line x1="1258" y1="0" x2="1258" y2="1358" stroke="#15152e" stroke-width="1"/><rect x="14" y="14" width="1252" height="1330" fill="none" stroke="#00f0ff" stroke-width="1.5" opacity="0.55"/><text x="640.0" y="48" text-anchor="middle" fill="#00f0ff" font-size="26" font-weight="700" letter-spacing="3" filter="url(#glow)">// FRONTIER //  47 FUNCTIONS STILL UNMATCHED</text><text x="640.0" y="74" text-anchor="middle" fill="#d7e3ff" font-size="13" opacity="0.85">ranked by instruction count  ·  magenta = civ2   ·   cyan = slus   ·  number = fan-in (unbanked callers)</text><text x="306" y="133" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80089D20</text>
+<rect x="320" y="120" width="1030" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="1360" y="133" fill="#ff2e88" font-size="12" font-weight="700">2344 insns · fan-in 3</text>
+<text x="1360" y="133" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="157" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80072B6C</text>
+<rect x="320" y="144" width="259" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="589" y="157" fill="#ff2e88" font-size="12" font-weight="700">590 insns · fan-in 9</text>
+<text x="589" y="157" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="181" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8001FF1C</text>
+<rect x="320" y="168" width="216" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="546" y="181" fill="#26d6ff" font-size="12" font-weight="700">493 insns · fan-in 7</text>
+<text x="546" y="181" fill="#26d6ff" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="205" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80060698</text>
+<rect x="320" y="192" width="172" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="502" y="205" fill="#ff2e88" font-size="12" font-weight="700">393 insns · fan-in 1</text>
+<text x="502" y="205" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="229" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80015AB8</text>
+<rect x="320" y="216" width="168" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="498" y="229" fill="#ff2e88" font-size="12" font-weight="700">383 insns · fan-in 2</text>
+<text x="498" y="229" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="253" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80029DA0</text>
+<rect x="320" y="240" width="120" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="450" y="253" fill="#ff2e88" font-size="12" font-weight="700">275 insns · fan-in 2</text>
+<text x="450" y="253" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="277" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800DC3CC</text>
+<rect x="320" y="264" width="117" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="447" y="277" fill="#ff2e88" font-size="12" font-weight="700">268 insns · fan-in 1</text>
+<text x="447" y="277" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="301" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800752E8</text>
+<rect x="320" y="288" width="114" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="444" y="301" fill="#ff2e88" font-size="12" font-weight="700">260 insns · fan-in 3</text>
+<text x="444" y="301" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="325" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800991C8</text>
+<rect x="320" y="312" width="112" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="442" y="325" fill="#ff2e88" font-size="12" font-weight="700">256 insns · fan-in 2</text>
+<text x="442" y="325" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="349" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800774D4</text>
+<rect x="320" y="336" width="111" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="441" y="349" fill="#ff2e88" font-size="12" font-weight="700">254 insns · fan-in 6</text>
+<text x="441" y="349" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="373" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800858C0</text>
+<rect x="320" y="360" width="111" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="441" y="373" fill="#ff2e88" font-size="12" font-weight="700">253 insns · fan-in 1</text>
+<text x="441" y="373" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="397" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80079B2C</text>
+<rect x="320" y="384" width="107" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="437" y="397" fill="#ff2e88" font-size="12" font-weight="700">244 insns · fan-in 1</text>
+<text x="437" y="397" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="421" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80074E04</text>
+<rect x="320" y="408" width="105" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="435" y="421" fill="#ff2e88" font-size="12" font-weight="700">240 insns · fan-in 6</text>
+<text x="435" y="421" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="445" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8005F744</text>
+<rect x="320" y="432" width="102" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="432" y="445" fill="#ff2e88" font-size="12" font-weight="700">233 insns · fan-in 2</text>
+<text x="432" y="445" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="469" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007D7DC</text>
+<rect x="320" y="456" width="100" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="430" y="469" fill="#ff2e88" font-size="12" font-weight="700">228 insns · fan-in 18</text>
+<text x="430" y="469" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="493" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80016C38</text>
+<rect x="320" y="480" width="98" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="428" y="493" fill="#ff2e88" font-size="12" font-weight="700">224 insns · fan-in 2</text>
+<text x="428" y="493" fill="#ff2e88" font-size="10" opacity="0.7">  ← big tier</text>
+<text x="306" y="517" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800DCF0C</text>
+<rect x="320" y="504" width="84" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="414" y="517" fill="#ff2e88" font-size="12" font-weight="700">193 insns · fan-in 1</text>
+<text x="306" y="541" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800DC86C</text>
+<rect x="320" y="528" width="79" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="409" y="541" fill="#ff2e88" font-size="12" font-weight="700">181 insns · fan-in 1</text>
+<text x="306" y="565" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80030168</text>
+<rect x="320" y="552" width="76" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="406" y="565" fill="#ff2e88" font-size="12" font-weight="700">175 insns · fan-in 1</text>
+<text x="306" y="589" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800147A4</text>
+<rect x="320" y="576" width="73" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="403" y="589" fill="#ff2e88" font-size="12" font-weight="700">168 insns · fan-in 1</text>
+<text x="306" y="613" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007B3C8</text>
+<rect x="320" y="600" width="71" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="401" y="613" fill="#ff2e88" font-size="12" font-weight="700">162 insns · fan-in 16</text>
+<text x="306" y="637" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800CACA4</text>
+<rect x="320" y="624" width="62" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="392" y="637" fill="#ff2e88" font-size="12" font-weight="700">143 insns · fan-in 6</text>
+<text x="306" y="661" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800305B0</text>
+<rect x="320" y="648" width="60" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="390" y="661" fill="#ff2e88" font-size="12" font-weight="700">138 insns · fan-in 2</text>
+<text x="306" y="685" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8009B240</text>
+<rect x="320" y="672" width="58" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="388" y="685" fill="#ff2e88" font-size="12" font-weight="700">134 insns · fan-in 2</text>
+<text x="306" y="709" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800DFA14</text>
+<rect x="320" y="696" width="58" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="388" y="709" fill="#ff2e88" font-size="12" font-weight="700">133 insns · fan-in 0</text>
+<text x="306" y="733" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80066074</text>
+<rect x="320" y="720" width="56" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="386" y="733" fill="#ff2e88" font-size="12" font-weight="700">129 insns · fan-in 4</text>
+<text x="306" y="757" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800E0418</text>
+<rect x="320" y="744" width="56" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="386" y="757" fill="#ff2e88" font-size="12" font-weight="700">129 insns · fan-in 2</text>
+<text x="306" y="781" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80029784</text>
+<rect x="320" y="768" width="52" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="382" y="781" fill="#26d6ff" font-size="12" font-weight="700">119 insns · fan-in 3</text>
+<text x="306" y="805" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800AEB30</text>
+<rect x="320" y="792" width="51" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="381" y="805" fill="#ff2e88" font-size="12" font-weight="700">117 insns · fan-in 1</text>
+<text x="306" y="829" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800B0F04</text>
+<rect x="320" y="816" width="50" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="380" y="829" fill="#ff2e88" font-size="12" font-weight="700">116 insns · fan-in 3</text>
+<text x="306" y="853" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80014FFC</text>
+<rect x="320" y="840" width="50" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="380" y="853" fill="#ff2e88" font-size="12" font-weight="700">116 insns · fan-in 2</text>
+<text x="306" y="877" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8001ACE4</text>
+<rect x="320" y="864" width="50" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="380" y="877" fill="#26d6ff" font-size="12" font-weight="700">115 insns · fan-in 3</text>
+<text x="306" y="901" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8005FB60</text>
+<rect x="320" y="888" width="50" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="380" y="901" fill="#ff2e88" font-size="12" font-weight="700">114 insns · fan-in 2</text>
+<text x="306" y="925" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8001BAFC</text>
+<rect x="320" y="912" width="49" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="379" y="925" fill="#26d6ff" font-size="12" font-weight="700">112 insns · fan-in 0</text>
+<text x="306" y="949" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800DF5B0</text>
+<rect x="320" y="936" width="48" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="378" y="949" fill="#ff2e88" font-size="12" font-weight="700">110 insns · fan-in 1</text>
+<text x="306" y="973" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007CF34</text>
+<rect x="320" y="960" width="46" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="376" y="973" fill="#ff2e88" font-size="12" font-weight="700">105 insns · fan-in 3</text>
+<text x="306" y="997" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8001AEC4</text>
+<rect x="320" y="984" width="45" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="375" y="997" fill="#26d6ff" font-size="12" font-weight="700">104 insns · fan-in 0</text>
+<text x="306" y="1021" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800998F0</text>
+<rect x="320" y="1008" width="45" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="375" y="1021" fill="#ff2e88" font-size="12" font-weight="700">103 insns · fan-in 1</text>
+<text x="306" y="1045" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_800903A0</text>
+<rect x="320" y="1032" width="44" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="374" y="1045" fill="#ff2e88" font-size="12" font-weight="700">102 insns · fan-in 1</text>
+<text x="306" y="1069" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007B9EC</text>
+<rect x="320" y="1056" width="44" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="374" y="1069" fill="#ff2e88" font-size="12" font-weight="700">101 insns · fan-in 5</text>
+<text x="306" y="1093" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80017528</text>
+<rect x="320" y="1080" width="43" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="373" y="1093" fill="#ff2e88" font-size="12" font-weight="700">100 insns · fan-in 1</text>
+<text x="306" y="1117" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007ED08</text>
+<rect x="320" y="1104" width="42" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="372" y="1117" fill="#ff2e88" font-size="12" font-weight="700">96 insns · fan-in 2</text>
+<text x="306" y="1141" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80089980</text>
+<rect x="320" y="1128" width="40" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="370" y="1141" fill="#ff2e88" font-size="12" font-weight="700">92 insns · fan-in 28</text>
+<text x="306" y="1165" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80014014</text>
+<rect x="320" y="1152" width="34" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="364" y="1165" fill="#ff2e88" font-size="12" font-weight="700">79 insns · fan-in 0</text>
+<text x="306" y="1189" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8002BDDC</text>
+<rect x="320" y="1176" width="25" height="16" rx="2" fill="#26d6ff" opacity="0.9" filter="url(#glow)"/>
+<text x="355" y="1189" fill="#26d6ff" font-size="12" font-weight="700">58 insns · fan-in 1</text>
+<text x="306" y="1213" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_8007D3F0</text>
+<rect x="320" y="1200" width="12" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="342" y="1213" fill="#ff2e88" font-size="12" font-weight="700">29 insns · fan-in 4</text>
+<text x="306" y="1237" text-anchor="end" fill="#d7e3ff" font-size="12" opacity="0.9">func_80094644</text>
+<rect x="320" y="1224" width="9" height="16" rx="2" fill="#ff2e88" opacity="0.9" filter="url(#glow)"/>
+<text x="339" y="1237" fill="#ff2e88" font-size="12" font-weight="700">21 insns · fan-in 0</text>
+<text x="40" y="1288" fill="#d7e3ff" font-size="13" opacity="0.85">gp_rel-dominated targets (civ2 B1408, slus 1D1A4) are blocked on a plain-C symbol-address load strategy — see progress doc §5.</text>
+<text x="40" y="1312" fill="#d7e3ff" font-size="13" opacity="0.85">next by size: civ2 94644 (21), 7D3F0 (29), 14014 (79), 89980 (92), 7ED08 (96) — smallest first.</text>
+</svg>

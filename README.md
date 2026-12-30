@@ -16,16 +16,30 @@ for `func_8008FADC`, jump tables for `func_800916F0` and `func_80094298`) used t
 out of the build; see section 6. Counts are `1,427 - $(grep -c INCLUDE_ASM src/civ2/game.c)`
 and `208 - $(grep -c INCLUDE_ASM src/slus/game.c)`.)*
 
-**Verified matching bank (2026-12-30): 540 keys** — civ2 467 (450 @-O1 -G8,
-17 @-O2 -G8), slus 73 (all @-O1 -G8). The table counts spliced functions in
-`src/*/game.c` (1,052), including the 540-key hand-verified bank from the
-#847–#1265 campaign (earlier bulk-spliced matches predate the bank); every
-bank key is spliced in. (Commit labels like #1267 count batches/commits, not
-functions: 540 bank keys across 118 labelled match commits, 407 commits
+**Verified matching bank (2026-12-30): 616 keys** — civ2 519, slus 97 (all
+@-O1 -G8). The table counts spliced functions in
+`src/*/game.c` (1,052), including the 616-key hand-verified bank from the
+#847–#1282 campaign (earlier bulk-spliced matches predate the bank); every
+bank key is spliced in. (Commit labels like #1282 count batches/commits, not
+functions: 616 bank keys across 133 labelled match commits, 422 commits
 total in git history.) See
-[docs/matching_progress_bank540.md](docs/matching_progress_bank540.md) for the
+[docs/matching_progress_bank616.md](docs/matching_progress_bank616.md) for the
 full batch history, compiler/scheduling lemmas, dead ends, parked
-near-misses, and the current call-graph frontier (61 functions).
+near-misses, and the current call-graph frontier (47 functions, 141 leaves).
+
+## Campaign Visualizations
+
+Cyberpunk/neon infographics summarizing the matching campaign — what is
+matched, what is still frontier, and how the bank grows batch by batch:
+
+| Infographic | Shows |
+| :--- | :--- |
+| [![Match map](docs/infographics/match_map.svg)](docs/infographics/match_map.svg) | **Match map** — every function as a node, green = exact-matched, neon magenta = frontier, dim cyan = leaves; one grid per executable |
+| [![Bank growth](docs/infographics/bank_growth.svg)](docs/infographics/bank_growth.svg) | **Bank growth** — matched functions accumulated per batch commit (#847–#1282), civ2 vs slus split |
+| [![Frontier](docs/infographics/frontier.svg)](docs/infographics/frontier.svg) | **Frontier** — the 47 unmatched frontier functions ranked by instruction count with their fan-in |
+
+Rendered versions: [`docs/infographics/`](docs/infographics/) (SVG, opens in
+any browser; also embedded above via relative links).
 
 ---
 
