@@ -11308,7 +11308,28 @@ void func_800B8E8C(s32 arg0, M2C_UNK arg1, M2C_UNK arg2, s32 arg3, s32 arg4) {
     func_800B8C60__func_800B8E8C(arg0, arg1, arg2, ((void *)(void *)&D_80133CF4 + (D_8010C2A8[temp_a3] * 0x250)) + (D_8010C2A9[temp_a3] * 0x94), arg4);
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800B8F0C);
+void func_800B8F0C(s32 arg0, M2C_UNK arg1, M2C_UNK arg2, s32 arg3, s32 arg4) {
+    void *memcpy();
+    s32 func_800B8C60__func_800B8F0C(s32, M2C_UNK, M2C_UNK, void *, s32) __asm__("func_800B8C60");
+    extern M2C_UNK D_80131638;
+    s32 var_v0;
+    s32 var_v1;
+    s32 var_v0_c1;
+    s32 var_a3;
+
+    if (arg3 >= 0x27) {
+        var_v0 = arg3 * 0x25;
+        var_v1 = (s32) &D_80131638;
+        __asm__("" : "=r"(var_v1) : "0"(var_v1));
+        var_v0_c1 = var_v0 << 2;
+    } else {
+        var_v0_c1 = arg3 * 0x94;
+        var_v1 = (s32) &D_80131638;
+    }
+    var_a3 = var_v0_c1 + var_v1;
+    __asm__("" : "=r"(var_a3) : "0"(var_a3));
+    func_800B8C60__func_800B8F0C(arg0, arg1, arg2, (void *) var_a3, arg4);
+}
 
 
 void func_800B8F74(s32 arg0, M2C_UNK arg1, M2C_UNK arg2, s32 arg3, s32 arg4) {
