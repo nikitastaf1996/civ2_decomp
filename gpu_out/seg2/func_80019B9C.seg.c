@@ -1,0 +1,62 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+extern s32 D_80016A88[];
+extern s32 D_80016AA8[];
+void func_8001A1B8(void);
+s32 FntLoad(s32 arg0, s32 arg1);
+s32 FntOpen(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+void SetDumpFnt(s32 arg0);
+s32 FntPrint(s32 arg0, s32 arg1, ...);
+void GsInitGraph2(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+void SetDispMask(s32 arg0);
+void FntFlush(s32 arg0);
+s32 VSync(s32 arg0);
+s32 func_8001B250(void);
+void func_80019B9C(s32 arg0) {
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    s32 var_sp[2];
+
+    temp_s1 = arg0;
+    func_8001A1B8();
+    FntLoad(0x3C0, 0x100);
+    temp_s2 = 1;
+    var_sp[0] = temp_s2;
+    var_sp[1] = 0x200;
+    temp_s0 = FntOpen(0x20, 0x68, 0x100, 0x80);
+    SetDumpFnt(temp_s0);
+    if (temp_s1 == 0) {
+        goto caseA;
+    }
+    if (temp_s1 == temp_s2) {
+        goto caseB;
+    }
+    var_sp[0] = 0;
+    goto tail;
+caseA:
+    temp_a1 = (s32)&D_80016A88[0];
+    temp_a0 = temp_s0;
+    goto shared;
+caseB:
+    temp_a0 = temp_s0;
+    temp_a1 = (s32)&D_80016AA8[0];
+shared:
+    FntPrint(temp_a0, temp_a1);
+    var_sp[0] = 0;
+tail:
+    GsInitGraph2(0x140, 0xF0, 4, 0);
+    SetDispMask(1);
+    FntFlush(temp_s0);
+loop:
+    VSync(0);
+    temp_v0 = func_8001B250();
+    if (temp_v0 == 0) {
+        goto loop;
+    }
+    func_8001A1B8();
+}
