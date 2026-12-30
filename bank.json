@@ -539,6 +539,11 @@
   "code": "s32 func_80094544(s32 arg0) {\n    void *memcpy();\n    M2C_UNK func_80094518(M2C_UNK *, s32);              /* extern */\n    s32 func_800FD21C(M2C_UNK *, s32 *);                /* extern */\n    M2C_UNK func_800FDB3C(s32);                         /* extern */\n    struct S94544 { s32 sp10; u8 pad[132]; s32 sp98; } frame;\n    s32 var_v0;\n    s32 temp_v0;\n\n    func_80094518(&frame.sp10, arg0);\n    if ((func_800FD21C(&frame.sp10, &frame.sp98) << 0x10) != 0) {\n        func_800FDB3C(frame.sp98);\n        return frame.sp98;\n    }\n    return 0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800945B8": {
+  "bin": "civ2",
+  "code": "s32 func_800945B8(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern s8 D_80113EBA;\n    extern s8 D_80113EBB;\n    extern s16 D_80113EB4;\n    extern s16 D_80113EB6;\n    extern s16 D_80113EB8;\n    extern s8 D_80113EC4;\n    extern s8 D_80113EBC;\n    extern s8 D_80113EBD;\n    extern s8 D_80113EC2;\n    extern s8 D_80113EC1;\n    extern s16 D_80113ECA;\n    extern s16 D_80113ECC;\n    extern s8 D_80113EC3;\n    extern s16 D_80113EC6;\n    extern s16 D_80113EC8;\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n\n    D_80113EBA = arg0;\n    D_80113EBB = arg1;\n    temp_v0 = -0x32;\n    D_80113EB4 = temp_v0;\n    D_80113EB6 = temp_v0;\n    D_80113EB8 = 0;\n    temp_v1 = -1;\n    D_80113EC4 = temp_v1;\n    D_80113EBC = 0;\n    D_80113EBD = 0;\n    D_80113EC2 = 0;\n    D_80113EC1 = 0;\n    temp_v0 = -1;\n    D_80113ECA = temp_v0;\n    D_80113ECC = temp_v0;\n    D_80113EC3 = temp_v1;\n    D_80113EC6 = temp_v0;\n    D_80113EC8 = temp_v0;\n    return 0x400;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800947A4": {
   "bin": "civ2",
   "code": "s8 *func_800947A4(s8 *arg0, M2C_UNK *arg1, M2C_UNK *arg2) {\n    void *memcpy();\n    M2C_UNK func_800E1E64(s8 *, M2C_UNK *);             /* extern */\n    M2C_UNK func_800E1E94();                  /* extern */\n    M2C_UNK func_80102ACC(s8 *);                        /* extern */\n    extern M2C_UNK D_80158934;\n    s8 sp10[80];\n    s8 *var_v1;\n    s8 *var_v1_2;\n    s8 *var_v1_c1;\n\n    func_800E1E94(&sp10[0]);\n    var_v1 = &sp10[0];\n    var_v1_c1 = var_v1;\n    if (sp10[0] != 0) {\n        var_v1_2 = var_v1_c1;\n        __asm__(\"\" : \"=r\"(var_v1_2) : \"0\"(var_v1_2));\n        var_v1_2 += 1;\n        while ((*var_v1_2++) != 0) {\n        }\n        var_v1_c1 = var_v1_2 - 1;\n    }\n    if (M2C_FIELD(var_v1_c1, s8 *, -1) != 0x5C) {\n        func_800E1E64(&sp10[0], &D_80158934);\n    }\n    func_800E1E94(arg0, &sp10[0]);\n    func_800E1E64(arg0, arg2);\n    func_80102ACC(arg0);\n    return arg0;\n}\n",
@@ -722,6 +727,11 @@
  "func_800A2364": {
   "bin": "civ2",
   "code": "s32 func_800A2364(void *arg0, s32 arg1) {\n    void *memcpy();\n    s32 temp_v1;\n    register s32 temp_a2 __asm__(\"$6\");\n\n    temp_v1 = M2C_FIELD(arg0, s32 *, 0x18);\n    temp_a2 = 0;\n    while (temp_v1 != 0) {\n        if (M2C_FIELD(temp_v1, s32 *, 4) == arg1) {\n            temp_a2 = temp_v1;\n            goto block_1;\n        }\n        temp_v1 = M2C_FIELD(temp_v1, s32 *, 0x10);\n    }\nblock_1:\n    return temp_a2;\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_800A23EC": {
+  "bin": "civ2",
+  "code": "s32 func_800A23EC(void *arg0, s32 arg1) {\n    void *memcpy();\n    register s32 temp_a2 __asm__(\"$6\");\n    register s32 temp_a3 __asm__(\"$7\");\n    s32 temp_v0;\n    s32 temp_v1;\n\n    temp_a3 = -1;\n    temp_v1 = M2C_FIELD(arg0, s32 *, 0x18);\n    temp_a2 = 1;\n    if (temp_v1 != 0) {\n        do {\n            if ((M2C_FIELD(temp_v1, s32 *, 8) & 2) == 0) {\n                if (temp_a2 == arg1) {\n                    temp_a3 = M2C_FIELD(temp_v1, s32 *, 4);\n                    goto block_1;\n                }\n                temp_a2 += 1;\n            }\n            temp_v1 = M2C_FIELD(temp_v1, s32 *, 0x10);\n        } while (temp_v1 != 0);\n    }\nblock_1:\n    return temp_a3;\n}\n",
   "opt": "-O1 -G8"
  },
  "func_800A2444": {
