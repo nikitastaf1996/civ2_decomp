@@ -2740,7 +2740,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80073FD4);
 
 s32 func_80074D5C(s32 arg0, s32 arg1) {
     void *memcpy();
-    s32 func_80072A28(s32 arg0, s32 arg1);
+    s32 func_80072A28();
     extern u8 D_8010C2A5[];
     extern s8 D_8010C2AA[];
     extern s8 D_8010C2AB[];
@@ -15471,7 +15471,7 @@ void func_800D8BE0() {
 
 s32 func_800D8C58(s32 arg0) {
     void *memcpy();
-    s32 func_80072A28(s32 arg0, s32 arg1);
+    s32 func_80072A28();
     register s32 var_s1 __asm__("$17");
     register s32 var_v0 __asm__("$2");
     register M2C_UNK var_s0 __asm__("$16");
@@ -16088,7 +16088,7 @@ void func_800DE894() {
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800DE89C);
 
 s32 func_800DEE44(s32 arg0) {
-    s32 func_80072A28(s32 arg0, s32 arg1);
+    s32 func_80072A28();
     extern s8 D_8011A72C;
     s32 var_s1;
     s32 var_s2;
