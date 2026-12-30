@@ -134,6 +134,11 @@
   "code": "void func_8001863C(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    extern u8 D_80056598[];\n    extern void SsSetSerialAttr(s32 arg0, s32 arg1, s32 arg2);\n    extern void SsSetSerialVol(s32 arg0, s32 arg1, s32 arg2);\n    extern void SsSetMVol(s32 arg0, s32 arg1);\n    extern void DecDCTReset(s32 arg0);\n    extern void DecDCToutCallback(s32 arg0);\n    extern void StSetRing(void *arg0, s32 arg1);\n    extern void StSetStream(s32 arg0, s32 arg1, s32 arg2, s32 arg3);\n    extern void func_800185CC(s32 arg0);\n    s32 temp_s0;\n    s32 temp_s1;\n    s32 temp_s2;\n    s32 temp_sp;\n    s32 temp_sp_pad[2];\n\n    temp_s2 = arg0;\n    temp_s1 = arg1;\n    temp_s0 = arg2;\n    SsSetSerialAttr(0, 0, 1);\n    SsSetSerialVol(0, 0x5F, 0x5F);\n    SsSetMVol(0x7F, 0x7F);\n    DecDCTReset(0);\n    DecDCToutCallback(temp_s1);\n    StSetRing(&D_80056598[0], 0x20);\n    __asm__ volatile(\"sw $zero, 16($sp)\" ::: \"memory\");\n    StSetStream(M2C_FIELD(temp_s0, s32 *, 4), M2C_FIELD(temp_s0, s32 *, 8), -1, 0);\n    func_800185CC(temp_s2);\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001891C": {
+  "bin": "slus",
+  "code": "void func_8001891C(s32 arg0) {\n    void *memcpy();\n    volatile s32 temp_sp;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    temp_sp = 0x800000;\n    if (*(s32 *)((s32)arg0 + 0x34) != 0) {\n        goto end;\n    }\n    temp_v1 = 1;\nloop:\n    temp_sp -= 1;\n    if (temp_sp != 0) {\n        goto mid;\n    }\n    *(s32 *)((s32)arg0 + 0x34) = temp_v1;\n    temp_v0 = *(s32 *)((s32)arg0 + 0x28);\n    temp_v0 = (u32)temp_v0 < 1;\n    *(s32 *)((s32)arg0 + 0x28) = temp_v0;\n    temp_v0 <<= 3;\n    *(u16 *)((s32)arg0 + 0x2C) = *(u16 *)((s32)arg0 + temp_v0 + 0x18);\n    temp_v0 = *(s32 *)((s32)arg0 + 0x28);\n    temp_v0 <<= 3;\n    *(u16 *)((s32)arg0 + 0x2E) = *(u16 *)((s32)arg0 + temp_v0 + 0x1A);\nmid:\n    if (*(s32 *)((s32)arg0 + 0x34) == 0) {\n        goto loop;\n    }\nend:\n    *(s32 *)((s32)arg0 + 0x34) = 0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80019D9C": {
   "bin": "slus",
   "code": "void func_80019D9C(void) {\n    void *memcpy();\n    extern u8 D_8012A038;\n    extern void func_8001B608(void *arg0, s32 arg1);\n    extern s32 CdGetToc(void *arg0);\n    func_8001B608(&D_8012A038, 0x60);\n    CdGetToc(&D_8012A038);\n}\n",
