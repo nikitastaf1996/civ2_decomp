@@ -304,6 +304,11 @@
   "code": "void func_800B8FB8(s32 arg0, M2C_UNK arg1, M2C_UNK arg2, M2C_UNK arg3, s32 arg4, s32 arg5) {\n    void *memcpy();\n    M2C_UNK func_800B005C(M2C_UNK, M2C_UNK, M2C_UNK, s32, M2C_UNK, M2C_UNK); /* extern */\n    extern s32 D_801588A4;\n    func_800B005C(arg1, arg2, 0, arg4 + 2, arg5, D_801588A4 != 0 ? 8 : 0);\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800B92C8": {
+  "bin": "civ2",
+  "code": "void func_800B92C8(u32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    s32 func_80103F70(s32, s16 *, s32, s32);             /* extern */\n    M2C_UNK func_801045F4(s32);                         /* extern */\n    M2C_UNK func_80104794(s32);                         /* extern */\n    extern s32 D_80158FDC;\n    s16 temp_sp[4];\n\n    if (arg2 != 0) {\n        if (D_80158FDC == 0) {\n            temp_sp[2] = 0x140;\n            temp_sp[1] = arg1;\n            temp_sp[0] = arg0;\n            temp_sp[3] = arg1 + 0x18;\n            D_80158FDC = func_80103F70(arg2, temp_sp, 0x10, arg3);\n        }\n        func_801045F4(D_80158FDC);\n        return;\n    }\n    if (D_80158FDC != 0) {\n        func_80104794(D_80158FDC);\n        D_80158FDC = 0;\n    }\n}\n",
+  "opt": "-O2 -G8"
+ },
  "func_800B9840": {
   "bin": "civ2",
   "code": "void func_800B9840(void *arg0) {\n    void *memcpy();\n    M2C_UNK func_800F907C();\n    s16 var_sp10[4];\n    s16 var_sp18[4];\n\n    var_sp10[0] = 0;\n    var_sp10[1] = 0;\n    var_sp10[2] = 0x130;\n    var_sp10[3] = 0xE0;\n    var_sp18[0] = 8;\n    var_sp18[1] = 0x10;\n    var_sp18[2] = 0x130;\n    var_sp18[3] = 0xE0;\n    func_800F907C((s8 *)arg0 + 0x228, (s8 *)arg0 + 0x2C, var_sp10, var_sp18);\n}\n",
