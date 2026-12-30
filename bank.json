@@ -268,5 +268,10 @@
   "bin": "civ2",
   "code": "s32 func_800E0350(u32 *arg0) {\n    void *memcpy();\n    register s32 var_v0 __asm__(\"$2\");\n    s32 var_v1;\n    register s32 temp_t9 __asm__(\"$25\");\n    register s32 temp_t8 __asm__(\"$24\");\n\n    var_a0 = arg0;\n    var_v0 = var_s6 & 0xFF;\n    var_s7 -= 8;\n    var_s6 >>= 8;\n    if (var_s7 == 0) {\n        var_s6 = *var_a0;\n        var_a0++;\n        __asm__ volatile(\"jr $ra\\n\\taddiu $23,$zero,0x20\");\n    }\n    var_v1 = var_s7 < var_zero;\n    __asm__(\"\" : \"=r\"(var_v1) : \"0\"(var_v1));\n    if (var_v1 != 0) {\n        var_s6 = *var_a0;\n        var_a0++;\n        var_s7 = -var_s7;\n        temp_t9 = 8 - var_s7;\n        var_v1 = var_s6 << temp_t9;\n        var_v0 = (var_v0 | var_v1) & 0xFF;\n        var_s6 >>= var_s7;\n        temp_t8 = 0x20;\n        var_s7 = temp_t8 - var_s7;\n        return var_v0;\n    }\n    return var_v0;\n}\n",
   "opt": "-O1 -G8"
+ },
+ "func_800E03AC": {
+  "bin": "civ2",
+  "code": "s32 func_800E03AC(u32 *arg0) {\n    void *memcpy();\n    register s32 var_v0 __asm__(\"$2\");\n    s32 var_v1;\n    register s32 temp_t9 __asm__(\"$25\");\n    register s32 temp_t8 __asm__(\"$24\");\n\n    var_a0 = arg0;\n    var_v0 = var_s6 & 0xFFF;\n    var_s7 -= 0xC;\n    var_s6 >>= 0xC;\n    if (var_s7 == 0) {\n        var_s6 = *var_a0;\n        var_a0++;\n        __asm__ volatile(\"jr $ra\\n\\taddiu $23,$zero,0x20\");\n    }\n    var_v1 = var_s7 < var_zero;\n    __asm__(\"\" : \"=r\"(var_v1) : \"0\"(var_v1));\n    if (var_v1 != 0) {\n        var_s6 = *var_a0;\n        var_a0++;\n        var_s7 = -var_s7;\n        temp_t9 = 0xC - var_s7;\n        var_v1 = var_s6 << temp_t9;\n        var_v0 = (var_v0 | var_v1) & 0xFFF;\n        var_s6 >>= var_s7;\n        temp_t8 = 0x20;\n        var_s7 = temp_t8 - var_s7;\n        return var_v0;\n    }\n    return var_v0;\n}\n",
+  "opt": "-O1 -G8"
  }
 }
