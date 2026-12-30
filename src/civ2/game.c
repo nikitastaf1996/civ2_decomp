@@ -6859,7 +6859,7 @@ s32 func_800973FC() {
 }
 
 void func_80097404() {
-
+    void *memcpy();
 }
 
 void func_8009740C() {
@@ -6867,11 +6867,11 @@ void func_8009740C() {
 }
 
 void func_80097414() {
-
+    void *memcpy();
 }
 
 void func_8009741C() {
-
+    void *memcpy();
 }
 
 void func_80097424() {
@@ -6883,11 +6883,11 @@ void func_8009742C() {
 }
 
 void func_80097434() {
-
+    void *memcpy();
 }
 
 void func_8009743C() {
-
+    void *memcpy();
 }
 
 void func_80097444() {
@@ -6911,7 +6911,7 @@ void func_80097464() {
 }
 
 void func_8009746C() {
-
+    void *memcpy();
 }
 
 void func_80097474() {
@@ -6923,7 +6923,7 @@ void func_8009747C() {
 }
 
 void func_80097484() {
-
+    void *memcpy();
 }
 
 void func_8009748C() {
@@ -9713,11 +9713,11 @@ void func_800A28D0(s32 arg0, s32 arg1) {
 }
 
 void func_800A28E0() {
-
+    void *memcpy();
 }
 
 void func_800A28E8() {
-
+    void *memcpy();
 }
 
 
@@ -10425,7 +10425,7 @@ s32 func_800A7494() {
 }
 
 void func_800A749C() {
-
+    void *memcpy();
 }
 
 void func_800A74A4() {
@@ -14504,7 +14504,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800CDEB4);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800CE140);
 
 void func_800CE228() {
-
+    void *memcpy();
 }
 
 void func_800CE230() {
@@ -14947,7 +14947,7 @@ INCLUDE_RODATA("asm/us/civ2/nonmatchings/game", D_80012D0C);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800CF0C4);
 
 void func_800D0788() {
-
+    void *memcpy();
 }
 
 void func_800D0790() {
@@ -15104,7 +15104,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D0C78);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D1040);
 
 void func_800D1404() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D140C);
@@ -15205,7 +15205,7 @@ void func_800D7764(s32 arg0) {
 }
 
 void func_800D77A0() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D77A8);
@@ -15311,7 +15311,7 @@ void func_800D896C() {
 }
 
 void func_800D8974() {
-
+    void *memcpy();
 }
 
 void func_800D897C() {
@@ -16290,7 +16290,7 @@ void func_800DF54C() {
 }
 
 void func_800DF554() {
-
+    void *memcpy();
 }
 
 
