@@ -117,7 +117,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80014340);
 
 
 void func_8001440C() {
-    void func_80014514(s32 arg0, ...);
+    void func_80014514();
     s32 func_800F5CF8(); /* extern */
     extern M2C_UNK D_8001007C;
     s32 var_v0;
@@ -193,7 +193,7 @@ void func_8001452C(s32 arg0, ...) {
 /* @O2 */
 
 void func_80014544(void *arg0) {
-    void func_80014514(s32 arg0, ...);
+    void func_80014514();
     extern M2C_UNK D_80010088;
     func_80014514(&D_80010088, M2C_FIELD(arg0, s16 *, 0), M2C_FIELD(arg0, s16 *, 2), M2C_FIELD(arg0, s16 *, 4), (s32) M2C_FIELD(arg0, s16 *, 6));
 }
@@ -10435,7 +10435,7 @@ void func_800A74A4() {
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A74AC);
 
 void func_800A781C() {
-
+    void *memcpy();
 }
 
 
@@ -11454,7 +11454,7 @@ void func_800B1C78(void *arg0, s32 arg1, s32 arg2, void *arg3, s32 arg4) {
     M2C_UNK func_800B16F0();
     s32 func_800B1EE0();
     M2C_UNK func_800B20E4(void *, s16);
-    M2C_UNK func_800B2160(void *, s16);
+    void func_800B2160();
     s32 var_a1;
     s32 var_v0;
 
@@ -14238,7 +14238,7 @@ void func_800CB484(s32 arg0) {
 
 void *func_800CB5A4(void *arg0, s16 arg1) {
     M2C_UNK ClearImage(s32, M2C_UNK, M2C_UNK, M2C_UNK); /* extern */
-    s32 func_800CAF04(s32 arg0);
+    s32 func_800CAF04();
     M2C_UNK func_800F8268(void *);                      /* extern */
     M2C_UNK func_800F83CC(void *, M2C_UNK, M2C_UNK);    /* extern */
     M2C_UNK func_800FA7BC();                      /* extern */
@@ -14955,7 +14955,7 @@ void func_800D0790() {
 }
 
 void func_800D0798() {
-
+    void *memcpy();
 }
 
 
@@ -15004,7 +15004,7 @@ void func_800D085C(arg0)
 
 
 void *func_800D088C(void *arg0) {
-    s32 func_800CAF04(s32 arg0);
+    s32 func_800CAF04();
     void func_800D07A0(arg0);
     M2C_UNK func_800F8268();                            /* extern */
     M2C_UNK func_800FA7BC(s32);                         /* extern */
@@ -15142,7 +15142,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D5654);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800D59E4);
 
 void func_800D5EA0() {
-
+    void *memcpy();
 }
 
 void func_800D5EA8() {
