@@ -9033,7 +9033,37 @@ loop_1:
     return var_a0;
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A250C);
+s32 func_800A250C(M2C_UNK arg0, M2C_UNK arg1, s32 arg2) {
+    void *memcpy();
+    s32 func_800A2364__func_800A250C() __asm__("func_800A2364");
+    s32 var_s0;
+    s32 var_s1;
+    void *temp_v0;
+    void *var_v1;
+
+    var_s1 = -1;
+    var_s0 = 1;
+    temp_v0 = func_800A2364__func_800A250C();
+    if (temp_v0 != NULL) {
+        var_v1 = M2C_FIELD(temp_v0, void **, 0x18);
+        if (var_v1 != NULL) {
+loop_2:
+            if (!(M2C_FIELD(var_v1, s32 *, 8) & 2)) {
+                if (var_s0 == arg2) {
+                    var_s1 = M2C_FIELD(var_v1, s32 *, 4);
+                    goto block_9;
+                }
+                var_s0 += 1;
+            }
+            var_v1 = M2C_FIELD(var_v1, void **, 0x10);
+            if (var_v1 != NULL) {
+                goto loop_2;
+            }
+        }
+    }
+block_9:
+    return var_s1;
+}
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800A25A0);
 
@@ -9137,7 +9167,7 @@ void *func_800A26F8(arg0, arg1, arg2, arg3, arg4)
 
 void func_800A2848(s16 arg0, s16 arg1) {
     s32 func_800A23EC();
-    s32 func_800A250C(); /* extern */
+    s32 func_800A250C();
     extern s32 D_80158A7C;
     extern M2C_UNK (*D_80158A80)(s32, s32);
     s32 temp_v0;
