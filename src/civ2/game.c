@@ -13176,12 +13176,32 @@ s32 func_800CEE08(s32 arg0, s32 arg1) {
     return (arg0 + temp_v1_2) >> 1;
 }
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800CEE38);
+s32 func_800CEE38(s32 arg0, s32 arg1) {
+    void *memcpy();
+    s32 temp_v1;
+    s32 temp_v0;
+
+    temp_v0 = arg0;
+    if (arg0 <= 0) {
+        temp_v0 = ~arg0 + 1;
+    }
+    arg0 = temp_v0;
+    temp_v0 = arg1;
+    if (arg1 <= 0) {
+        temp_v0 = ~arg1 + 1;
+    }
+    arg1 = temp_v0;
+    temp_v1 = (s32) (arg0 + arg1) >> 1;
+    if (arg1 >= arg0) {
+        return arg1 - ((s32) ((temp_v1 - arg0) + 1) >> 1);
+    }
+    return arg0 - ((s32) ((temp_v1 - arg1) + 1) >> 1);
+}
 
 
 s32 func_800CEE9C(s32 arg0, s32 arg1, M2C_UNK arg2, s32 arg3) {
     s32 func_800CED14();
-    M2C_UNK func_800CEE38(); /* extern */
+    s32 func_800CEE38();
     s32 temp_v0;
     s32 var_a1;
 
