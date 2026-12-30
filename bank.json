@@ -314,6 +314,11 @@
   "code": "void func_80065FF0(void) {\n    void *memcpy();\n    extern u8 D_80158870;\n    D_80158870 = 0;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_80067F34": {
+  "bin": "civ2",
+  "code": "s32 func_80067F34(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    extern u8 D_8011A272;\n    register s32 temp_a1 __asm__(\"$5\");\n    register s32 temp_a3 __asm__(\"$7\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n\n    temp_a1 = 0;\n    if (arg0 >= 0) {\n        temp_v1 = *(u8 *)&D_8011A272;\n        temp_v0 = 7;\n        temp_v1 = temp_v0 - temp_v1;\n        do {\n            temp_a3 = temp_a1 * temp_v1;\n            temp_a1 += 1;\n            arg2 += temp_a3;\n        } while (!(arg0 < temp_a1));\n    }\n    temp_v0 = (u32)arg2 >> 31;\n    temp_v0 = arg2 + temp_v0;\n    temp_v0 >>= 1;\n    return temp_v0 + 1;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80069674": {
   "bin": "civ2",
   "code": "void func_80069674(void) {\n    void *memcpy();\n}\n",
