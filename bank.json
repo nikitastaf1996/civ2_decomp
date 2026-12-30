@@ -1134,6 +1134,11 @@
   "code": "s32 func_8009F8E4(void) {\n    void *memcpy();\n    extern u16 D_8011E990;\n    return (u32)(D_8011E990 - 0x202) < 2U;\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8009F980": {
+  "bin": "civ2",
+  "code": "void func_8009F980(void) {\n    void *memcpy();\n    extern s16 D_8011E956[];\n    extern s16 D_8011E990[];\n    extern s32 func_8009F8E4(void);\n    s32 temp_a0;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    if (func_8009F8E4() != 0) {\n        temp_v1 = 0;\n        temp_a0 = 0x201;\n        do {\n            if (temp_v1 != 0) {\n                temp_v0 = temp_v1 << 1;\n                temp_v0 += temp_v1;\n                temp_v0 <<= 2;\n                temp_v0 -= temp_v1;\n                temp_v0 <<= 6;\n                if (*(s16 *)((s32)&D_8011E956[0] + temp_v0) == 0) {\n                    goto next;\n                }\n            }\n            temp_v0 = temp_v1 << 1;\n            temp_v0 += temp_v1;\n            temp_v0 <<= 2;\n            temp_v0 -= temp_v1;\n            temp_v0 <<= 6;\n            *(s16 *)((s32)&D_8011E990[0] + temp_v0) = temp_a0;\n        next:\n            temp_v1 += 1;\n        } while (temp_v1 <= 0);\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800A1364": {
   "bin": "civ2",
   "code": "void func_800A1364(void) {\n    void *memcpy();\n    extern u8 D_80158872;\n    extern u8 D_80158870;\n    extern u8 D_80158875;\n    extern void func_8002FAF8(s32 arg0);\n    if ((D_80158872 != 0) && (D_80158870 != 0)) {\n        D_80158875 = (u32)D_80158875 < 1;\n        func_8002FAF8(1);\n    }\n}\n",
