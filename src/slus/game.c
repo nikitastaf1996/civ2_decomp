@@ -1404,7 +1404,7 @@ void func_80024628() {
 
 void func_800246CC() {
     void *memcpy();
-    void func_8001B074(s32 arg0, void *arg1, s32 arg2);
+    void func_8001B074();
     void func_8001DBA4(s32 arg0);
     extern u8 D_80016C9C;
     extern u8 D_80016C9E;
@@ -2024,7 +2024,7 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80029784);
 
 void func_80029978() {
     void func_800193D8__func_80029978(M2C_UNK *) __asm__("func_800193D8");
-    void func_8001B074(s32 arg0, void *arg1, s32 arg2);
+    void func_8001B074();
     void func_8001B738__func_80029978() __asm__("func_8001B738");
     void func_8001DBA4(s32 arg0);
     M2C_UNK func_80029784(M2C_UNK *, M2C_UNK);          /* extern */

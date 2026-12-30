@@ -29,6 +29,11 @@
   "code": "void func_80016AF4(s32 arg0) {\n    void *memcpy();\n    extern s32 *D_80158864;\n    s32 temp_v1;\n    s32 temp_a1;\n\n    if (arg0 >= 0) {\n        if (arg0 != 0) {\n            temp_v1 = (s32)D_80158864;\n            do {\n                M2C_FIELD((void *)temp_v1, s32 *, 0x34) += 0x4000000;\n                arg0 -= 1;\n            } while (arg0 != 0);\n        }\n    } else {\n        temp_a1 = (s32)D_80158864;\n        do {\n            temp_v1 = M2C_FIELD((void *)temp_a1, s32 *, 0x34);\n            if (0x3FFFFFFU < (u32)temp_v1) {\n                M2C_FIELD((void *)temp_a1, s32 *, 0x34) = temp_v1 + 0xFC000000;\n            }\n            arg0 += 1;\n        } while (arg0 != 0);\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001B074": {
+  "bin": "slus",
+  "code": "void func_8001B074(void *arg0, void *arg1, s32 arg2) {\n    void *memcpy();\n    register s32 temp_v1 __asm__(\"$3\");\n\n    temp_v1 = arg2 * 36;\n    __asm__ volatile(\"addu %0,%0,%2\" : \"=r\"(temp_v1) : \"0\"(temp_v1), \"r\"((s32)arg0));\n    M2C_FIELD(temp_v1, s32 *, 0) = (M2C_FIELD(arg1, u16 *, 0) & 3) << 24;\n    M2C_FIELD(temp_v1, u16 *, 0xC) = M2C_FIELD(arg1, u16 *, 0x42);\n    M2C_FIELD(temp_v1, u16 *, 0x10) = M2C_FIELD(arg1, u16 *, 2);\n    M2C_FIELD(temp_v1, u16 *, 0x12) = M2C_FIELD(arg1, u16 *, 0x22);\n    M2C_FIELD(temp_v1, u8 *, 0x14) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x15) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x16) = 0x80;\n    M2C_FIELD(temp_v1, s16 *, 0x18) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1A) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1C) = 0x1000;\n    M2C_FIELD(temp_v1, s16 *, 0x1E) = 0x1000;\n    M2C_FIELD(temp_v1, s32 *, 0x20) = 0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8001B428": {
   "bin": "slus",
   "code": "void func_8001B428(void) {\n    void *memcpy();\n    extern u8 D_800CC1E8;\n    extern u8 D_800CC1F2;\n    register s32 var_v1 __asm__(\"$3\");\n    s32 var_a0;\n    s32 var_a1;\n\n    if (D_800CC1F2 != 0) {\n        var_v1 = 9;\n        var_a0 = 0x20;\n        var_a1 = 0x2D;\nloop_2:\n        if (*(&D_800CC1E8 + var_v1) == var_a0) {\n            *(&D_800CC1E8 + var_v1) = var_a1;\n            return;\n        }\n        var_v1 -= 1;\n        if (var_v1 >= 0) {\n            goto loop_2;\n        }\n    }\n}\n",
