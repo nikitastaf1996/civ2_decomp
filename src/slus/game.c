@@ -2782,7 +2782,7 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002BED4);
 
 void func_8002BFD4(u8 *arg0, u8 *arg1, u8 arg2, u8 arg3) {
     void *memcpy();
-    u8 *func_8002BD88(u8 arg0);
+    s32 func_8002BD88();
     u8 *var_s2;
     u8 var_s1;
     u8 var_s0;
