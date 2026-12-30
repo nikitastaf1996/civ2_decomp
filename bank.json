@@ -654,6 +654,11 @@
   "code": "void func_80097484(void) {\n    void *memcpy();\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_80097504": {
+  "bin": "civ2",
+  "code": "s32 func_80097504(void) {\n    void *memcpy();\n    return 0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8009750C": {
   "bin": "civ2",
   "code": "void func_8009750C(void) {\n    void *memcpy();\n}\n",
