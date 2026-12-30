@@ -10150,7 +10150,7 @@ void func_800A3AA4(s32 arg0) {
 void func_800A3B08(s32 arg0) {
     void *memcpy();
     void func_800B1294();
-    void func_800B12A0(s16 arg0, s16 arg1);
+    void func_800B12A0();
     M2C_UNK func_800F82A4(s32, M2C_UNK, M2C_UNK);       /* extern */
     M2C_UNK func_800FA9F0(s32);                         /* extern */
     M2C_UNK func_800FABBC(s32);                         /* extern */
@@ -11580,7 +11580,7 @@ void func_800B1F54(arg0, arg1)
     s32 arg1;
 {
     void *memcpy();
-    s32 func_800B1F28(void *arg0);
+    s32 func_800B1F28();
     register void *var_s0 __asm__("$16");
     register s32 var_s1 __asm__("$17");
     register s32 temp_a2 __asm__("$6");
