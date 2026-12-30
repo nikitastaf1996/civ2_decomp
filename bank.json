@@ -339,6 +339,11 @@
   "code": "void func_8002E5E0(s32 arg0, M2C_UNK arg1, s32 arg2) {\n    void *memcpy();\n    s32 func_8007B810(s32, M2C_UNK);                    /* extern */\n    M2C_UNK func_8007CEDC(s32, s32);                    /* extern */\n    M2C_UNK func_80089484(s32, s32);                    /* extern */\n    s32 func_80089878(s32, M2C_UNK);                    /* extern */\n    void *func_800982F4();                              /* extern */\n    M2C_UNK func_80098624(s32, M2C_UNK, s32);           /* extern */\n    s32 temp_v0_2;\n    register s32 var_s3 __asm__(\"$19\");\n    s32 temp_mask;\n    void *temp_v0;\n\n    var_s3 = arg2;\n    if (var_s3 >= 0) {\n        temp_mask = 1 << var_s3;\n        temp_v0 = func_800982F4();\n        M2C_FIELD(temp_v0, u8 *, 4) = (u8) (temp_mask | M2C_FIELD(temp_v0, u8 *, 4));\n        func_80098624(arg0, arg1, var_s3);\n        temp_v0_2 = func_80089878(arg0, arg1);\n        if (temp_v0_2 >= 0) {\n            func_80089484(temp_v0_2, var_s3);\n            return;\n        }\n        func_8007CEDC(func_8007B810(arg0, arg1), var_s3);\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8002E690": {
+  "bin": "civ2",
+  "code": "void func_8002E690(s32 arg0) {\n    void *memcpy();\n    extern u8 D_8010D6C3[];\n    extern u8 D_8010D6BA[];\n    extern s8 D_8010D28E[];\n    register s32 temp_a0 __asm__(\"$4\");\n    register s32 temp_v0 __asm__(\"$2\");\n    s32 temp_v1;\n\n    temp_v0 = arg0 << 1;\n    temp_v0 += arg0;\n    temp_v0 <<= 2;\n    temp_v0 += arg0;\n    temp_a0 = temp_v0 << 1;\n    temp_v0 = *(u8 *)((s32)&D_8010D6C3[0] + temp_a0);\n    temp_v0 &= 0xF;\n    if (temp_v0 == 0xB) {\n        temp_v1 = *(u8 *)((s32)&D_8010D6BA[0] + temp_a0);\n        temp_v0 = temp_v1 << 2;\n        temp_v0 += temp_v1;\n        temp_v0 <<= 2;\n        temp_v1 = *(s8 *)((s32)&D_8010D28E[0] + temp_v0);\n        if (temp_v1 != 7) {\n            temp_v0 = -1;\n            *(s8 *)((s32)&D_8010D6C3[0] + temp_a0) = temp_v0;\n        }\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8002FAF8": {
   "bin": "civ2",
   "code": "void func_8002FAF8(void) {\n    void *memcpy();\n}\n",
