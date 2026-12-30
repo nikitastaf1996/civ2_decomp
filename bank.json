@@ -604,6 +604,11 @@
   "code": "s32 func_800C8658(s32 arg0, s32 arg1) {\n    void *memcpy();\n    extern s16 D_80117A7C;\n    extern s16 D_80117A7E;\n    extern s16 D_80117A80;\n    extern s16 D_80117A82;\n    extern s16 D_80117A84;\n    extern s16 D_80117A86;\n    register s32 var_v0 __asm__(\"$2\");\n    s32 var_v1;\n    s32 temp_v0;\n    register s32 temp_v1 __asm__(\"$3\");\n\n    if (arg1 == 0) {\n        return *(s16 *)((u8 *)&D_80117A7C + arg0 * 0x578);\n    }\n    if (arg1 != 1) {\n        temp_v1 = arg0 * 0x578;\n        var_v0 = *(s16 *)((u8 *)&D_80117A82 + temp_v1);\n        var_v1 = *(s16 *)((u8 *)&D_80117A86 + temp_v1);\n        var_v0 += *(s16 *)((u8 *)&D_80117A84 + temp_v1);\n    } else {\n        temp_v0 = arg0 * 0x578;\n        var_v1 = *(s16 *)((u8 *)&D_80117A7E + temp_v0);\n        var_v0 = *(s16 *)((u8 *)&D_80117A80 + temp_v0);\n    }\n    return var_v1 + var_v0;\n}\n",
   "opt": "-O2 -G8"
  },
+ "func_800CAC4C": {
+  "bin": "civ2",
+  "code": "s32 func_800CAC4C(void) {\n    void *memcpy();\n    extern u16 D_8011A250;\n    extern s8 D_8011A331;\n    extern u8 D_8011A275;\n    extern s16 D_8011A374;\n    register s32 temp_a0 __asm__(\"$4\");\n    register s32 temp_a1 __asm__(\"$5\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n\n    if ((D_8011A250 & 0x80) == 0) {\n        temp_a0 = (s32)&D_8011A374;\n        __asm__ volatile(\"\" : \"=r\"(temp_a0) : \"0\"(temp_a0));\n        temp_v1 = *(s16 *)temp_a0;\n        temp_v0 = -1;\n        temp_a1 = 0;\n        if (temp_v1 != temp_v0) {\n            goto block_1;\n        }\n        temp_v0 = *(s8 *)(temp_a0 - 0x43);\n        temp_v1 = *(u8 *)(temp_a0 - 0xFF);\n        temp_v0 &= temp_v1;\n        if (temp_v0 == 0) {\n            goto block_2;\n        }\n    block_1:\n        __asm__ volatile(\"addiu %0,$zero,1\" : \"=r\"(temp_a1) : \"0\"(temp_a1));\n    block_2:\n        return temp_a1;\n    }\n    return 0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800CAF04": {
   "bin": "civ2",
   "code": "s32 func_800CAF04(s32 arg0) {\n    void *memcpy();\n    return arg0;\n}\n",
