@@ -1489,6 +1489,11 @@
   "code": "void func_800D5EA0(void) {\n    void *memcpy();\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800D627C": {
+  "bin": "civ2",
+  "code": "void func_800D627C(s32 arg0) {\n    void *memcpy();\n    extern u8 D_80121340;\n    extern void func_800C6B34(void *arg0);\n    extern void func_800C6E70(void *arg0, s32 arg1);\n    s32 temp_s0;\n\n    temp_s0 = arg0;\n    if (temp_s0 < 0xA) {\n        func_800C6B34(&D_80121340);\n    }\n    func_800C6E70(&D_80121340, temp_s0);\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800D77A0": {
   "bin": "civ2",
   "code": "void func_800D77A0(void) {\n    void *memcpy();\n}\n",
