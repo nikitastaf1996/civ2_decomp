@@ -3527,7 +3527,7 @@ s32 func_8007D3F0(s32 arg0, M2C_UNK arg1, M2C_UNK arg2) {
 
 s32 func_8007D464(s32 arg0, s32 arg1, s32 arg2) {
     void *memcpy();
-    s32 func_80098848(arg0, arg1);
+    s32 func_80098848();
     s32 func_800988E8(s32 arg0, s32 arg1);
     s32 func_800CEC5C();
     extern M2C_UNK D_8011AC24;
