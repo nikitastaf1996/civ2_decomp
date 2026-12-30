@@ -1,4 +1,9 @@
 {
+ "func_8001416C": {
+  "bin": "civ2",
+  "code": "void func_8001416C(s32 arg0, s32 arg1, s32 arg2) {\n    void *memcpy();\n    s32 VSync();\n    void ClearImage(void *, s32, s32, s32);\n    void SetDispMask(s32);\n    s16 temp_sp[4];\n    register s32 var_s0 __asm__(\"$16\");\n    register s32 var_s1 __asm__(\"$17\");\n    register s32 var_s2 __asm__(\"$18\");\n\n    var_s0 = arg0;\n    var_s1 = arg1;\n    var_s2 = arg2;\n    __asm__ volatile(\"\");\n    VSync(0);\n    temp_sp[0] = 0;\n    temp_sp[1] = 0;\n    temp_sp[2] = 0x140;\n    temp_sp[3] = 0x1E0;\n    ClearImage(temp_sp, var_s0 & 0xFF, var_s1 & 0xFF, var_s2 & 0xFF);\n    SetDispMask(1);\n    var_s0 = 0;\n    do {\n        VSync(0);\n        var_s0 += 1;\n    } while (var_s0 < 0x1E);\n}\n",
+  "opt": "-O2 -G8"
+ },
  "func_80014638": {
   "bin": "civ2",
   "code": "s32 func_80014638(void) {\n    void *memcpy();\n    s32 func_800145C8();\n    extern u8 D_8011A272;\n    extern u8 D_8011A5DA;\n    extern s32 D_8015859C;\n    extern s32 D_801585A0;\n    register s32 temp_lo __asm__(\"$3\");\n    register s32 temp_f1 __asm__(\"$3\");\n    register s32 temp_f2 __asm__(\"$2\");\n    register s32 temp_magic __asm__(\"$2\");\n    register s32 temp_q __asm__(\"$2\");\n    register s32 temp_a1 __asm__(\"$5\");\n\n    if ((D_8011A272 == 0) || (func_800145C8() == D_8015859C)) {\n        return (s32) D_801585A0;\n    }\n    temp_f1 = (u16) D_801585A0;\n    temp_f2 = D_8011A5DA;\n    temp_lo = temp_f1 * temp_f2;\n    __asm__ volatile(\"lui %0,0x51EB\\n\\tori %0,%0,0x851F\\n\\tmult %2,%0\\n\\tmfhi %1\" : \"=r\"(temp_magic), \"=r\"(temp_a1) : \"r\"(temp_lo));\n    temp_q = temp_a1 >> 5;\n    temp_q = temp_q - (temp_lo >> 31);\n    return (s32) D_801585A0 - temp_q;\n}\n",
