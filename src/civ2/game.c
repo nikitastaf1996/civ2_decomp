@@ -1721,7 +1721,7 @@ void func_8005419C(s32 arg0, M2C_UNK arg1) {
     void *memcpy();
     s32 func_80095174();
     s32 func_800B8AD0(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
-    s32 func_800DEF04(s32 arg0, s32 arg1);
+    s32 func_800DEF04();
     M2C_UNK func_800E1E94(M2C_UNK *, s32);              /* extern */
     extern u8 D_801176A7;
     extern u16 D_8011A25A;
