@@ -64,6 +64,11 @@
   "code": "void func_8001CBB8(s32 arg0) {\n    void *memcpy();\n    void SsGetMVol(u16 *);\n    void SsSetMVol(s16, s16);\n    s32 func_8001A648(s32);\n    M2C_UNK func_8001CAFC(s32);\n    M2C_UNK SetDispMask(s32);\n    u16 temp_sp[2];\n    s32 var_s0;\n    s32 temp_v0;\n\n    var_s0 = arg0;\n    SsGetMVol(temp_sp);\n    while (func_8001A648(var_s0 & 0xFF) == 0) {\n        if ((u32)temp_sp[0] >= 5U) {\n            temp_v0 = temp_sp[1] - 4;\n            temp_sp[1] = temp_v0;\n            temp_sp[0] = temp_v0;\n        } else {\n            temp_sp[1] = 0;\n            temp_sp[0] = 0;\n        }\n        SsSetMVol(temp_sp[0], temp_sp[1]);\n        func_8001CAFC(1);\n    }\n    func_8001CAFC(1);\n    SetDispMask(0);\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001DC20": {
+  "bin": "slus",
+  "code": "void func_8001DC20(void) {\n    void *memcpy();\n    extern s32 D_8012A0E0;\n    extern void ClearImage(s16 *arg0, s32 arg1, s32 arg2, s32 arg3);\n    extern void DrawSync(s32 arg0);\n    register s32 temp_a0 __asm__(\"$4\");\n    register s32 temp_a1 __asm__(\"$5\");\n    register s32 temp_a2 __asm__(\"$6\");\n    register s32 temp_v0 __asm__(\"$2\");\n    register s32 temp_v1 __asm__(\"$3\");\n    s16 temp_sp[4];\n\n    temp_a2 = 0x45;\n    temp_a0 = 0;\n    temp_a1 = (s32)0x80000000;\n    do {\n        temp_v0 = (s16)temp_a0;\n        temp_v0 = temp_a2 + temp_v0;\n        temp_v1 = temp_v0 * 36;\n        temp_v0 = *(s32 *)((u8 *)&D_8012A0E0 + temp_v1);\n        temp_v0 |= temp_a1;\n        *(s32 *)((u8 *)&D_8012A0E0 + temp_v1) = temp_v0;\n        temp_v0 = temp_a0 + 1;\n        temp_a0 = temp_v0;\n        temp_v0 = (s16)temp_v0;\n    } while (temp_v0 < 0x20);\n    temp_sp[0] = 0x380;\n    temp_sp[1] = 0x100;\n    temp_sp[2] = 0xFF;\n    temp_sp[3] = 0x7F;\n    ClearImage(temp_sp, 0, 0, 0);\n    DrawSync(0);\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8001E7E8": {
   "bin": "civ2",
   "code": "void func_8001E7E8(void *arg0, M2C_UNK arg1) {\n    void *memcpy();\n    M2C_UNK func_80092B5C(void *, M2C_UNK);\n    M2C_UNK func_8009750C(s32);\n    M2C_UNK func_800B1C28(void *, M2C_UNK);\n    M2C_UNK func_800F6354(void *, M2C_UNK);\n    M2C_UNK func_800F686C(void *, M2C_UNK);\n    M2C_UNK func_800F8530(void *, M2C_UNK);\n    extern M2C_UNK D_8001012C;\n    extern u32 D_80010154;\n    s32 temp_a0;\n    void *var_s1;\n    M2C_FIELD(arg0, M2C_UNK **, 0x28) = &D_8001012C;\n    func_800B1C28(arg0 + 0x3B4, 0);\n    M2C_FIELD(arg0, M2C_UNK **, 0x28) = &D_80010154;\n    var_s1 = arg0 + 0x304;\n    temp_a0 = M2C_FIELD(arg0, s32 *, 0x318);\n    if (temp_a0 != 0) {\n        func_8009750C(temp_a0);\n    }\n    func_800F6354(var_s1, 2);\n    func_800F686C(arg0 + 0x2D8, 2);\n    func_800F686C(arg0 + 0x2AC, 2);\n    func_800F686C(arg0 + 0x280, 2);\n    func_800F686C(arg0 + 0x254, 2);\n    func_800F8530(arg0 + 0x228, 2);\n    func_80092B5C(arg0, arg1);\n}\n",
@@ -752,6 +757,11 @@
  "func_800D8888": {
   "bin": "civ2",
   "code": "void func_800D8888(void) {\n    void *memcpy();\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_800D898C": {
+  "bin": "civ2",
+  "code": "void func_800D898C(void *arg0) {\n    void *memcpy();\n    extern u8 D_801591FD;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    temp_v0 = M2C_FIELD(arg0, s32 *, 0xEB4);\n    if (temp_v0 == 0) {\n        goto block_1;\n    }\n    temp_v1 = 1;\n    goto block_2;\nblock_1:\n    temp_v1 = 2;\nblock_2:\n    M2C_FIELD(arg0, s32 *, 0xEBC) = temp_v1;\n    __asm__ volatile(\"lw %0,0xEB4(%1)\" : \"=r\"(temp_v0) : \"r\"(arg0));\n    if (temp_v0 == 0) {\n        D_801591FD = 1;\n    }\n}\n",
   "opt": "-O1 -G8"
  },
  "func_800D8B4C": {
