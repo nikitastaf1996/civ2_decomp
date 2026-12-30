@@ -3137,7 +3137,7 @@ void func_8007B91C(s32 arg0) {
 /* @CFLAGS: -O2 -G8 -fno-schedule-insns2 */
 
 s32 func_8007B980(s32 arg0, s32 arg1) {
-    s32 func_8007B6FC(s32 arg0);
+    s32 func_8007B6FC();
     s32 func_8007B798__func_8007B980() __asm__("func_8007B798");
     s32 var_s0;
     s32 var_s1;
@@ -3290,7 +3290,7 @@ void func_8007BEAC(s32 arg0, s32 arg1, s32 arg2) {
 void func_8007BF24(s32 arg0, s32 arg1) {
     void func_800CEBFC(s32 *arg0, s32 *arg1);
     void func_800CEC14(s16 *arg0, u16 *arg1);
-    s32 func_8007B6FC(s32 arg0);
+    s32 func_8007B6FC();
     extern M2C_UNK D_8010D6CC;
     extern u8 D_8010D6CA[];
     s16 temp_v1;
@@ -3669,7 +3669,7 @@ void func_8007D6C4(s32 arg0) {
 
 s32 func_8007D750(s32 arg0, s32 arg1) {
     extern u8 D_8010D6BA[];
-    s32 func_8007B6FC(s32);
+    s32 func_8007B6FC();
     s32 func_8007B798();
     s32 var_a0;
     s32 var_s0;
