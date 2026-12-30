@@ -9,7 +9,7 @@ register s32 var_zero __asm__("$0");
 
 
 void func_80013F38() {
-
+    void *memcpy();
 }
 
 void func_80013F40() {
@@ -87,7 +87,7 @@ u8 func_800142BC() {
 }
 
 void func_800142C4() {
-
+    void *memcpy();
 }
 
 /* @O2 */
@@ -856,7 +856,7 @@ void func_8002FAF0() {
 }
 
 void func_8002FAF8() {
-
+    void *memcpy();
 }
 
 
@@ -1353,7 +1353,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_800440A4);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80044450);
 
 void func_80044618() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80044620);
@@ -1369,17 +1369,17 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80044824);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8004503C);
 
 void func_80045280() {
-
+    void *memcpy();
 }
 
 void func_80045288() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80045290);
 
 void func_80045370() {
-
+    void *memcpy();
 }
 
 INCLUDE_RODATA("asm/us/civ2/nonmatchings/game", D_800106A8);
@@ -2051,7 +2051,7 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80068120);
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8006869C);
 
 void func_80069674() {
-
+    void *memcpy();
 }
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8006967C);
@@ -4164,11 +4164,11 @@ void func_80085170(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s16 arg5) {
 }
 
 void func_800851B0() {
-
+    void *memcpy();
 }
 
 void func_800851B8() {
-
+    void *memcpy();
 }
 
 
@@ -5448,7 +5448,7 @@ void func_8009198C() {
 }
 
 void func_80091994() {
-
+    void *memcpy();
 }
 
 void func_8009199C() {
@@ -6739,7 +6739,7 @@ s32 func_80096620() {
 }
 
 void func_80096628() {
-
+    void *memcpy();
 }
 
 void func_80096630() {
