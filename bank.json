@@ -1454,6 +1454,11 @@
   "code": "void func_800D898C(void *arg0) {\n    void *memcpy();\n    extern u8 D_801591FD;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    temp_v0 = M2C_FIELD(arg0, s32 *, 0xEB4);\n    if (temp_v0 == 0) {\n        goto block_1;\n    }\n    temp_v1 = 1;\n    goto block_2;\nblock_1:\n    temp_v1 = 2;\nblock_2:\n    M2C_FIELD(arg0, s32 *, 0xEBC) = temp_v1;\n    __asm__ volatile(\"lw %0,0xEB4(%1)\" : \"=r\"(temp_v0) : \"r\"(arg0));\n    if (temp_v0 == 0) {\n        D_801591FD = 1;\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800D89C0": {
+  "bin": "civ2",
+  "code": "void func_800D89C0(void *arg0) {\n    void *memcpy();\n    extern u8 D_801591FD;\n    extern void func_800D8974(void *arg0, s32 arg1);\n    s32 temp_v0;\n\n    temp_v0 = M2C_FIELD(arg0, s32 *, 0xEBC) ^ 2;\n    __asm__(\"sltiu %0,%1,0x1\" : \"=r\"(temp_v0) : \"r\"(temp_v0));\n    M2C_FIELD(arg0, s32 *, 0xEBC) = 0;\n    if (temp_v0 != 0) {\n        func_800D8974(arg0, 1);\n    }\n    D_801591FD = 0;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_800D8B4C": {
   "bin": "civ2",
   "code": "void func_800D8B4C(void) {\n    void *memcpy();\n    M2C_UNK func_800D0984(M2C_UNK *, M2C_UNK);\n    M2C_UNK func_800F8530(M2C_UNK *, M2C_UNK);\n    M2C_UNK func_800FB448(void *, M2C_UNK);\n    extern M2C_UNK D_80121BF8;\n    extern M2C_UNK D_80122BE0;\n    extern M2C_UNK D_80122C0C;\n    extern M2C_UNK D_80122C38;\n    register void *temp_v0 __asm__(\"$2\");\n    register void *temp_s0 __asm__(\"$16\");\n    void *var_s0;\n    void *var_s1;\n\n    temp_v0 = &D_80122C38;\n    if (temp_v0 != NULL) {\n        __asm__ volatile(\"\" : \"=r\"(temp_v0) : \"0\"(temp_v0));\n        temp_s0 = temp_v0 + 0x250;\n        __asm__ volatile(\"\" : \"=r\"(temp_s0) : \"0\"(temp_s0));\n        if (temp_s0 != temp_v0) {\n            var_s1 = &D_80122C38;\n            var_s0 = temp_s0;\n            do {\n                var_s0 -= 0x94;\n                func_800FB448(var_s0, 2);\n            } while (var_s0 != var_s1);\n        }\n\n    }\n    func_800F8530(&D_80122C0C, 2);\n    func_800F8530(&D_80122BE0, 2);\n    func_800D0984(&D_80121BF8, 2);\n}\n",
