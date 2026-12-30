@@ -1,0 +1,4649 @@
+{
+ "bankedNow": 70,
+ "uniqueDrafts": 795,
+ "funcsWithDrafts": 465,
+ "ranked": [
+  {
+   "func": "func_800E00A8",
+   "score": 0,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800E00A8.best.c",
+   "bin": "civ2",
+   "insns": 28
+  },
+  {
+   "func": "func_800A25A0",
+   "score": 9,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800A25A0.best.c",
+   "bin": "civ2",
+   "insns": 21
+  },
+  {
+   "func": "func_800184C0",
+   "score": 16,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800184C0.gpu.c",
+   "bin": "slus",
+   "insns": 20
+  },
+  {
+   "func": "func_800A8718",
+   "score": 16,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800A8718.best.c",
+   "bin": "civ2",
+   "insns": 34
+  },
+  {
+   "func": "func_8001B428",
+   "score": 17,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001B428.gpu.c",
+   "bin": "slus",
+   "insns": 24
+  },
+  {
+   "func": "func_800964C8",
+   "score": 18,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800964C8.pinned.c",
+   "bin": "civ2",
+   "insns": 80
+  },
+  {
+   "func": "func_8002FBE8",
+   "score": 19,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8002FBE8.segment.c",
+   "bin": "civ2",
+   "insns": 165
+  },
+  {
+   "func": "func_800B24F4",
+   "score": 19,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B24F4.best.c",
+   "bin": "civ2",
+   "insns": 107
+  },
+  {
+   "func": "func_800CBE3C",
+   "score": 20,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800CBE3C.segment.c",
+   "bin": "civ2",
+   "insns": 128
+  },
+  {
+   "func": "func_8002B864",
+   "score": 22,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8002B864.best.c",
+   "bin": "civ2",
+   "insns": 29
+  },
+  {
+   "func": "func_8009CA14",
+   "score": 22,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8009CA14.segment.c",
+   "bin": "civ2",
+   "insns": 49
+  },
+  {
+   "func": "func_800AD88C",
+   "score": 22,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800AD88C.segment.c",
+   "bin": "civ2",
+   "insns": 66
+  },
+  {
+   "func": "func_800CEB2C",
+   "score": 22,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800CEB2C.best.c",
+   "bin": "civ2",
+   "insns": 42
+  },
+  {
+   "func": "func_800CB254",
+   "score": 23,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800CB254.best.c",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_8001CBB8",
+   "score": 25,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001CBB8.gpu.c",
+   "bin": "slus",
+   "insns": 40
+  },
+  {
+   "func": "func_800A4958",
+   "score": 25,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A4958.best.c",
+   "bin": "civ2",
+   "insns": 61
+  },
+  {
+   "func": "func_800A8904",
+   "score": 25,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A8904.best.c",
+   "bin": "civ2",
+   "insns": 79
+  },
+  {
+   "func": "func_800B92C8",
+   "score": 25,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B92C8.best.c",
+   "bin": "civ2",
+   "insns": 34
+  },
+  {
+   "func": "func_8005419C",
+   "score": 26,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8005419C.best.c",
+   "bin": "civ2",
+   "insns": 62
+  },
+  {
+   "func": "func_800857CC",
+   "score": 26,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800857CC.gpu.c",
+   "bin": "civ2",
+   "insns": 38
+  },
+  {
+   "func": "func_80088788",
+   "score": 26,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80088788.best.c",
+   "bin": "civ2",
+   "insns": 68
+  },
+  {
+   "func": "func_800894F4",
+   "score": 26,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800894F4.best.c",
+   "bin": "civ2",
+   "insns": 34
+  },
+  {
+   "func": "func_800C80D4",
+   "score": 26,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C80D4.best.c",
+   "bin": "civ2",
+   "insns": 52
+  },
+  {
+   "func": "func_800C8658",
+   "score": 26,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800C8658.best.c",
+   "bin": "civ2",
+   "insns": 50
+  },
+  {
+   "func": "func_8001B8E4",
+   "score": 27,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001B8E4.gpu.c",
+   "bin": "slus",
+   "insns": 47
+  },
+  {
+   "func": "func_8001B9A0",
+   "score": 27,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001B9A0.gpu.c",
+   "bin": "slus",
+   "insns": 47
+  },
+  {
+   "func": "func_8001C2D8",
+   "score": 27,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8001C2D8.gpu.c",
+   "bin": "slus",
+   "insns": 68
+  },
+  {
+   "func": "func_8002C08C",
+   "score": 27,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002C08C.gpu.c",
+   "bin": "slus",
+   "insns": 48
+  },
+  {
+   "func": "func_800948AC",
+   "score": 27,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800948AC.best.c",
+   "bin": "civ2",
+   "insns": 34
+  },
+  {
+   "func": "func_800A2A68",
+   "score": 28,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A2A68.best.c",
+   "bin": "civ2",
+   "insns": 41
+  },
+  {
+   "func": "func_8008D428",
+   "score": 29,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8008D428.best.c",
+   "bin": "civ2",
+   "insns": 40
+  },
+  {
+   "func": "func_8009446C",
+   "score": 29,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8009446C.best.c",
+   "bin": "civ2",
+   "insns": 43
+  },
+  {
+   "func": "func_800B097C",
+   "score": 29,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800B097C.gpu.c",
+   "bin": "civ2",
+   "insns": 34
+  },
+  {
+   "func": "func_800CB0F0",
+   "score": 29,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800CB0F0.gpu.c",
+   "bin": "civ2",
+   "insns": 56
+  },
+  {
+   "func": "func_800D09DC",
+   "score": 29,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D09DC.best.c",
+   "bin": "civ2",
+   "insns": 39
+  },
+  {
+   "func": "func_80047C9C",
+   "score": 30,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80047C9C.best.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_800ADB1C",
+   "score": 30,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800ADB1C.best.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_800B47B4",
+   "score": 30,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B47B4.best.c",
+   "bin": "civ2",
+   "insns": 67
+  },
+  {
+   "func": "func_80030488",
+   "score": 31,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80030488.best.c",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_800A4A4C",
+   "score": 31,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A4A4C.best.c",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_800A5B40",
+   "score": 31,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A5B40.best.c",
+   "bin": "civ2",
+   "insns": 58
+  },
+  {
+   "func": "func_800B2B10",
+   "score": 31,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800B2B10.pinned.c",
+   "bin": "civ2",
+   "insns": 35
+  },
+  {
+   "func": "func_800D0B28",
+   "score": 31,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D0B28.best.c",
+   "bin": "civ2",
+   "insns": 84
+  },
+  {
+   "func": "func_800D86B4",
+   "score": 31,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D86B4.best.c",
+   "bin": "civ2",
+   "insns": 117
+  },
+  {
+   "func": "func_80019EFC",
+   "score": 32,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80019EFC.gpu.c",
+   "bin": "slus",
+   "insns": 66
+  },
+  {
+   "func": "func_8005B690",
+   "score": 32,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8005B690.segment.c",
+   "bin": "civ2",
+   "insns": 48
+  },
+  {
+   "func": "func_8009ADF8",
+   "score": 32,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009ADF8.best.c",
+   "bin": "civ2",
+   "insns": 163
+  },
+  {
+   "func": "func_8002AD74",
+   "score": 33,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002AD74.gpu.c",
+   "bin": "slus",
+   "insns": 64
+  },
+  {
+   "func": "func_80045290",
+   "score": 33,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_80045290.pinned.c",
+   "bin": "civ2",
+   "insns": 56
+  },
+  {
+   "func": "func_8008E990",
+   "score": 33,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8008E990.best.c",
+   "bin": "civ2",
+   "insns": 48
+  },
+  {
+   "func": "func_800C68A8",
+   "score": 33,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C68A8.gpu.c",
+   "bin": "civ2",
+   "insns": 59
+  },
+  {
+   "func": "func_8001BE14",
+   "score": 34,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001BE14.gpu.c",
+   "bin": "slus",
+   "insns": 67
+  },
+  {
+   "func": "func_80041FC4",
+   "score": 34,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80041FC4.best.c",
+   "bin": "civ2",
+   "insns": 45
+  },
+  {
+   "func": "func_8006A864",
+   "score": 34,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8006A864.best.c",
+   "bin": "civ2",
+   "insns": 85
+  },
+  {
+   "func": "func_80075228",
+   "score": 34,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80075228.best.c",
+   "bin": "civ2",
+   "insns": 48
+  },
+  {
+   "func": "func_800A3BB0",
+   "score": 34,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800A3BB0.gpu.c",
+   "bin": "civ2",
+   "insns": 67
+  },
+  {
+   "func": "func_80084CEC",
+   "score": 35,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80084CEC.best.c",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_80099124",
+   "score": 35,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80099124.best.c",
+   "bin": "civ2",
+   "insns": 41
+  },
+  {
+   "func": "func_8001891C",
+   "score": 36,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001891C.gpu.c",
+   "bin": "slus",
+   "insns": 41
+  },
+  {
+   "func": "func_80075924",
+   "score": 36,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80075924.best.c",
+   "bin": "civ2",
+   "insns": 50
+  },
+  {
+   "func": "func_80084C34",
+   "score": 36,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80084C34.gpu.c",
+   "bin": "civ2",
+   "insns": 46
+  },
+  {
+   "func": "func_8009CF78",
+   "score": 36,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009CF78.best.c",
+   "bin": "civ2",
+   "insns": 85
+  },
+  {
+   "func": "func_800A3EEC",
+   "score": 36,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800A3EEC.best.c",
+   "bin": "civ2",
+   "insns": 49
+  },
+  {
+   "func": "func_800B284C",
+   "score": 36,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B284C.best.c",
+   "bin": "civ2",
+   "insns": 112
+  },
+  {
+   "func": "func_800BAC60",
+   "score": 36,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800BAC60.best.c",
+   "bin": "civ2",
+   "insns": 62
+  },
+  {
+   "func": "func_8006B28C",
+   "score": 37,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8006B28C.best.c",
+   "bin": "civ2",
+   "insns": 97
+  },
+  {
+   "func": "func_8008F4A8",
+   "score": 37,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8008F4A8.segment.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_80094394",
+   "score": 37,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80094394.best.c",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_80095BFC",
+   "score": 37,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_80095BFC.pinned.c",
+   "bin": "civ2",
+   "insns": 68
+  },
+  {
+   "func": "func_800A3A04",
+   "score": 37,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800A3A04.best.c",
+   "bin": "civ2",
+   "insns": 40
+  },
+  {
+   "func": "func_800C6728",
+   "score": 38,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800C6728.best.c",
+   "bin": "civ2",
+   "insns": 43
+  },
+  {
+   "func": "func_8001BF20",
+   "score": 39,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001BF20.gpu.c",
+   "bin": "slus",
+   "insns": 71
+  },
+  {
+   "func": "func_800A85E4",
+   "score": 39,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800A85E4.best.c",
+   "bin": "civ2",
+   "insns": 43
+  },
+  {
+   "func": "func_800AADB4",
+   "score": 39,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800AADB4.best.c",
+   "bin": "civ2",
+   "insns": 126
+  },
+  {
+   "func": "func_800AF5CC",
+   "score": 39,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800AF5CC.best.c",
+   "bin": "civ2",
+   "insns": 69
+  },
+  {
+   "func": "func_800D5EB0",
+   "score": 39,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D5EB0.best.c",
+   "bin": "civ2",
+   "insns": 47
+  },
+  {
+   "func": "func_8004DEC0",
+   "score": 40,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8004DEC0.best.c",
+   "bin": "civ2",
+   "insns": 81
+  },
+  {
+   "func": "func_8008957C",
+   "score": 40,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8008957C.gpu.c",
+   "bin": "civ2",
+   "insns": 51
+  },
+  {
+   "func": "func_80098040",
+   "score": 40,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_80098040.segment.c",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_800B2B9C",
+   "score": 40,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B2B9C.best.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_800CAB04",
+   "score": 40,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800CAB04.segment.c",
+   "bin": "civ2",
+   "insns": 82
+  },
+  {
+   "func": "func_80014F10",
+   "score": 41,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80014F10.best.c",
+   "bin": "civ2",
+   "insns": 59
+  },
+  {
+   "func": "func_800261AC",
+   "score": 41,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800261AC.best.c",
+   "bin": "civ2",
+   "insns": 108
+  },
+  {
+   "func": "func_80098A7C",
+   "score": 41,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80098A7C.best.c",
+   "bin": "civ2",
+   "insns": 78
+  },
+  {
+   "func": "func_80098BB4",
+   "score": 41,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80098BB4.best.c",
+   "bin": "civ2",
+   "insns": 65
+  },
+  {
+   "func": "func_8001D148",
+   "score": 42,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8001D148.best.c",
+   "bin": "civ2",
+   "insns": 110
+  },
+  {
+   "func": "func_8006EC14",
+   "score": 42,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8006EC14.best.c",
+   "bin": "civ2",
+   "insns": 58
+  },
+  {
+   "func": "func_8008F8A0",
+   "score": 42,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8008F8A0.segment.c",
+   "bin": "civ2",
+   "insns": 77
+  },
+  {
+   "func": "func_800B9940",
+   "score": 42,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800B9940.segment.c",
+   "bin": "civ2",
+   "insns": 47
+  },
+  {
+   "func": "func_8004A058",
+   "score": 43,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8004A058.best.c",
+   "bin": "civ2",
+   "insns": 83
+  },
+  {
+   "func": "func_80090560",
+   "score": 43,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80090560.gpu.c",
+   "bin": "civ2",
+   "insns": 69
+  },
+  {
+   "func": "func_80018F24",
+   "score": 44,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80018F24.gpu.c",
+   "bin": "slus",
+   "insns": 65
+  },
+  {
+   "func": "func_800AE0C8",
+   "score": 44,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800AE0C8.best.c",
+   "bin": "civ2",
+   "insns": 93
+  },
+  {
+   "func": "func_800B95BC",
+   "score": 44,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800B95BC.best.c",
+   "bin": "civ2",
+   "insns": 161
+  },
+  {
+   "func": "func_800C0AEC",
+   "score": 44,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C0AEC.best.c",
+   "bin": "civ2",
+   "insns": 55
+  },
+  {
+   "func": "func_80048E78",
+   "score": 45,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_80048E78.segment.c",
+   "bin": "civ2",
+   "insns": 57
+  },
+  {
+   "func": "func_80059F84",
+   "score": 45,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80059F84.best.c",
+   "bin": "civ2",
+   "insns": 78
+  },
+  {
+   "func": "func_8007E384",
+   "score": 45,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8007E384.best.c",
+   "bin": "civ2",
+   "insns": 84
+  },
+  {
+   "func": "func_8009B488",
+   "score": 45,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009B488.best.c",
+   "bin": "civ2",
+   "insns": 76
+  },
+  {
+   "func": "func_8001A29C",
+   "score": 46,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001A29C.gpu.c",
+   "bin": "slus",
+   "insns": 46
+  },
+  {
+   "func": "func_80027244",
+   "score": 46,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80027244.gpu.c",
+   "bin": "slus",
+   "insns": 74
+  },
+  {
+   "func": "func_800D9F34",
+   "score": 46,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800D9F34.best.c",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_80018CA4",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80018CA4.best.c",
+   "bin": "civ2",
+   "insns": 121
+  },
+  {
+   "func": "func_8001D720",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8001D720.best.c",
+   "bin": "civ2",
+   "insns": 88
+  },
+  {
+   "func": "func_8002635C",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002635C.gpu.c",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_8007F720",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007F720.gpu.c",
+   "bin": "civ2",
+   "insns": 72
+  },
+  {
+   "func": "func_80098168",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80098168.best.c",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_800A3494",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A3494.best.c",
+   "bin": "civ2",
+   "insns": 111
+  },
+  {
+   "func": "func_800C2240",
+   "score": 47,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800C2240.gpu.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_8002A700",
+   "score": 48,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_8002A700.segment.c",
+   "bin": "civ2",
+   "insns": 56
+  },
+  {
+   "func": "func_800D7DB8",
+   "score": 48,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800D7DB8.segment.c",
+   "bin": "civ2",
+   "insns": 77
+  },
+  {
+   "func": "func_8002B228",
+   "score": 49,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8002B228.gpu.c",
+   "bin": "slus",
+   "insns": 54
+  },
+  {
+   "func": "func_8006DD6C",
+   "score": 49,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8006DD6C.best.c",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_8008FDC0",
+   "score": 49,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8008FDC0.segment.c",
+   "bin": "civ2",
+   "insns": 113
+  },
+  {
+   "func": "func_80092BE0",
+   "score": 49,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80092BE0.best.c",
+   "bin": "civ2",
+   "insns": 137
+  },
+  {
+   "func": "func_800DE670",
+   "score": 49,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800DE670.segment.c",
+   "bin": "civ2",
+   "insns": 112
+  },
+  {
+   "func": "func_80043F78",
+   "score": 50,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80043F78.best.c",
+   "bin": "civ2",
+   "insns": 75
+  },
+  {
+   "func": "func_8007F840",
+   "score": 50,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8007F840.best.c",
+   "bin": "civ2",
+   "insns": 83
+  },
+  {
+   "func": "func_80085E18",
+   "score": 50,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80085E18.best.c",
+   "bin": "civ2",
+   "insns": 71
+  },
+  {
+   "func": "func_80098980",
+   "score": 50,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80098980.best.c",
+   "bin": "civ2",
+   "insns": 63
+  },
+  {
+   "func": "func_800AD994",
+   "score": 50,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800AD994.best.c",
+   "bin": "civ2",
+   "insns": 75
+  },
+  {
+   "func": "func_800759EC",
+   "score": 51,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800759EC.best.c",
+   "bin": "civ2",
+   "insns": 51
+  },
+  {
+   "func": "func_800B5E68",
+   "score": 51,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B5E68.best.c",
+   "bin": "civ2",
+   "insns": 94
+  },
+  {
+   "func": "func_800C83D4",
+   "score": 51,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C83D4.best.c",
+   "bin": "civ2",
+   "insns": 71
+  },
+  {
+   "func": "func_800CE140",
+   "score": 51,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800CE140.gpu.c",
+   "bin": "civ2",
+   "insns": 58
+  },
+  {
+   "func": "func_80048360",
+   "score": 52,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80048360.gpu.c",
+   "bin": "civ2",
+   "insns": 82
+  },
+  {
+   "func": "func_80095094",
+   "score": 52,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80095094.gpu.c",
+   "bin": "civ2",
+   "insns": 56
+  },
+  {
+   "func": "func_800BF8BC",
+   "score": 52,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800BF8BC.best.c",
+   "bin": "civ2",
+   "insns": 96
+  },
+  {
+   "func": "func_800D140C",
+   "score": 52,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D140C.best.c",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_8007D110",
+   "score": 53,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007D110.gpu.c",
+   "bin": "civ2",
+   "insns": 85
+  },
+  {
+   "func": "func_80090C5C",
+   "score": 53,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80090C5C.best.c",
+   "bin": "civ2",
+   "insns": 64
+  },
+  {
+   "func": "func_800A1978",
+   "score": 53,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A1978.best.c",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_80014014",
+   "score": 54,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80014014.best.c",
+   "bin": "civ2",
+   "insns": 86
+  },
+  {
+   "func": "func_8001C3E8",
+   "score": 54,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001C3E8.gpu.c",
+   "bin": "slus",
+   "insns": 77
+  },
+  {
+   "func": "func_8007EB40",
+   "score": 54,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8007EB40.segment.c",
+   "bin": "civ2",
+   "insns": 73
+  },
+  {
+   "func": "func_8009026C",
+   "score": 54,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8009026C.segment.c",
+   "bin": "civ2",
+   "insns": 77
+  },
+  {
+   "func": "func_8009FED8",
+   "score": 54,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8009FED8.segment.c",
+   "bin": "civ2",
+   "insns": 82
+  },
+  {
+   "func": "func_8007273C",
+   "score": 55,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007273C.gpu.c",
+   "bin": "civ2",
+   "insns": 187
+  },
+  {
+   "func": "func_800AAFAC",
+   "score": 55,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800AAFAC.best.c",
+   "bin": "civ2",
+   "insns": 72
+  },
+  {
+   "func": "func_80044450",
+   "score": 56,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80044450.best.c",
+   "bin": "civ2",
+   "insns": 114
+  },
+  {
+   "func": "func_8005FF90",
+   "score": 56,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_8005FF90.pinned.c",
+   "bin": "civ2",
+   "insns": 81
+  },
+  {
+   "func": "func_80067F78",
+   "score": 56,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80067F78.best.c",
+   "bin": "civ2",
+   "insns": 106
+  },
+  {
+   "func": "func_800BFA3C",
+   "score": 56,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800BFA3C.best.c",
+   "bin": "civ2",
+   "insns": 140
+  },
+  {
+   "func": "func_800484A8",
+   "score": 57,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800484A8.gpu.c",
+   "bin": "civ2",
+   "insns": 92
+  },
+  {
+   "func": "func_8002E70C",
+   "score": 58,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_8002E70C.segment.c",
+   "bin": "civ2",
+   "insns": 58
+  },
+  {
+   "func": "func_800C58D8",
+   "score": 58,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C58D8.best.c",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_80026D68",
+   "score": 59,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_80026D68.segment.c",
+   "bin": "civ2",
+   "insns": 80
+  },
+  {
+   "func": "func_8004222C",
+   "score": 59,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8004222C.best.c",
+   "bin": "civ2",
+   "insns": 64
+  },
+  {
+   "func": "func_8004232C",
+   "score": 59,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8004232C.best.c",
+   "bin": "civ2",
+   "insns": 64
+  },
+  {
+   "func": "func_8004242C",
+   "score": 59,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8004242C.best.c",
+   "bin": "civ2",
+   "insns": 64
+  },
+  {
+   "func": "func_80089980",
+   "score": 59,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80089980.best.c",
+   "bin": "civ2",
+   "insns": 104
+  },
+  {
+   "func": "func_800B45B8",
+   "score": 59,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800B45B8.segment.c",
+   "bin": "civ2",
+   "insns": 108
+  },
+  {
+   "func": "func_8001BCC0",
+   "score": 60,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001BCC0.gpu.c",
+   "bin": "slus",
+   "insns": 85
+  },
+  {
+   "func": "func_800A82A4",
+   "score": 60,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800A82A4.best.c",
+   "bin": "civ2",
+   "insns": 64
+  },
+  {
+   "func": "func_800CA9C8",
+   "score": 60,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800CA9C8.gpu.c",
+   "bin": "civ2",
+   "insns": 79
+  },
+  {
+   "func": "func_800D6144",
+   "score": 60,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D6144.best.c",
+   "bin": "civ2",
+   "insns": 76
+  },
+  {
+   "func": "func_80041B8C",
+   "score": 61,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80041B8C.best.c",
+   "bin": "civ2",
+   "insns": 78
+  },
+  {
+   "func": "func_8007793C",
+   "score": 61,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8007793C.best.c",
+   "bin": "civ2",
+   "insns": 109
+  },
+  {
+   "func": "func_8007D264",
+   "score": 61,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8007D264.segment.c",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_8008F758",
+   "score": 61,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8008F758.gpu.c",
+   "bin": "civ2",
+   "insns": 82
+  },
+  {
+   "func": "func_80019DD4",
+   "score": 62,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80019DD4.gpu.c",
+   "bin": "slus",
+   "insns": 74
+  },
+  {
+   "func": "func_800C5F60",
+   "score": 62,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800C5F60.best.c",
+   "bin": "civ2",
+   "insns": 97
+  },
+  {
+   "func": "func_8004E004",
+   "score": 63,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8004E004.best.c",
+   "bin": "civ2",
+   "insns": 97
+  },
+  {
+   "func": "func_800AC278",
+   "score": 63,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800AC278.best.c",
+   "bin": "civ2",
+   "insns": 71
+  },
+  {
+   "func": "func_800996A4",
+   "score": 64,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800996A4.gpu.c",
+   "bin": "civ2",
+   "insns": 97
+  },
+  {
+   "func": "func_800158A8",
+   "score": 65,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800158A8.best.c",
+   "bin": "civ2",
+   "insns": 91
+  },
+  {
+   "func": "func_8006B7F8",
+   "score": 65,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8006B7F8.segment.c",
+   "bin": "civ2",
+   "insns": 71
+  },
+  {
+   "func": "func_8007B9EC",
+   "score": 65,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8007B9EC.best.c",
+   "bin": "civ2",
+   "insns": 108
+  },
+  {
+   "func": "func_80071828",
+   "score": 67,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_80071828.segment.c",
+   "bin": "civ2",
+   "insns": 87
+  },
+  {
+   "func": "func_8009AC9C",
+   "score": 67,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8009AC9C.gpu.c",
+   "bin": "civ2",
+   "insns": 87
+  },
+  {
+   "func": "func_800BD6F4",
+   "score": 67,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800BD6F4.segment.c",
+   "bin": "civ2",
+   "insns": 72
+  },
+  {
+   "func": "func_800BE910",
+   "score": 67,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/autopin_drafts/func_800BE910.pinned.c",
+   "bin": "civ2",
+   "insns": 97
+  },
+  {
+   "func": "func_8001B124",
+   "score": 68,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8001B124.gpu.c",
+   "bin": "slus",
+   "insns": 75
+  },
+  {
+   "func": "func_8008D2FC",
+   "score": 68,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8008D2FC.best.c",
+   "bin": "civ2",
+   "insns": 75
+  },
+  {
+   "func": "func_800D831C",
+   "score": 68,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D831C.gpu.c",
+   "bin": "civ2",
+   "insns": 89
+  },
+  {
+   "func": "func_80020D2C",
+   "score": 69,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80020D2C.gpu.c",
+   "bin": "slus",
+   "insns": 91
+  },
+  {
+   "func": "func_80017528",
+   "score": 70,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80017528.best.c",
+   "bin": "civ2",
+   "insns": 121
+  },
+  {
+   "func": "func_800AD010",
+   "score": 70,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800AD010.best.c",
+   "bin": "civ2",
+   "insns": 79
+  },
+  {
+   "func": "func_800CE238",
+   "score": 70,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800CE238.best.c",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_80048CC8",
+   "score": 71,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_80048CC8.segment.c",
+   "bin": "civ2",
+   "insns": 108
+  },
+  {
+   "func": "func_80073D2C",
+   "score": 71,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80073D2C.best.c",
+   "bin": "civ2",
+   "insns": 103
+  },
+  {
+   "func": "func_8008F5CC",
+   "score": 72,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8008F5CC.best.c",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_80070CD4",
+   "score": 73,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80070CD4.gpu.c",
+   "bin": "civ2",
+   "insns": 76
+  },
+  {
+   "func": "func_8001D3A4",
+   "score": 74,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001D3A4.gpu.c",
+   "bin": "slus",
+   "insns": 141
+  },
+  {
+   "func": "func_80093F88",
+   "score": 74,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80093F88.gpu.c",
+   "bin": "civ2",
+   "insns": 177
+  },
+  {
+   "func": "func_800998F0",
+   "score": 75,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800998F0.best.c",
+   "bin": "civ2",
+   "insns": 117
+  },
+  {
+   "func": "func_800BBB80",
+   "score": 76,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800BBB80.segment.c",
+   "bin": "civ2",
+   "insns": 90
+  },
+  {
+   "func": "func_80020F40",
+   "score": 78,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80020F40.gpu.c",
+   "bin": "slus",
+   "insns": 91
+  },
+  {
+   "func": "func_800CDEB4",
+   "score": 78,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800CDEB4.best.c",
+   "bin": "civ2",
+   "insns": 163
+  },
+  {
+   "func": "func_80044620",
+   "score": 79,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80044620.gpu.c",
+   "bin": "civ2",
+   "insns": 121
+  },
+  {
+   "func": "func_800903A0",
+   "score": 79,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800903A0.best.c",
+   "bin": "civ2",
+   "insns": 110
+  },
+  {
+   "func": "func_80093DF4",
+   "score": 82,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80093DF4.best.c",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_800CE360",
+   "score": 82,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800CE360.best.c",
+   "bin": "civ2",
+   "insns": 92
+  },
+  {
+   "func": "func_80026BE0",
+   "score": 83,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_80026BE0.segment.c",
+   "bin": "civ2",
+   "insns": 98
+  },
+  {
+   "func": "func_80029784",
+   "score": 83,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80029784.gpu.c",
+   "bin": "slus",
+   "insns": 125
+  },
+  {
+   "func": "func_8004971C",
+   "score": 84,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8004971C.gpu.c",
+   "bin": "civ2",
+   "insns": 96
+  },
+  {
+   "func": "func_8009A92C",
+   "score": 84,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009A92C.best.c",
+   "bin": "civ2",
+   "insns": 121
+  },
+  {
+   "func": "func_8009CAD8",
+   "score": 85,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009CAD8.best.c",
+   "bin": "civ2",
+   "insns": 95
+  },
+  {
+   "func": "func_800B0A04",
+   "score": 85,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B0A04.best.c",
+   "bin": "civ2",
+   "insns": 100
+  },
+  {
+   "func": "func_8001C860",
+   "score": 86,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001C860.gpu.c",
+   "bin": "slus",
+   "insns": 99
+  },
+  {
+   "func": "func_8001D5D8",
+   "score": 86,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001D5D8.gpu.c",
+   "bin": "slus",
+   "insns": 99
+  },
+  {
+   "func": "func_80042078",
+   "score": 86,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80042078.best.c",
+   "bin": "civ2",
+   "insns": 100
+  },
+  {
+   "func": "func_8009CCF4",
+   "score": 86,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8009CCF4.gpu.c",
+   "bin": "civ2",
+   "insns": 161
+  },
+  {
+   "func": "func_800186E4",
+   "score": 87,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800186E4.gpu.c",
+   "bin": "slus",
+   "insns": 101
+  },
+  {
+   "func": "func_8001DE00",
+   "score": 87,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001DE00.gpu.c",
+   "bin": "civ2",
+   "insns": 185
+  },
+  {
+   "func": "func_800600D4",
+   "score": 87,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800600D4.best.c",
+   "bin": "civ2",
+   "insns": 144
+  },
+  {
+   "func": "func_800C6994",
+   "score": 87,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C6994.best.c",
+   "bin": "civ2",
+   "insns": 102
+  },
+  {
+   "func": "func_8006A6C8",
+   "score": 88,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_8006A6C8.segment.c",
+   "bin": "civ2",
+   "insns": 103
+  },
+  {
+   "func": "func_8009B5B8",
+   "score": 88,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_8009B5B8.segment.c",
+   "bin": "civ2",
+   "insns": 140
+  },
+  {
+   "func": "func_800B7D48",
+   "score": 88,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800B7D48.best.c",
+   "bin": "civ2",
+   "insns": 218
+  },
+  {
+   "func": "func_80014FFC",
+   "score": 89,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80014FFC.best.c",
+   "bin": "civ2",
+   "insns": 139
+  },
+  {
+   "func": "func_8001D880",
+   "score": 89,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_8001D880.segment.c",
+   "bin": "civ2",
+   "insns": 108
+  },
+  {
+   "func": "func_800A0020",
+   "score": 90,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800A0020.segment.c",
+   "bin": "civ2",
+   "insns": 130
+  },
+  {
+   "func": "func_800D8480",
+   "score": 90,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800D8480.best.c",
+   "bin": "civ2",
+   "insns": 98
+  },
+  {
+   "func": "func_80067D58",
+   "score": 91,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80067D58.gpu.c",
+   "bin": "civ2",
+   "insns": 119
+  },
+  {
+   "func": "func_800A20AC",
+   "score": 91,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800A20AC.gpu.c",
+   "bin": "civ2",
+   "insns": 95
+  },
+  {
+   "func": "func_800CACA4",
+   "score": 92,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800CACA4.segment.c",
+   "bin": "civ2",
+   "insns": 152
+  },
+  {
+   "func": "func_800DF860",
+   "score": 93,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/autopin_drafts/func_800DF860.pinned.c",
+   "bin": "civ2",
+   "insns": 107
+  },
+  {
+   "func": "func_80019724",
+   "score": 94,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80019724.best.c",
+   "bin": "civ2",
+   "insns": 113
+  },
+  {
+   "func": "func_8001AEC4",
+   "score": 94,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001AEC4.gpu.c",
+   "bin": "slus",
+   "insns": 108
+  },
+  {
+   "func": "func_80075714",
+   "score": 94,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80075714.best.c",
+   "bin": "civ2",
+   "insns": 132
+  },
+  {
+   "func": "func_8009B7E8",
+   "score": 94,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8009B7E8.best.c",
+   "bin": "civ2",
+   "insns": 116
+  },
+  {
+   "func": "func_8004DD34",
+   "score": 95,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8004DD34.gpu.c",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_8009F2C8",
+   "score": 96,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009F2C8.best.c",
+   "bin": "civ2",
+   "insns": 102
+  },
+  {
+   "func": "func_800D3710",
+   "score": 96,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800D3710.best.c",
+   "bin": "civ2",
+   "insns": 183
+  },
+  {
+   "func": "func_80018E88",
+   "score": 97,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_80018E88.segment.c",
+   "bin": "civ2",
+   "insns": 167
+  },
+  {
+   "func": "func_8001E678",
+   "score": 98,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001E678.gpu.c",
+   "bin": "slus",
+   "insns": 156
+  },
+  {
+   "func": "func_8002FF28",
+   "score": 98,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8002FF28.best.c",
+   "bin": "civ2",
+   "insns": 86
+  },
+  {
+   "func": "func_80071024",
+   "score": 98,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80071024.best.c",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_80071390",
+   "score": 98,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80071390.best.c",
+   "bin": "civ2",
+   "insns": 111
+  },
+  {
+   "func": "func_8001AB34",
+   "score": 99,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001AB34.gpu.c",
+   "bin": "slus",
+   "insns": 108
+  },
+  {
+   "func": "func_800AB0CC",
+   "score": 99,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800AB0CC.best.c",
+   "bin": "civ2",
+   "insns": 120
+  },
+  {
+   "func": "func_800AE858",
+   "score": 99,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800AE858.best.c",
+   "bin": "civ2",
+   "insns": 117
+  },
+  {
+   "func": "func_800DF350",
+   "score": 99,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800DF350.best.c",
+   "bin": "civ2",
+   "insns": 125
+  },
+  {
+   "func": "func_80018A24",
+   "score": 100,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80018A24.gpu.c",
+   "bin": "civ2",
+   "insns": 115
+  },
+  {
+   "func": "func_800B4C74",
+   "score": 100,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B4C74.gpu.c",
+   "bin": "civ2",
+   "insns": 116
+  },
+  {
+   "func": "func_800C48B0",
+   "score": 100,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800C48B0.best.c",
+   "bin": "civ2",
+   "insns": 102
+  },
+  {
+   "func": "func_80085F34",
+   "score": 101,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80085F34.best.c",
+   "bin": "civ2",
+   "insns": 145
+  },
+  {
+   "func": "func_80098D4C",
+   "score": 101,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80098D4C.gpu.c",
+   "bin": "civ2",
+   "insns": 174
+  },
+  {
+   "func": "func_800B0F04",
+   "score": 101,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800B0F04.best.c",
+   "bin": "civ2",
+   "insns": 127
+  },
+  {
+   "func": "func_800210AC",
+   "score": 102,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800210AC.gpu.c",
+   "bin": "slus",
+   "insns": 114
+  },
+  {
+   "func": "func_8005FB60",
+   "score": 103,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8005FB60.gpu.c",
+   "bin": "civ2",
+   "insns": 122
+  },
+  {
+   "func": "func_8002AEB8",
+   "score": 104,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002AEB8.gpu.c",
+   "bin": "slus",
+   "insns": 206
+  },
+  {
+   "func": "func_80035114",
+   "score": 105,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80035114.best.c",
+   "bin": "civ2",
+   "insns": 128
+  },
+  {
+   "func": "func_80097758",
+   "score": 105,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80097758.gpu.c",
+   "bin": "civ2",
+   "insns": 179
+  },
+  {
+   "func": "func_80028F0C",
+   "score": 106,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/manual50/func_80028F0C.hand.c",
+   "bin": "slus",
+   "insns": 347
+  },
+  {
+   "func": "func_8005FD48",
+   "score": 106,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8005FD48.gpu.c",
+   "bin": "civ2",
+   "insns": 146
+  },
+  {
+   "func": "func_80070E04",
+   "score": 106,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_80070E04.segment.c",
+   "bin": "civ2",
+   "insns": 136
+  },
+  {
+   "func": "func_800711B8",
+   "score": 107,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800711B8.best.c",
+   "bin": "civ2",
+   "insns": 118
+  },
+  {
+   "func": "func_800DF5B0",
+   "score": 107,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800DF5B0.best.c",
+   "bin": "civ2",
+   "insns": 130
+  },
+  {
+   "func": "func_80095588",
+   "score": 108,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80095588.gpu.c",
+   "bin": "civ2",
+   "insns": 170
+  },
+  {
+   "func": "func_800AEB30",
+   "score": 108,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/segment_drafts/func_800AEB30.segment.c",
+   "bin": "civ2",
+   "insns": 128
+  },
+  {
+   "func": "func_8001ACE4",
+   "score": 109,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001ACE4.gpu.c",
+   "bin": "slus",
+   "insns": 120
+  },
+  {
+   "func": "func_8006C1DC",
+   "score": 110,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8006C1DC.best.c",
+   "bin": "civ2",
+   "insns": 173
+  },
+  {
+   "func": "func_8005A0BC",
+   "score": 112,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8005A0BC.best.c",
+   "bin": "civ2",
+   "insns": 170
+  },
+  {
+   "func": "func_80095838",
+   "score": 113,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80095838.best.c",
+   "bin": "civ2",
+   "insns": 118
+  },
+  {
+   "func": "func_80067A3C",
+   "score": 114,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80067A3C.best.c",
+   "bin": "civ2",
+   "insns": 199
+  },
+  {
+   "func": "func_8008C6E0",
+   "score": 114,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8008C6E0.gpu.c",
+   "bin": "civ2",
+   "insns": 145
+  },
+  {
+   "func": "func_8001CC58",
+   "score": 115,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001CC58.gpu.c",
+   "bin": "slus",
+   "insns": 135
+  },
+  {
+   "func": "func_80066074",
+   "score": 116,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80066074.best.c",
+   "bin": "civ2",
+   "insns": 144
+  },
+  {
+   "func": "func_800BFC6C",
+   "score": 117,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BFC6C.gpu.c",
+   "bin": "civ2",
+   "insns": 123
+  },
+  {
+   "func": "func_80017FE4",
+   "score": 119,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80017FE4.gpu.c",
+   "bin": "slus",
+   "insns": 138
+  },
+  {
+   "func": "func_800193F8",
+   "score": 119,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800193F8.gpu.c",
+   "bin": "slus",
+   "insns": 120
+  },
+  {
+   "func": "func_80023D0C",
+   "score": 120,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80023D0C.gpu.c",
+   "bin": "slus",
+   "insns": 144
+  },
+  {
+   "func": "func_80093608",
+   "score": 120,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80093608.gpu.c",
+   "bin": "civ2",
+   "insns": 127
+  },
+  {
+   "func": "func_800B5B40",
+   "score": 120,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B5B40.gpu.c",
+   "bin": "civ2",
+   "insns": 193
+  },
+  {
+   "func": "func_8001827C",
+   "score": 121,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001827C.gpu.c",
+   "bin": "slus",
+   "insns": 145
+  },
+  {
+   "func": "func_8001E018",
+   "score": 121,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001E018.gpu.c",
+   "bin": "slus",
+   "insns": 125
+  },
+  {
+   "func": "func_8002556C",
+   "score": 122,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8002556C.gpu.c",
+   "bin": "slus",
+   "insns": 178
+  },
+  {
+   "func": "func_80092770",
+   "score": 122,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80092770.best.c",
+   "bin": "civ2",
+   "insns": 146
+  },
+  {
+   "func": "func_800C7D04",
+   "score": 123,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800C7D04.best.c",
+   "bin": "civ2",
+   "insns": 143
+  },
+  {
+   "func": "func_80026EEC",
+   "score": 125,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80026EEC.gpu.c",
+   "bin": "slus",
+   "insns": 132
+  },
+  {
+   "func": "func_8002736C",
+   "score": 126,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002736C.gpu.c",
+   "bin": "slus",
+   "insns": 143
+  },
+  {
+   "func": "func_800D5418",
+   "score": 127,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_800D5418.segment.c",
+   "bin": "civ2",
+   "insns": 143
+  },
+  {
+   "func": "func_8009D1AC",
+   "score": 128,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8009D1AC.best.c",
+   "bin": "civ2",
+   "insns": 161
+  },
+  {
+   "func": "func_80093B88",
+   "score": 129,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80093B88.best.c",
+   "bin": "civ2",
+   "insns": 155
+  },
+  {
+   "func": "func_80097DBC",
+   "score": 129,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_80097DBC.best.c",
+   "bin": "civ2",
+   "insns": 148
+  },
+  {
+   "func": "func_800D9C98",
+   "score": 129,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800D9C98.gpu.c",
+   "bin": "civ2",
+   "insns": 158
+  },
+  {
+   "func": "func_8005A364",
+   "score": 130,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8005A364.best.c",
+   "bin": "civ2",
+   "insns": 170
+  },
+  {
+   "func": "func_8005E954",
+   "score": 131,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_8005E954.pinned.c",
+   "bin": "civ2",
+   "insns": 159
+  },
+  {
+   "func": "func_80024BF4",
+   "score": 132,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80024BF4.gpu.c",
+   "bin": "slus",
+   "insns": 148
+  },
+  {
+   "func": "func_8002876C",
+   "score": 132,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002876C.gpu.c",
+   "bin": "slus",
+   "insns": 278
+  },
+  {
+   "func": "func_800B42B4",
+   "score": 133,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_800B42B4.best.c",
+   "bin": "civ2",
+   "insns": 152
+  },
+  {
+   "func": "func_800D3D9C",
+   "score": 134,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D3D9C.gpu.c",
+   "bin": "civ2",
+   "insns": 204
+  },
+  {
+   "func": "func_8007E83C",
+   "score": 135,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8007E83C.gpu.c",
+   "bin": "civ2",
+   "insns": 175
+  },
+  {
+   "func": "func_800B60BC",
+   "score": 135,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B60BC.gpu.c",
+   "bin": "civ2",
+   "insns": 222
+  },
+  {
+   "func": "func_80028394",
+   "score": 136,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80028394.gpu.c",
+   "bin": "slus",
+   "insns": 214
+  },
+  {
+   "func": "func_800CE530",
+   "score": 136,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800CE530.gpu.c",
+   "bin": "civ2",
+   "insns": 194
+  },
+  {
+   "func": "func_80054294",
+   "score": 137,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80054294.gpu.c",
+   "bin": "civ2",
+   "insns": 188
+  },
+  {
+   "func": "func_8009B240",
+   "score": 137,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8009B240.gpu.c",
+   "bin": "civ2",
+   "insns": 146
+  },
+  {
+   "func": "func_800DDD68",
+   "score": 138,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_800DDD68.best.c",
+   "bin": "civ2",
+   "insns": 161
+  },
+  {
+   "func": "func_800DE284",
+   "score": 140,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800DE284.gpu.c",
+   "bin": "civ2",
+   "insns": 247
+  },
+  {
+   "func": "func_80030168",
+   "score": 141,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/autopin_drafts/func_80030168.pinned.c",
+   "bin": "civ2",
+   "insns": 200
+  },
+  {
+   "func": "func_8004503C",
+   "score": 141,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/search_drafts/func_8004503C.best.c",
+   "bin": "civ2",
+   "insns": 145
+  },
+  {
+   "func": "func_800C150C",
+   "score": 141,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800C150C.gpu.c",
+   "bin": "civ2",
+   "insns": 143
+  },
+  {
+   "func": "func_8002B0E8",
+   "score": 144,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_8002B0E8.pinned.c",
+   "bin": "civ2",
+   "insns": 189
+  },
+  {
+   "func": "func_8007B3C8",
+   "score": 144,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007B3C8.gpu.c",
+   "bin": "civ2",
+   "insns": 182
+  },
+  {
+   "func": "func_8006E05C",
+   "score": 147,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_8006E05C.best.c",
+   "bin": "civ2",
+   "insns": 161
+  },
+  {
+   "func": "func_8006E92C",
+   "score": 147,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8006E92C.gpu.c",
+   "bin": "civ2",
+   "insns": 186
+  },
+  {
+   "func": "func_80096014",
+   "score": 148,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80096014.best.c",
+   "bin": "civ2",
+   "insns": 175
+  },
+  {
+   "func": "func_80097B54",
+   "score": 148,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80097B54.gpu.c",
+   "bin": "civ2",
+   "insns": 154
+  },
+  {
+   "func": "func_800CDAD4",
+   "score": 148,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800CDAD4.gpu.c",
+   "bin": "civ2",
+   "insns": 168
+  },
+  {
+   "func": "func_8001CE74",
+   "score": 149,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001CE74.gpu.c",
+   "bin": "slus",
+   "insns": 204
+  },
+  {
+   "func": "func_80091048",
+   "score": 149,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/search_drafts/func_80091048.best.c",
+   "bin": "civ2",
+   "insns": 172
+  },
+  {
+   "func": "func_8006A39C",
+   "score": 150,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/segment_drafts/func_8006A39C.segment.c",
+   "bin": "civ2",
+   "insns": 175
+  },
+  {
+   "func": "func_80062B54",
+   "score": 151,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80062B54.gpu.c",
+   "bin": "civ2",
+   "insns": 173
+  },
+  {
+   "func": "func_80088898",
+   "score": 153,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/autopin_drafts/func_80088898.pinned.c",
+   "bin": "civ2",
+   "insns": 184
+  },
+  {
+   "func": "func_800BCA30",
+   "score": 153,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BCA30.gpu.c",
+   "bin": "civ2",
+   "insns": 224
+  },
+  {
+   "func": "func_80028030",
+   "score": 154,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80028030.gpu.c",
+   "bin": "slus",
+   "insns": 183
+  },
+  {
+   "func": "func_800A8AB0",
+   "score": 154,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800A8AB0.gpu.c",
+   "bin": "civ2",
+   "insns": 157
+  },
+  {
+   "func": "func_800BC614",
+   "score": 154,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BC614.gpu.c",
+   "bin": "civ2",
+   "insns": 212
+  },
+  {
+   "func": "func_80059B64",
+   "score": 160,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80059B64.gpu.c",
+   "bin": "civ2",
+   "insns": 168
+  },
+  {
+   "func": "func_8005EBD0",
+   "score": 162,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8005EBD0.gpu.c",
+   "bin": "civ2",
+   "insns": 175
+  },
+  {
+   "func": "func_800DBBA0",
+   "score": 163,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800DBBA0.pinned.c",
+   "bin": "civ2",
+   "insns": 523
+  },
+  {
+   "func": "func_80048618",
+   "score": 166,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/autopin_drafts/func_80048618.pinned.c",
+   "bin": "civ2",
+   "insns": 158
+  },
+  {
+   "func": "func_80086268",
+   "score": 166,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80086268.gpu.c",
+   "bin": "civ2",
+   "insns": 201
+  },
+  {
+   "func": "func_800CBAB0",
+   "score": 166,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800CBAB0.gpu.c",
+   "bin": "civ2",
+   "insns": 184
+  },
+  {
+   "func": "func_8008FF84",
+   "score": 168,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8008FF84.gpu.c",
+   "bin": "civ2",
+   "insns": 186
+  },
+  {
+   "func": "func_800BD3E4",
+   "score": 171,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BD3E4.gpu.c",
+   "bin": "civ2",
+   "insns": 196
+  },
+  {
+   "func": "func_8006BEFC",
+   "score": 172,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8006BEFC.gpu.c",
+   "bin": "civ2",
+   "insns": 184
+  },
+  {
+   "func": "func_800BA8AC",
+   "score": 174,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BA8AC.gpu.c",
+   "bin": "civ2",
+   "insns": 237
+  },
+  {
+   "func": "func_8001A648",
+   "score": 175,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8001A648.gpu.c",
+   "bin": "slus",
+   "insns": 183
+  },
+  {
+   "func": "func_800DC86C",
+   "score": 176,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800DC86C.gpu.c",
+   "bin": "civ2",
+   "insns": 195
+  },
+  {
+   "func": "func_800DD264",
+   "score": 176,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800DD264.gpu.c",
+   "bin": "civ2",
+   "insns": 203
+  },
+  {
+   "func": "func_80060314",
+   "score": 177,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80060314.gpu.c",
+   "bin": "civ2",
+   "insns": 225
+  },
+  {
+   "func": "func_8006A098",
+   "score": 185,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8006A098.gpu.c",
+   "bin": "civ2",
+   "insns": 193
+  },
+  {
+   "func": "func_8007AB10",
+   "score": 185,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007AB10.gpu.c",
+   "bin": "civ2",
+   "insns": 190
+  },
+  {
+   "func": "func_8009FA08",
+   "score": 186,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8009FA08.gpu.c",
+   "bin": "civ2",
+   "insns": 284
+  },
+  {
+   "func": "func_800D4F9C",
+   "score": 186,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D4F9C.gpu.c",
+   "bin": "civ2",
+   "insns": 287
+  },
+  {
+   "func": "func_8002AD94",
+   "score": 189,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8002AD94.gpu.c",
+   "bin": "civ2",
+   "insns": 213
+  },
+  {
+   "func": "func_80028BC4",
+   "score": 194,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80028BC4.gpu.c",
+   "bin": "slus",
+   "insns": 210
+  },
+  {
+   "func": "func_800D333C",
+   "score": 197,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D333C.gpu.c",
+   "bin": "civ2",
+   "insns": 245
+  },
+  {
+   "func": "func_800A7F58",
+   "score": 200,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800A7F58.gpu.c",
+   "bin": "civ2",
+   "insns": 211
+  },
+  {
+   "func": "func_800D0C78",
+   "score": 200,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D0C78.gpu.c",
+   "bin": "civ2",
+   "insns": 242
+  },
+  {
+   "func": "func_80045378",
+   "score": 205,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80045378.gpu.c",
+   "bin": "civ2",
+   "insns": 586
+  },
+  {
+   "func": "func_8005F744",
+   "score": 205,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8005F744.gpu.c",
+   "bin": "civ2",
+   "insns": 263
+  },
+  {
+   "func": "func_800D1040",
+   "score": 206,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D1040.gpu.c",
+   "bin": "civ2",
+   "insns": 241
+  },
+  {
+   "func": "func_800A3070",
+   "score": 211,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800A3070.gpu.c",
+   "bin": "civ2",
+   "insns": 225
+  },
+  {
+   "func": "func_8006B410",
+   "score": 213,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8006B410.gpu.c",
+   "bin": "civ2",
+   "insns": 250
+  },
+  {
+   "func": "func_80074E04",
+   "score": 214,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80074E04.gpu.c",
+   "bin": "civ2",
+   "insns": 265
+  },
+  {
+   "func": "func_800C8F18",
+   "score": 214,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C8F18.gpu.c",
+   "bin": "civ2",
+   "insns": 226
+  },
+  {
+   "func": "func_800B16F0",
+   "score": 217,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B16F0.gpu.c",
+   "bin": "civ2",
+   "insns": 334
+  },
+  {
+   "func": "func_80017040",
+   "score": 219,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80017040.gpu.c",
+   "bin": "civ2",
+   "insns": 314
+  },
+  {
+   "func": "func_80014B58",
+   "score": 220,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80014B58.gpu.c",
+   "bin": "civ2",
+   "insns": 238
+  },
+  {
+   "func": "func_8004EA94",
+   "score": 220,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8004EA94.gpu.c",
+   "bin": "civ2",
+   "insns": 282
+  },
+  {
+   "func": "func_800D40CC",
+   "score": 221,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800D40CC.gpu.c",
+   "bin": "civ2",
+   "insns": 296
+  },
+  {
+   "func": "func_8006AE68",
+   "score": 222,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8006AE68.gpu.c",
+   "bin": "civ2",
+   "insns": 265
+  },
+  {
+   "func": "func_80029DA0",
+   "score": 223,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80029DA0.gpu.c",
+   "bin": "civ2",
+   "insns": 307
+  },
+  {
+   "func": "func_800A7050",
+   "score": 225,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800A7050.gpu.c",
+   "bin": "civ2",
+   "insns": 273
+  },
+  {
+   "func": "func_8007D7DC",
+   "score": 226,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007D7DC.gpu.c",
+   "bin": "civ2",
+   "insns": 251
+  },
+  {
+   "func": "func_8004C5E0",
+   "score": 228,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8004C5E0.gpu.c",
+   "bin": "civ2",
+   "insns": 240
+  },
+  {
+   "func": "func_8001ECC0",
+   "score": 230,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001ECC0.gpu.c",
+   "bin": "slus",
+   "insns": 254
+  },
+  {
+   "func": "func_8004C9FC",
+   "score": 231,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_8004C9FC.pinned.c",
+   "bin": "civ2",
+   "insns": 281
+  },
+  {
+   "func": "func_800B0B94",
+   "score": 234,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800B0B94.gpu.c",
+   "bin": "civ2",
+   "insns": 220
+  },
+  {
+   "func": "func_8005B258",
+   "score": 237,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8005B258.gpu.c",
+   "bin": "civ2",
+   "insns": 270
+  },
+  {
+   "func": "func_80023F4C",
+   "score": 238,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80023F4C.gpu.c",
+   "bin": "slus",
+   "insns": 284
+  },
+  {
+   "func": "func_80016C38",
+   "score": 240,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80016C38.gpu.c",
+   "bin": "civ2",
+   "insns": 258
+  },
+  {
+   "func": "func_8002C444",
+   "score": 240,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002C444.gpu.c",
+   "bin": "slus",
+   "insns": 290
+  },
+  {
+   "func": "func_80022AE8",
+   "score": 243,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80022AE8.gpu.c",
+   "bin": "slus",
+   "insns": 314
+  },
+  {
+   "func": "func_8001DA30",
+   "score": 246,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8001DA30.gpu.c",
+   "bin": "civ2",
+   "insns": 244
+  },
+  {
+   "func": "func_800474C8",
+   "score": 248,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800474C8.gpu.c",
+   "bin": "civ2",
+   "insns": 304
+  },
+  {
+   "func": "func_800774D4",
+   "score": 248,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800774D4.gpu.c",
+   "bin": "civ2",
+   "insns": 282
+  },
+  {
+   "func": "func_800275A8",
+   "score": 249,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800275A8.gpu.c",
+   "bin": "slus",
+   "insns": 390
+  },
+  {
+   "func": "func_80073924",
+   "score": 251,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80073924.gpu.c",
+   "bin": "civ2",
+   "insns": 258
+  },
+  {
+   "func": "func_800B2CC0",
+   "score": 252,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B2CC0.gpu.c",
+   "bin": "civ2",
+   "insns": 330
+  },
+  {
+   "func": "func_8002A26C",
+   "score": 254,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8002A26C.gpu.c",
+   "bin": "civ2",
+   "insns": 293
+  },
+  {
+   "func": "func_80048890",
+   "score": 254,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80048890.gpu.c",
+   "bin": "civ2",
+   "insns": 270
+  },
+  {
+   "func": "func_80079B2C",
+   "score": 255,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80079B2C.gpu.c",
+   "bin": "civ2",
+   "insns": 270
+  },
+  {
+   "func": "func_800D7EEC",
+   "score": 260,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800D7EEC.gpu.c",
+   "bin": "civ2",
+   "insns": 268
+  },
+  {
+   "func": "func_800D77A8",
+   "score": 261,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D77A8.gpu.c",
+   "bin": "civ2",
+   "insns": 361
+  },
+  {
+   "func": "func_800D59E4",
+   "score": 266,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D59E4.gpu.c",
+   "bin": "civ2",
+   "insns": 303
+  },
+  {
+   "func": "func_800189C0",
+   "score": 270,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800189C0.gpu.c",
+   "bin": "slus",
+   "insns": 333
+  },
+  {
+   "func": "func_8002B3DC",
+   "score": 272,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8002B3DC.gpu.c",
+   "bin": "civ2",
+   "insns": 290
+  },
+  {
+   "func": "func_8006AA0C",
+   "score": 276,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8006AA0C.gpu.c",
+   "bin": "civ2",
+   "insns": 279
+  },
+  {
+   "func": "func_800BFE58",
+   "score": 279,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BFE58.gpu.c",
+   "bin": "civ2",
+   "insns": 355
+  },
+  {
+   "func": "func_800264F0",
+   "score": 288,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800264F0.gpu.c",
+   "bin": "civ2",
+   "insns": 300
+  },
+  {
+   "func": "func_80023824",
+   "score": 290,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80023824.gpu.c",
+   "bin": "slus",
+   "insns": 314
+  },
+  {
+   "func": "func_80068120",
+   "score": 292,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80068120.gpu.c",
+   "bin": "civ2",
+   "insns": 351
+  },
+  {
+   "func": "func_800A9140",
+   "score": 295,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800A9140.gpu.c",
+   "bin": "civ2",
+   "insns": 298
+  },
+  {
+   "func": "func_800C4A48",
+   "score": 295,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C4A48.gpu.c",
+   "bin": "civ2",
+   "insns": 309
+  },
+  {
+   "func": "func_8008528C",
+   "score": 296,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8008528C.gpu.c",
+   "bin": "civ2",
+   "insns": 318
+  },
+  {
+   "func": "func_800C9BB4",
+   "score": 301,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C9BB4.gpu.c",
+   "bin": "civ2",
+   "insns": 341
+  },
+  {
+   "func": "func_800921F4",
+   "score": 304,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800921F4.gpu.c",
+   "bin": "civ2",
+   "insns": 326
+  },
+  {
+   "func": "func_800C1C60",
+   "score": 312,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C1C60.gpu.c",
+   "bin": "civ2",
+   "insns": 334
+  },
+  {
+   "func": "func_800AE23C",
+   "score": 313,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800AE23C.gpu.c",
+   "bin": "civ2",
+   "insns": 391
+  },
+  {
+   "func": "func_80019124",
+   "score": 321,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80019124.gpu.c",
+   "bin": "civ2",
+   "insns": 384
+  },
+  {
+   "func": "func_800930D8",
+   "score": 321,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800930D8.gpu.c",
+   "bin": "civ2",
+   "insns": 332
+  },
+  {
+   "func": "func_80024E44",
+   "score": 324,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80024E44.gpu.c",
+   "bin": "slus",
+   "insns": 458
+  },
+  {
+   "func": "func_800D8E8C",
+   "score": 331,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D8E8C.gpu.c",
+   "bin": "civ2",
+   "insns": 373
+  },
+  {
+   "func": "func_800D95B4",
+   "score": 334,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800D95B4.gpu.c",
+   "bin": "civ2",
+   "insns": 409
+  },
+  {
+   "func": "func_80047DC0",
+   "score": 337,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80047DC0.gpu.c",
+   "bin": "civ2",
+   "insns": 360
+  },
+  {
+   "func": "func_800C59EC",
+   "score": 337,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C59EC.gpu.c",
+   "bin": "civ2",
+   "insns": 349
+  },
+  {
+   "func": "func_8005B8F0",
+   "score": 353,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8005B8F0.gpu.c",
+   "bin": "civ2",
+   "insns": 366
+  },
+  {
+   "func": "func_8006B914",
+   "score": 354,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8006B914.gpu.c",
+   "bin": "civ2",
+   "insns": 378
+  },
+  {
+   "func": "func_800DE89C",
+   "score": 356,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800DE89C.gpu.c",
+   "bin": "civ2",
+   "insns": 362
+  },
+  {
+   "func": "func_8007C234",
+   "score": 359,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8007C234.gpu.c",
+   "bin": "civ2",
+   "insns": 375
+  },
+  {
+   "func": "func_800BCDB0",
+   "score": 360,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BCDB0.gpu.c",
+   "bin": "civ2",
+   "insns": 393
+  },
+  {
+   "func": "func_800DA694",
+   "score": 366,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800DA694.pinned.c",
+   "bin": "civ2",
+   "insns": 604
+  },
+  {
+   "func": "func_8001E0E4",
+   "score": 369,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001E0E4.gpu.c",
+   "bin": "civ2",
+   "insns": 449
+  },
+  {
+   "func": "func_8007EFE0",
+   "score": 384,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8007EFE0.gpu.c",
+   "bin": "civ2",
+   "insns": 464
+  },
+  {
+   "func": "func_80015AB8",
+   "score": 387,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80015AB8.gpu.c",
+   "bin": "civ2",
+   "insns": 416
+  },
+  {
+   "func": "func_80015228",
+   "score": 388,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80015228.gpu.c",
+   "bin": "civ2",
+   "insns": 416
+  },
+  {
+   "func": "func_8001C364",
+   "score": 391,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001C364.gpu.c",
+   "bin": "civ2",
+   "insns": 453
+  },
+  {
+   "func": "func_8001F878",
+   "score": 392,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001F878.gpu.c",
+   "bin": "slus",
+   "insns": 425
+  },
+  {
+   "func": "func_800919A4",
+   "score": 406,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800919A4.gpu.c",
+   "bin": "civ2",
+   "insns": 430
+  },
+  {
+   "func": "func_800B005C",
+   "score": 418,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800B005C.gpu.c",
+   "bin": "civ2",
+   "insns": 436
+  },
+  {
+   "func": "func_80069960",
+   "score": 435,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80069960.gpu.c",
+   "bin": "civ2",
+   "insns": 462
+  },
+  {
+   "func": "func_8005E260",
+   "score": 438,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8005E260.gpu.c",
+   "bin": "civ2",
+   "insns": 445
+  },
+  {
+   "func": "func_8001770C",
+   "score": 443,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8001770C.gpu.c",
+   "bin": "civ2",
+   "insns": 511
+  },
+  {
+   "func": "func_800AD14C",
+   "score": 444,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800AD14C.gpu.c",
+   "bin": "civ2",
+   "insns": 464
+  },
+  {
+   "func": "func_800D456C",
+   "score": 444,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800D456C.gpu.c",
+   "bin": "civ2",
+   "insns": 488
+  },
+  {
+   "func": "func_800AA668",
+   "score": 447,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800AA668.pinned.c",
+   "bin": "civ2",
+   "insns": 467
+  },
+  {
+   "func": "func_8001F0B8",
+   "score": 462,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001F0B8.gpu.c",
+   "bin": "slus",
+   "insns": 496
+  },
+  {
+   "func": "func_80022170",
+   "score": 465,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/manual50/func_80022170.c",
+   "bin": "slus",
+   "insns": 606
+  },
+  {
+   "func": "func_8001FF1C",
+   "score": 467,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8001FF1C.gpu.c",
+   "bin": "slus",
+   "insns": 550
+  },
+  {
+   "func": "func_800436F8",
+   "score": 475,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800436F8.gpu.c",
+   "bin": "civ2",
+   "insns": 518
+  },
+  {
+   "func": "func_800B80B0",
+   "score": 481,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B80B0.gpu.c",
+   "bin": "civ2",
+   "insns": 536
+  },
+  {
+   "func": "func_8008CA58",
+   "score": 498,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8008CA58.gpu.c",
+   "bin": "civ2",
+   "insns": 553
+  },
+  {
+   "func": "func_800C0C80",
+   "score": 502,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C0C80.gpu.c",
+   "bin": "civ2",
+   "insns": 526
+  },
+  {
+   "func": "func_80044824",
+   "score": 503,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80044824.gpu.c",
+   "bin": "civ2",
+   "insns": 518
+  },
+  {
+   "func": "func_80042E98",
+   "score": 509,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80042E98.gpu.c",
+   "bin": "civ2",
+   "insns": 536
+  },
+  {
+   "func": "func_80062E08",
+   "score": 512,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80062E08.gpu.c",
+   "bin": "civ2",
+   "insns": 537
+  },
+  {
+   "func": "func_800C4FE4",
+   "score": 516,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800C4FE4.gpu.c",
+   "bin": "civ2",
+   "insns": 561
+  },
+  {
+   "func": "func_800BBDAC",
+   "score": 521,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800BBDAC.gpu.c",
+   "bin": "civ2",
+   "insns": 534
+  },
+  {
+   "func": "func_8005923C",
+   "score": 549,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8005923C.gpu.c",
+   "bin": "civ2",
+   "insns": 586
+  },
+  {
+   "func": "func_8008EA50",
+   "score": 584,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/manual50/func_8008EA50.c",
+   "bin": "civ2",
+   "insns": 611
+  },
+  {
+   "func": "func_8006C4F8",
+   "score": 586,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8006C4F8.gpu.c",
+   "bin": "civ2",
+   "insns": 627
+  },
+  {
+   "func": "func_800B9A64",
+   "score": 600,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800B9A64.gpu.c",
+   "bin": "civ2",
+   "insns": 624
+  },
+  {
+   "func": "func_80071C3C",
+   "score": 639,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80071C3C.gpu.c",
+   "bin": "civ2",
+   "insns": 682
+  },
+  {
+   "func": "func_800A64A8",
+   "score": 703,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800A64A8.pinned.c",
+   "bin": "civ2",
+   "insns": 746
+  },
+  {
+   "func": "func_800A067C",
+   "score": 710,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800A067C.gpu.c",
+   "bin": "civ2",
+   "insns": 783
+  },
+  {
+   "func": "func_800AB5C4",
+   "score": 738,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800AB5C4.gpu.c",
+   "bin": "civ2",
+   "insns": 813
+  },
+  {
+   "func": "func_800C3B5C",
+   "score": 789,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800C3B5C.gpu.c",
+   "bin": "civ2",
+   "insns": 853
+  },
+  {
+   "func": "func_800A4BC0",
+   "score": 801,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800A4BC0.pinned.c",
+   "bin": "civ2",
+   "insns": 992
+  },
+  {
+   "func": "func_80073FD4",
+   "score": 815,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80073FD4.gpu.c",
+   "bin": "civ2",
+   "insns": 866
+  },
+  {
+   "func": "func_80026044",
+   "score": 837,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/manual50/func_80026044.c",
+   "bin": "slus",
+   "insns": 938
+  },
+  {
+   "func": "func_800BAD58",
+   "score": 852,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_800BAD58.pinned.c",
+   "bin": "civ2",
+   "insns": 894
+  },
+  {
+   "func": "func_80099AC4",
+   "score": 857,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_80099AC4.gpu.c",
+   "bin": "civ2",
+   "insns": 922
+  },
+  {
+   "func": "func_8004CE60",
+   "score": 867,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_8004CE60.gpu.c",
+   "bin": "civ2",
+   "insns": 949
+  },
+  {
+   "func": "func_800A9678",
+   "score": 999,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800A9678.gpu.c",
+   "bin": "civ2",
+   "insns": 1020
+  },
+  {
+   "func": "func_800CC530",
+   "score": 1006,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/best/func_800CC530.gpu.c",
+   "bin": "civ2",
+   "insns": 1056
+  },
+  {
+   "func": "func_8002E7F4",
+   "score": 1097,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8002E7F4.gpu.c",
+   "bin": "civ2",
+   "insns": 1207
+  },
+  {
+   "func": "func_800CF0C4",
+   "score": 1392,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_800CF0C4.gpu.c",
+   "bin": "civ2",
+   "insns": 1457
+  },
+  {
+   "func": "func_80035A28",
+   "score": 1476,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/manual50/func_80035A28.c",
+   "bin": "civ2",
+   "insns": 1512
+  },
+  {
+   "func": "func_80033750",
+   "score": 1637,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_80033750.gpu.c",
+   "bin": "civ2",
+   "insns": 1649
+  },
+  {
+   "func": "func_8009D430",
+   "score": 1640,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8009D430.gpu.c",
+   "bin": "civ2",
+   "insns": 1696
+  },
+  {
+   "func": "func_8002B8D8",
+   "score": 2767,
+   "opt": "-O1 -G8",
+   "file": "gpu_out/autopin_drafts/func_8002B8D8.pinned.c",
+   "bin": "civ2",
+   "insns": 2882
+  },
+  {
+   "func": "func_8004EFA0",
+   "score": 3012,
+   "opt": "-O2 -G8",
+   "file": "gpu_out/best/func_8004EFA0.gpu.c",
+   "bin": "civ2",
+   "insns": 3102
+  }
+ ],
+ "unscored": [
+  "func_800147A4",
+  "func_80017F08",
+  "func_80041CC4",
+  "func_80046774",
+  "func_80047988",
+  "func_80049918",
+  "func_8004A1A4",
+  "func_80053490",
+  "func_80066B78",
+  "func_8006E33C",
+  "func_8007DC6C",
+  "func_80088D70",
+  "func_8008D4C8",
+  "func_80096DAC",
+  "func_800AED30",
+  "func_800BEB60",
+  "func_800D5654"
+ ],
+ "nobin": [],
+ "nodraft": [
+  {
+   "func": "func_800E032C",
+   "bin": "civ2",
+   "insns": 9
+  },
+  {
+   "func": "func_800E028C",
+   "bin": "civ2",
+   "insns": 12
+  },
+  {
+   "func": "func_800E02BC",
+   "bin": "civ2",
+   "insns": 14
+  },
+  {
+   "func": "func_800E02F4",
+   "bin": "civ2",
+   "insns": 14
+  },
+  {
+   "func": "func_800CB094",
+   "bin": "civ2",
+   "insns": 23
+  },
+  {
+   "func": "func_800B9840",
+   "bin": "civ2",
+   "insns": 24
+  },
+  {
+   "func": "func_80027E60",
+   "bin": "slus",
+   "insns": 25
+  },
+  {
+   "func": "func_80092A2C",
+   "bin": "civ2",
+   "insns": 26
+  },
+  {
+   "func": "func_8001C51C",
+   "bin": "slus",
+   "insns": 27
+  },
+  {
+   "func": "func_80016AF4",
+   "bin": "civ2",
+   "insns": 30
+  },
+  {
+   "func": "func_8002BCC0",
+   "bin": "slus",
+   "insns": 30
+  },
+  {
+   "func": "func_800B3FE4",
+   "bin": "civ2",
+   "insns": 32
+  },
+  {
+   "func": "func_8001416C",
+   "bin": "civ2",
+   "insns": 37
+  },
+  {
+   "func": "func_8002B45C",
+   "bin": "slus",
+   "insns": 37
+  },
+  {
+   "func": "func_80091530",
+   "bin": "civ2",
+   "insns": 38
+  },
+  {
+   "func": "func_800A36C4",
+   "bin": "civ2",
+   "insns": 38
+  },
+  {
+   "func": "func_8001EC20",
+   "bin": "slus",
+   "insns": 40
+  },
+  {
+   "func": "func_80077E04",
+   "bin": "civ2",
+   "insns": 40
+  },
+  {
+   "func": "func_80014200",
+   "bin": "civ2",
+   "insns": 41
+  },
+  {
+   "func": "func_80018878",
+   "bin": "slus",
+   "insns": 41
+  },
+  {
+   "func": "func_80042554",
+   "bin": "civ2",
+   "insns": 41
+  },
+  {
+   "func": "func_800C2198",
+   "bin": "civ2",
+   "insns": 42
+  },
+  {
+   "func": "func_800C3AB4",
+   "bin": "civ2",
+   "insns": 42
+  },
+  {
+   "func": "func_8001B378",
+   "bin": "slus",
+   "insns": 44
+  },
+  {
+   "func": "func_80084B84",
+   "bin": "civ2",
+   "insns": 44
+  },
+  {
+   "func": "func_800C0BC8",
+   "bin": "civ2",
+   "insns": 46
+  },
+  {
+   "func": "func_800C6F8C",
+   "bin": "civ2",
+   "insns": 48
+  },
+  {
+   "func": "func_80013F50",
+   "bin": "civ2",
+   "insns": 49
+  },
+  {
+   "func": "func_800BBCE8",
+   "bin": "civ2",
+   "insns": 49
+  },
+  {
+   "func": "func_80014340",
+   "bin": "civ2",
+   "insns": 51
+  },
+  {
+   "func": "func_800BC964",
+   "bin": "civ2",
+   "insns": 51
+  },
+  {
+   "func": "func_800BEA94",
+   "bin": "civ2",
+   "insns": 51
+  },
+  {
+   "func": "func_80092E04",
+   "bin": "civ2",
+   "insns": 52
+  },
+  {
+   "func": "func_80094CF8",
+   "bin": "civ2",
+   "insns": 52
+  },
+  {
+   "func": "func_80096C74",
+   "bin": "civ2",
+   "insns": 53
+  },
+  {
+   "func": "func_8009BA3C",
+   "bin": "civ2",
+   "insns": 54
+  },
+  {
+   "func": "func_80025CDC",
+   "bin": "slus",
+   "insns": 55
+  },
+  {
+   "func": "func_80094F00",
+   "bin": "civ2",
+   "insns": 56
+  },
+  {
+   "func": "func_80090D5C",
+   "bin": "civ2",
+   "insns": 57
+  },
+  {
+   "func": "func_80090E40",
+   "bin": "civ2",
+   "insns": 57
+  },
+  {
+   "func": "func_8001C588",
+   "bin": "slus",
+   "insns": 58
+  },
+  {
+   "func": "func_80094BD4",
+   "bin": "civ2",
+   "insns": 58
+  },
+  {
+   "func": "func_80019028",
+   "bin": "slus",
+   "insns": 60
+  },
+  {
+   "func": "func_8002C14C",
+   "bin": "slus",
+   "insns": 60
+  },
+  {
+   "func": "func_8002C23C",
+   "bin": "slus",
+   "insns": 60
+  },
+  {
+   "func": "func_80019B9C",
+   "bin": "slus",
+   "insns": 62
+  },
+  {
+   "func": "func_8002BDDC",
+   "bin": "slus",
+   "insns": 62
+  },
+  {
+   "func": "func_800E065C",
+   "bin": "civ2",
+   "insns": 62
+  },
+  {
+   "func": "func_800A8808",
+   "bin": "civ2",
+   "insns": 63
+  },
+  {
+   "func": "func_800DD908",
+   "bin": "civ2",
+   "insns": 63
+  },
+  {
+   "func": "func_8002BED4",
+   "bin": "slus",
+   "insns": 64
+  },
+  {
+   "func": "func_8001C1D4",
+   "bin": "slus",
+   "insns": 65
+  },
+  {
+   "func": "func_80019C94",
+   "bin": "slus",
+   "insns": 66
+  },
+  {
+   "func": "func_800B8910",
+   "bin": "civ2",
+   "insns": 68
+  },
+  {
+   "func": "func_800DF23C",
+   "bin": "civ2",
+   "insns": 69
+  },
+  {
+   "func": "func_800C77EC",
+   "bin": "civ2",
+   "insns": 70
+  },
+  {
+   "func": "func_8001C670",
+   "bin": "slus",
+   "insns": 71
+  },
+  {
+   "func": "func_800CEF5C",
+   "bin": "civ2",
+   "insns": 71
+  },
+  {
+   "func": "func_800A7880",
+   "bin": "civ2",
+   "insns": 72
+  },
+  {
+   "func": "func_80095AD4",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_800CB988",
+   "bin": "civ2",
+   "insns": 74
+  },
+  {
+   "func": "func_8001A924",
+   "bin": "slus",
+   "insns": 77
+  },
+  {
+   "func": "func_800B9010",
+   "bin": "civ2",
+   "insns": 79
+  },
+  {
+   "func": "func_800B918C",
+   "bin": "civ2",
+   "insns": 79
+  },
+  {
+   "func": "func_80019270",
+   "bin": "slus",
+   "insns": 82
+  },
+  {
+   "func": "func_80019118",
+   "bin": "slus",
+   "insns": 86
+  },
+  {
+   "func": "func_8002B300",
+   "bin": "slus",
+   "insns": 87
+  },
+  {
+   "func": "func_8006DF00",
+   "bin": "civ2",
+   "insns": 87
+  },
+  {
+   "func": "func_800207EC",
+   "bin": "slus",
+   "insns": 91
+  },
+  {
+   "func": "func_80027EC4",
+   "bin": "slus",
+   "insns": 91
+  },
+  {
+   "func": "func_8002A87C",
+   "bin": "slus",
+   "insns": 91
+  },
+  {
+   "func": "func_80019A24",
+   "bin": "slus",
+   "insns": 94
+  },
+  {
+   "func": "func_800198A4",
+   "bin": "slus",
+   "insns": 96
+  },
+  {
+   "func": "func_80020990",
+   "bin": "slus",
+   "insns": 96
+  },
+  {
+   "func": "func_8002AA20",
+   "bin": "slus",
+   "insns": 98
+  },
+  {
+   "func": "func_800708C4",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_8007ED08",
+   "bin": "civ2",
+   "insns": 99
+  },
+  {
+   "func": "func_8001A004",
+   "bin": "slus",
+   "insns": 101
+  },
+  {
+   "func": "func_800962D0",
+   "bin": "civ2",
+   "insns": 101
+  },
+  {
+   "func": "func_8001E8E8",
+   "bin": "slus",
+   "insns": 102
+  },
+  {
+   "func": "func_800C658C",
+   "bin": "civ2",
+   "insns": 103
+  },
+  {
+   "func": "func_8001BAFC",
+   "bin": "slus",
+   "insns": 113
+  },
+  {
+   "func": "func_8007CF34",
+   "bin": "civ2",
+   "insns": 119
+  },
+  {
+   "func": "func_8001D1A4",
+   "bin": "slus",
+   "insns": 128
+  },
+  {
+   "func": "func_8001D9A0",
+   "bin": "slus",
+   "insns": 129
+  },
+  {
+   "func": "func_80025DB8",
+   "bin": "slus",
+   "insns": 134
+  },
+  {
+   "func": "func_80020B10",
+   "bin": "slus",
+   "insns": 135
+  },
+  {
+   "func": "func_800B4090",
+   "bin": "civ2",
+   "insns": 137
+  },
+  {
+   "func": "func_800A3CBC",
+   "bin": "civ2",
+   "insns": 140
+  },
+  {
+   "func": "func_800269A0",
+   "bin": "civ2",
+   "insns": 144
+  },
+  {
+   "func": "func_800E0418",
+   "bin": "civ2",
+   "insns": 145
+  },
+  {
+   "func": "func_800305B0",
+   "bin": "civ2",
+   "insns": 152
+  },
+  {
+   "func": "func_800243BC",
+   "bin": "slus",
+   "insns": 155
+  },
+  {
+   "func": "func_800A8D24",
+   "bin": "civ2",
+   "insns": 156
+  },
+  {
+   "func": "func_800DFA14",
+   "bin": "civ2",
+   "insns": 157
+  },
+  {
+   "func": "func_80042C10",
+   "bin": "civ2",
+   "insns": 162
+  },
+  {
+   "func": "func_800D4D0C",
+   "bin": "civ2",
+   "insns": 164
+  },
+  {
+   "func": "func_800AB32C",
+   "bin": "civ2",
+   "insns": 166
+  },
+  {
+   "func": "func_800234F8",
+   "bin": "slus",
+   "insns": 172
+  },
+  {
+   "func": "func_800DFC88",
+   "bin": "civ2",
+   "insns": 172
+  },
+  {
+   "func": "func_800B48C8",
+   "bin": "civ2",
+   "insns": 173
+  },
+  {
+   "func": "func_80029478",
+   "bin": "slus",
+   "insns": 174
+  },
+  {
+   "func": "func_8007154C",
+   "bin": "civ2",
+   "insns": 183
+  },
+  {
+   "func": "func_8006967C",
+   "bin": "civ2",
+   "insns": 185
+  },
+  {
+   "func": "func_8006125C",
+   "bin": "civ2",
+   "insns": 187
+  },
+  {
+   "func": "func_8001A354",
+   "bin": "slus",
+   "insns": 189
+  },
+  {
+   "func": "func_80021E04",
+   "bin": "slus",
+   "insns": 191
+  },
+  {
+   "func": "func_800A5C28",
+   "bin": "civ2",
+   "insns": 201
+  },
+  {
+   "func": "func_800A1648",
+   "bin": "civ2",
+   "insns": 204
+  },
+  {
+   "func": "func_800425F8",
+   "bin": "civ2",
+   "insns": 208
+  },
+  {
+   "func": "func_800D2AD0",
+   "bin": "civ2",
+   "insns": 208
+  },
+  {
+   "func": "func_8001DCD4",
+   "bin": "slus",
+   "insns": 209
+  },
+  {
+   "func": "func_8001E330",
+   "bin": "slus",
+   "insns": 210
+  },
+  {
+   "func": "func_800735DC",
+   "bin": "civ2",
+   "insns": 210
+  },
+  {
+   "func": "func_8004E188",
+   "bin": "civ2",
+   "insns": 214
+  },
+  {
+   "func": "func_800DCF0C",
+   "bin": "civ2",
+   "insns": 214
+  },
+  {
+   "func": "func_800DDA04",
+   "bin": "civ2",
+   "insns": 217
+  },
+  {
+   "func": "func_800A74AC",
+   "bin": "civ2",
+   "insns": 220
+  },
+  {
+   "func": "func_80093814",
+   "bin": "civ2",
+   "insns": 221
+  },
+  {
+   "func": "func_800DCB78",
+   "bin": "civ2",
+   "insns": 229
+  },
+  {
+   "func": "func_800700FC",
+   "bin": "civ2",
+   "insns": 232
+  },
+  {
+   "func": "func_800A2CD0",
+   "bin": "civ2",
+   "insns": 232
+  },
+  {
+   "func": "func_800440A4",
+   "bin": "civ2",
+   "insns": 235
+  },
+  {
+   "func": "func_800BA43C",
+   "bin": "civ2",
+   "insns": 235
+  },
+  {
+   "func": "func_800D39EC",
+   "bin": "civ2",
+   "insns": 236
+  },
+  {
+   "func": "func_800A79A0",
+   "bin": "civ2",
+   "insns": 253
+  },
+  {
+   "func": "func_8006F828",
+   "bin": "civ2",
+   "insns": 260
+  },
+  {
+   "func": "func_8004C1CC",
+   "bin": "civ2",
+   "insns": 261
+  },
+  {
+   "func": "func_8001D300",
+   "bin": "civ2",
+   "insns": 264
+  },
+  {
+   "func": "func_800752E8",
+   "bin": "civ2",
+   "insns": 267
+  },
+  {
+   "func": "func_8002A958",
+   "bin": "civ2",
+   "insns": 271
+  },
+  {
+   "func": "func_800858C0",
+   "bin": "civ2",
+   "insns": 271
+  },
+  {
+   "func": "func_800ADC40",
+   "bin": "civ2",
+   "insns": 290
+  },
+  {
+   "func": "func_800CC03C",
+   "bin": "civ2",
+   "insns": 293
+  },
+  {
+   "func": "func_800DC3CC",
+   "bin": "civ2",
+   "insns": 296
+  },
+  {
+   "func": "func_800C60E4",
+   "bin": "civ2",
+   "insns": 298
+  },
+  {
+   "func": "func_8006FC38",
+   "bin": "civ2",
+   "insns": 305
+  },
+  {
+   "func": "func_800991C8",
+   "bin": "civ2",
+   "insns": 311
+  },
+  {
+   "func": "func_8007C810",
+   "bin": "civ2",
+   "insns": 313
+  },
+  {
+   "func": "func_80060D48",
+   "bin": "civ2",
+   "insns": 325
+  },
+  {
+   "func": "func_800C1748",
+   "bin": "civ2",
+   "insns": 326
+  },
+  {
+   "func": "func_800CD5B0",
+   "bin": "civ2",
+   "insns": 329
+  },
+  {
+   "func": "func_800D2E10",
+   "bin": "civ2",
+   "insns": 329
+  },
+  {
+   "func": "func_80022FD0",
+   "bin": "slus",
+   "insns": 330
+  },
+  {
+   "func": "func_8007AE08",
+   "bin": "civ2",
+   "insns": 331
+  },
+  {
+   "func": "func_800A1B74",
+   "bin": "civ2",
+   "insns": 334
+  },
+  {
+   "func": "func_800A5F4C",
+   "bin": "civ2",
+   "insns": 343
+  },
+  {
+   "func": "func_8005ACB0",
+   "bin": "civ2",
+   "insns": 362
+  },
+  {
+   "func": "func_800966C0",
+   "bin": "civ2",
+   "insns": 363
+  },
+  {
+   "func": "func_8004E4E0",
+   "bin": "civ2",
+   "insns": 365
+  },
+  {
+   "func": "func_8005A6FC",
+   "bin": "civ2",
+   "insns": 365
+  },
+  {
+   "func": "func_80077EFC",
+   "bin": "civ2",
+   "insns": 366
+  },
+  {
+   "func": "func_80090674",
+   "bin": "civ2",
+   "insns": 378
+  },
+  {
+   "func": "func_80076EDC",
+   "bin": "civ2",
+   "insns": 382
+  },
+  {
+   "func": "func_8002B674",
+   "bin": "slus",
+   "insns": 403
+  },
+  {
+   "func": "func_800C7088",
+   "bin": "civ2",
+   "insns": 414
+  },
+  {
+   "func": "func_80035384",
+   "bin": "civ2",
+   "insns": 425
+  },
+  {
+   "func": "func_80060698",
+   "bin": "civ2",
+   "insns": 428
+  },
+  {
+   "func": "func_8008E2D0",
+   "bin": "civ2",
+   "insns": 432
+  },
+  {
+   "func": "func_8001CA78",
+   "bin": "civ2",
+   "insns": 436
+  },
+  {
+   "func": "func_800C03E4",
+   "bin": "civ2",
+   "insns": 448
+  },
+  {
+   "func": "func_800C8810",
+   "bin": "civ2",
+   "insns": 450
+  },
+  {
+   "func": "func_800866B0",
+   "bin": "civ2",
+   "insns": 458
+  },
+  {
+   "func": "func_800A403C",
+   "bin": "civ2",
+   "insns": 493
+  },
+  {
+   "func": "func_80048F5C",
+   "bin": "civ2",
+   "insns": 496
+  },
+  {
+   "func": "func_80080A24",
+   "bin": "civ2",
+   "insns": 508
+  },
+  {
+   "func": "func_800766C8",
+   "bin": "civ2",
+   "insns": 509
+  },
+  {
+   "func": "func_8006632C",
+   "bin": "civ2",
+   "insns": 531
+  },
+  {
+   "func": "func_80016250",
+   "bin": "civ2",
+   "insns": 553
+  },
+  {
+   "func": "func_8005EE8C",
+   "bin": "civ2",
+   "insns": 558
+  },
+  {
+   "func": "func_800CA108",
+   "bin": "civ2",
+   "insns": 560
+  },
+  {
+   "func": "func_800C92A0",
+   "bin": "civ2",
+   "insns": 581
+  },
+  {
+   "func": "func_800AF6E0",
+   "bin": "civ2",
+   "insns": 607
+  },
+  {
+   "func": "func_800B6434",
+   "bin": "civ2",
+   "insns": 665
+  },
+  {
+   "func": "func_80072B6C",
+   "bin": "civ2",
+   "insns": 668
+  },
+  {
+   "func": "func_8008D840",
+   "bin": "civ2",
+   "insns": 676
+  },
+  {
+   "func": "func_80026EA8",
+   "bin": "civ2",
+   "insns": 710
+  },
+  {
+   "func": "func_8006ECFC",
+   "bin": "civ2",
+   "insns": 715
+  },
+  {
+   "func": "func_80075B48",
+   "bin": "civ2",
+   "insns": 736
+  },
+  {
+   "func": "func_80021274",
+   "bin": "slus",
+   "insns": 740
+  },
+  {
+   "func": "func_800DB004",
+   "bin": "civ2",
+   "insns": 743
+  },
+  {
+   "func": "func_80079F64",
+   "bin": "civ2",
+   "insns": 747
+  },
+  {
+   "func": "func_800AC394",
+   "bin": "civ2",
+   "insns": 799
+  },
+  {
+   "func": "func_800B32F4",
+   "bin": "civ2",
+   "insns": 828
+  },
+  {
+   "func": "func_800B4E44",
+   "bin": "civ2",
+   "insns": 831
+  },
+  {
+   "func": "func_8006CECC",
+   "bin": "civ2",
+   "insns": 936
+  },
+  {
+   "func": "func_800B6EA0",
+   "bin": "civ2",
+   "insns": 938
+  },
+  {
+   "func": "func_8007F98C",
+   "bin": "civ2",
+   "insns": 982
+  },
+  {
+   "func": "func_8006869C",
+   "bin": "civ2",
+   "insns": 1014
+  },
+  {
+   "func": "func_800BD870",
+   "bin": "civ2",
+   "insns": 1060
+  },
+  {
+   "func": "func_80052018",
+   "bin": "civ2",
+   "insns": 1310
+  },
+  {
+   "func": "func_800D62CC",
+   "bin": "civ2",
+   "insns": 1318
+  },
+  {
+   "func": "func_800D1598",
+   "bin": "civ2",
+   "insns": 1358
+  },
+  {
+   "func": "func_80061548",
+   "bin": "civ2",
+   "insns": 1411
+  },
+  {
+   "func": "func_800784B4",
+   "bin": "civ2",
+   "insns": 1438
+  },
+  {
+   "func": "func_800C2364",
+   "bin": "civ2",
+   "insns": 1492
+  },
+  {
+   "func": "func_80086DD8",
+   "bin": "civ2",
+   "insns": 1644
+  },
+  {
+   "func": "func_800279C0",
+   "bin": "civ2",
+   "insns": 2255
+  },
+  {
+   "func": "func_8005BEA8",
+   "bin": "civ2",
+   "insns": 2286
+  },
+  {
+   "func": "func_8006366C",
+   "bin": "civ2",
+   "insns": 2635
+  },
+  {
+   "func": "func_80019A0C",
+   "bin": "civ2",
+   "insns": 2646
+  },
+  {
+   "func": "func_80089D20",
+   "bin": "civ2",
+   "insns": 2651
+  },
+  {
+   "func": "func_80030810",
+   "bin": "civ2",
+   "insns": 3024
+  },
+  {
+   "func": "func_80081214",
+   "bin": "civ2",
+   "insns": 3676
+  },
+  {
+   "func": "func_80054584",
+   "bin": "civ2",
+   "insns": 4910
+  },
+  {
+   "func": "func_8001E974",
+   "bin": "civ2",
+   "insns": 7694
+  },
+  {
+   "func": "func_800371C8",
+   "bin": "civ2",
+   "insns": 10865
+  }
+ ],
+ "skippedNoname": []
+}
