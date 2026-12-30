@@ -1395,7 +1395,7 @@ void func_80045CA0() {
     void * func_800A26F8();
     void func_800A28D0();
     void func_800A28F0();
-    M2C_UNK func_800A29BC(); /* extern */
+    void func_800A29BC();
     void func_800A2A68();
     void func_800A83A4();
     s32 func_800A83F0();
