@@ -3604,7 +3604,7 @@ void func_8007D5B4(s32 arg0, s32 arg1) {
 
 
 s32 func_8007D62C(s32 arg0, s32 arg1) {
-    s32 func_80098404(s32, s32);
+    s32 func_80098404();
     s32 func_8007D464();
     s32 var_s3;
     s32 var_s2;
@@ -7483,7 +7483,7 @@ s32 func_80098848(arg0, arg1)
     s32 arg0;
     s32 arg1;
 {
-    u32 func_80098404();
+    s32 func_80098404();
     s32 func_800985A4();
     if ((func_800985A4(arg0, arg1) & 0x42) == 2) {
         return func_80098404(arg0, arg1);
@@ -7492,7 +7492,7 @@ s32 func_80098848(arg0, arg1)
 }
 
 s32 func_80098898(s32 arg0, s32 arg1) {
-    u32 func_80098404();
+    s32 func_80098404();
     s32 func_800985A4();
     if ((func_800985A4(arg0, arg1) & 0x42) == 0x42) {
         return func_80098404(arg0, arg1);
@@ -7501,7 +7501,7 @@ s32 func_80098898(s32 arg0, s32 arg1) {
 }
 
 s32 func_800988E8(s32 arg0, s32 arg1) {
-    u32 func_80098404();
+    s32 func_80098404();
     s32 func_800985A4();
     s32 res;
 
