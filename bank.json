@@ -124,6 +124,11 @@
   "code": "void func_80019D9C(void) {\n    void *memcpy();\n    extern u8 D_8012A038;\n    extern void func_8001B608(void *arg0, s32 arg1);\n    extern s32 CdGetToc(void *arg0);\n    func_8001B608(&D_8012A038, 0x60);\n    CdGetToc(&D_8012A038);\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_8001A1B8": {
+  "bin": "slus",
+  "code": "void func_8001A1B8(void) {\n    void *memcpy();\n    extern void func_8001B648(void);\n    extern void ClearImage(s16 *arg0, s32 arg1, s32 arg2, s32 arg3);\n    extern void DrawSync(s32 arg0);\n    s16 temp_sp[4];\n\n    func_8001B648();\n    temp_sp[0] = 0;\n    temp_sp[1] = 0;\n    temp_sp[2] = 0x280;\n    temp_sp[3] = 0xF0;\n    ClearImage(&temp_sp[0], 0, 0, 0);\n    DrawSync(0);\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8001B074": {
   "bin": "slus",
   "code": "void func_8001B074(void *arg0, void *arg1, s32 arg2) {\n    void *memcpy();\n    register s32 temp_v1 __asm__(\"$3\");\n\n    temp_v1 = arg2 * 36;\n    __asm__ volatile(\"addu %0,%0,%2\" : \"=r\"(temp_v1) : \"0\"(temp_v1), \"r\"((s32)arg0));\n    M2C_FIELD(temp_v1, s32 *, 0) = (M2C_FIELD(arg1, u16 *, 0) & 3) << 24;\n    M2C_FIELD(temp_v1, u16 *, 0xC) = M2C_FIELD(arg1, u16 *, 0x42);\n    M2C_FIELD(temp_v1, u16 *, 0x10) = M2C_FIELD(arg1, u16 *, 2);\n    M2C_FIELD(temp_v1, u16 *, 0x12) = M2C_FIELD(arg1, u16 *, 0x22);\n    M2C_FIELD(temp_v1, u8 *, 0x14) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x15) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x16) = 0x80;\n    M2C_FIELD(temp_v1, s16 *, 0x18) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1A) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1C) = 0x1000;\n    M2C_FIELD(temp_v1, s16 *, 0x1E) = 0x1000;\n    M2C_FIELD(temp_v1, s32 *, 0x20) = 0;\n}\n",
@@ -1737,6 +1742,11 @@
  "func_800D0814": {
   "bin": "civ2",
   "code": "void func_800D0814(s32 arg0) {\n    void *memcpy();\n    extern void func_800CB020(s32 arg0, s32 arg1);\n    s32 temp_s0;\n\n    temp_s0 = arg0 + 0x228;\n    func_800CB020(temp_s0, 1);\n    func_800CB020(temp_s0, 3);\n    func_800CB020(temp_s0, 4);\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_800D085C": {
+  "bin": "civ2",
+  "code": "void func_800D085C(s32 arg0) {\n    void *memcpy();\n    extern void func_800D0814(s32 arg0);\n    extern void func_800D07F0(s32 arg0);\n    s32 temp_s0;\n\n    temp_s0 = arg0;\n    func_800D0814(arg0);\n    func_800D07F0(temp_s0);\n}\n",
   "opt": "-O1 -G8"
  },
  "func_800D1404": {
