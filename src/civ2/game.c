@@ -15448,7 +15448,7 @@ void func_800D8AE8(s32 arg0, s32 arg1, s32 arg2) {
 
 void func_800D8B4C() {
     void *memcpy();
-    void func_800D0984(void *arg0, M2C_UNK arg1);
+    void func_800D0984();
     M2C_UNK func_800F8530(M2C_UNK *, M2C_UNK);
     M2C_UNK func_800FB448(void *, M2C_UNK);
     extern M2C_UNK D_80121BF8;
