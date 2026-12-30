@@ -54,6 +54,11 @@
   "code": "void func_80016AF4(s32 arg0) {\n    void *memcpy();\n    extern s32 *D_80158864;\n    s32 temp_v1;\n    s32 temp_a1;\n\n    if (arg0 >= 0) {\n        if (arg0 != 0) {\n            temp_v1 = (s32)D_80158864;\n            do {\n                M2C_FIELD((void *)temp_v1, s32 *, 0x34) += 0x4000000;\n                arg0 -= 1;\n            } while (arg0 != 0);\n        }\n    } else {\n        temp_a1 = (s32)D_80158864;\n        do {\n            temp_v1 = M2C_FIELD((void *)temp_a1, s32 *, 0x34);\n            if (0x3FFFFFFU < (u32)temp_v1) {\n                M2C_FIELD((void *)temp_a1, s32 *, 0x34) = temp_v1 + 0xFC000000;\n            }\n            arg0 += 1;\n        } while (arg0 != 0);\n    }\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800185CC": {
+  "bin": "slus",
+  "code": "void func_800185CC(s32 arg0) {\n    void *memcpy();\n    extern s32 CdControl(s32 arg0, s32 arg1, s32 arg2);\n    extern s32 VSync(s32 arg0);\n    extern s32 CdRead2(s32 arg0);\n    s32 temp_s0;\n    u8 temp_sp[8];\n\n    temp_s0 = arg0;\nloop_1:\n    while (CdControl(2, temp_s0, 0) == 0) {\n    }\n    temp_sp[0] = 0;\n    while (CdControl(0xE, (s32)temp_sp, 0) == 0) {\n    }\n    VSync(3);\n    if (CdRead2(0x160) == 0) {\n        goto loop_1;\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_8001B074": {
   "bin": "slus",
   "code": "void func_8001B074(void *arg0, void *arg1, s32 arg2) {\n    void *memcpy();\n    register s32 temp_v1 __asm__(\"$3\");\n\n    temp_v1 = arg2 * 36;\n    __asm__ volatile(\"addu %0,%0,%2\" : \"=r\"(temp_v1) : \"0\"(temp_v1), \"r\"((s32)arg0));\n    M2C_FIELD(temp_v1, s32 *, 0) = (M2C_FIELD(arg1, u16 *, 0) & 3) << 24;\n    M2C_FIELD(temp_v1, u16 *, 0xC) = M2C_FIELD(arg1, u16 *, 0x42);\n    M2C_FIELD(temp_v1, u16 *, 0x10) = M2C_FIELD(arg1, u16 *, 2);\n    M2C_FIELD(temp_v1, u16 *, 0x12) = M2C_FIELD(arg1, u16 *, 0x22);\n    M2C_FIELD(temp_v1, u8 *, 0x14) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x15) = 0x80;\n    M2C_FIELD(temp_v1, u8 *, 0x16) = 0x80;\n    M2C_FIELD(temp_v1, s16 *, 0x18) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1A) = 0;\n    M2C_FIELD(temp_v1, s16 *, 0x1C) = 0x1000;\n    M2C_FIELD(temp_v1, s16 *, 0x1E) = 0x1000;\n    M2C_FIELD(temp_v1, s32 *, 0x20) = 0;\n}\n",
@@ -174,6 +179,11 @@
   "code": "void func_8002FE7C(void) {\n    void *memcpy();\n}\n",
   "opt": "-O1 -G8"
  },
+ "func_800300F8": {
+  "bin": "civ2",
+  "code": "s32 func_800300F8(s32 arg0) {\n    void *memcpy();\n    extern u8 D_8010D6BA;\n    extern s8 D_8010D28E;\n    extern u8 D_8010D6B8;\n    s32 temp_a0;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    temp_v0 = arg0 * 13;\n    temp_a0 = temp_v0 * 2;\n    temp_v1 = *(&D_8010D6BA + temp_a0);\n    temp_v0 = temp_v1 * 20;\n    temp_v1 = *(&D_8010D28E + temp_v0);\n    if (temp_v1 == 5) {\n        temp_v0 = *(u16 *)(&D_8010D6B8 + temp_a0);\n        if ((temp_v0 & 0x200) != 0) {\n            temp_v1 = 0x15;\n        }\n    }\n    return temp_v1;\n}\n",
+  "opt": "-O1 -G8"
+ },
  "func_80030560": {
   "bin": "civ2",
   "code": "void func_80030560(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {\n    void *memcpy();\n    extern u8 D_8010D6C3;\n    extern u8 D_8010D6C0;\n    extern u8 D_8010D6C6;\n    extern u8 D_8010D6C8;\n    s32 temp_v0;\n\n    temp_v0 = arg0 * 26;\n    *(&D_8010D6C3 + temp_v0) = 0xB;\n    *(&D_8010D6C0 + temp_v0) = arg1;\n    *(s16 *)(&D_8010D6C6 + temp_v0) = arg2;\n    *(s16 *)(&D_8010D6C8 + temp_v0) = arg3;\n}\n",
@@ -242,6 +252,11 @@
  "func_80077D5C": {
   "bin": "civ2",
   "code": "s32 func_80077D5C(s32 arg0) {\n    void *memcpy();\n    extern u8 D_80117A74;\n    return *(&D_80117A74 + arg0 * 0x578) & 1;\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_80077EA4": {
+  "bin": "civ2",
+  "code": "void func_80077EA4(void) {\n    void *memcpy();\n    extern s16 D_8011A3F4;\n    extern s16 D_8011A3F6;\n    extern u8 D_8011A40E;\n    extern u8 D_8011A426;\n    s32 temp_a0;\n    s32 temp_a1;\n    s32 temp_v0;\n    s32 temp_v1;\n\n    D_8011A3F4 = 0;\n    temp_a0 = 0;\n    temp_a1 = (s32)&D_8011A3F6;\n    do {\n        temp_v0 = temp_a0 << 1;\n        temp_v1 = temp_v0 + temp_a1;\n        *(s16 *)temp_v1 = 0;\n        *(&D_8011A40E + temp_a0) = 0;\n        temp_v0 += temp_a0;\n        temp_v0 <<= 3;\n        *(&D_8011A426 + temp_v0) = 0;\n        temp_a0 += 1;\n    } while (temp_a0 < 12);\n}\n",
   "opt": "-O1 -G8"
  },
  "func_8007B334": {
@@ -777,6 +792,11 @@
  "func_800CAF0C": {
   "bin": "civ2",
   "code": "void func_800CAF0C(void *arg0, s32 arg1) {\n    void *memcpy();\n    extern void __builtin_delete(void *arg);\n    arg1 &= 1;\n    if (arg1 != 0) {\n        __builtin_delete(arg0);\n    }\n}\n",
+  "opt": "-O1 -G8"
+ },
+ "func_800CAF3C": {
+  "bin": "civ2",
+  "code": "void func_800CAF3C(void *arg0, s32 arg1) {\n    void *memcpy();\n    s32 temp_t0;\n    s32 temp_a3;\n    s32 temp_v0;\n    s32 temp_v1;\n    s32 temp_a0;\n    s32 temp_a1;\n    s32 temp_a2;\n\n    temp_t0 = (s32)arg0;\n    temp_a3 = arg1;\n    while (temp_a3 < M2C_FIELD(temp_t0, s32 *, 0xC80) - 1) {\n        temp_v0 = (temp_a3 << 4) + temp_t0;\n        temp_v1 = M2C_FIELD(temp_v0, s32 *, 0x10);\n        temp_a0 = M2C_FIELD(temp_v0, s32 *, 0x14);\n        temp_a1 = M2C_FIELD(temp_v0, s32 *, 0x18);\n        temp_a2 = M2C_FIELD(temp_v0, s32 *, 0x1C);\n        M2C_FIELD(temp_v0, s32 *, 0) = temp_v1;\n        M2C_FIELD(temp_v0, s32 *, 4) = temp_a0;\n        M2C_FIELD(temp_v0, s32 *, 8) = temp_a1;\n        M2C_FIELD(temp_v0, s32 *, 0xC) = temp_a2;\n        temp_a3 += 1;\n    }\n    M2C_FIELD(temp_t0, s32 *, 0xC80) -= 1;\n}\n",
   "opt": "-O1 -G8"
  },
  "func_800CAF9C": {
