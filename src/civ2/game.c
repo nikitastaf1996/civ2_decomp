@@ -1717,7 +1717,30 @@ INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80052018);
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80053490);
 
-INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_8005419C);
+void func_8005419C(s32 arg0, M2C_UNK arg1) {
+    void *memcpy();
+    s32 func_80095174(M2C_UNK);                         /* extern */
+    s32 func_800B8AD0(s32 arg0, s32 arg1, s32 arg2, s32 arg3, s32 arg4, s32 arg5, s32 arg6);
+    s32 func_800DEF04(s32 arg0, s32 arg1);
+    M2C_UNK func_800E1E94(M2C_UNK *, s32);              /* extern */
+    extern u8 D_801176A7;
+    extern u16 D_8011A25A;
+    extern u16 D_8011A390;
+    extern M2C_UNK D_8011FD48;
+    extern M2C_UNK D_80158EF0;
+    M2C_UNK var_a1;
+
+    if (((u8) *(&D_801176A7 + (arg0 * 0x578)) >= 5U) && (!(D_8011A25A & 0x80) || !(D_8011A390 & 1))) {
+        func_800E1E94(&D_8011FD48, func_80095174(arg1));
+        if (func_800DEF04(arg0, 0x18) != 0) {
+            var_a1 = 0x10510;
+            func_800B8AD0(&D_80158EF0, var_a1, 0, 0, 0, 0, 0);
+        } else {
+            var_a1 = 0x105A9;
+            func_800B8AD0(&D_80158EF0, var_a1, 0, 0, 0, 0, 0);
+        }
+    }
+}
 
 INCLUDE_ASM("asm/us/civ2/nonmatchings/game", func_80054294);
 
