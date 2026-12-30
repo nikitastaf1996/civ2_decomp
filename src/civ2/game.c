@@ -795,7 +795,7 @@ void func_8002E5E0(s32 arg0, M2C_UNK arg1, s32 arg2) {
     void *memcpy();
     s32 func_8007B810(s32 arg0, s32 arg1);
     void func_8007CEDC(s32 arg0, s32 arg1);
-    void func_80089484(s32 arg0, s32 arg1);
+    void func_80089484();
     s32 func_80089878(s32 arg0, s32 arg1);
     s32 func_800982F4__func_8002E5E0() __asm__("func_800982F4");
     void func_80098624(s32 arg0, M2C_UNK arg1, s32 arg2);
