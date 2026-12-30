@@ -6,9 +6,9 @@ Both retail PS-X executables on the disc are split, rebuilt from C + assembly, a
 
 | Executable | Role | Retail Size | SHA-1 | Game Functions | PsyQ 4.2 SDK Symbols | Matched C Functions | Total Accounted |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **105 / 208 (50.5%)** | **480 / 583 (82.3%)** |
-| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **897 / 1,427 (62.9%)** | **1,287 / 1,827 (70.4%)** |
-| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **1,002 / 1,635 (61.3%)** | **1,767 / 2,410 (73.3%)** |
+| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **127 / 208 (61.1%)** | **502 / 583 (86.1%)** |
+| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **925 / 1,427 (64.8%)** | **1,315 / 1,827 (72.0%)** |
+| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **1,052 / 1,635 (64.3%)** | **1,817 / 2,410 (75.4%)** |
 
 *(Note: every matched C function is now spliced directly into `src/slus/game.c` and
 `src/civ2/game.c` — including the last three holdouts, whose `.rodata` (a `"+"` string blob
@@ -17,10 +17,15 @@ out of the build; see section 6. Counts are `1,427 - $(grep -c INCLUDE_ASM src/c
 and `208 - $(grep -c INCLUDE_ASM src/slus/game.c)`.)*
 
 **Verified matching bank (2026-12-30): 540 keys** — civ2 467 (450 @-O1 -G8,
-17 @-O2 -G8), slus 73 (all @-O1 -G8). See
+17 @-O2 -G8), slus 73 (all @-O1 -G8). The table counts spliced functions in
+`src/*/game.c` (1,052), including the 540-key hand-verified bank from the
+#847–#1265 campaign (earlier bulk-spliced matches predate the bank); every
+bank key is spliced in. (Commit labels like #1267 count batches/commits, not
+functions: 540 bank keys across 118 labelled match commits, 407 commits
+total in git history.) See
 [docs/matching_progress_bank540.md](docs/matching_progress_bank540.md) for the
-full batch history (#847–#1265), compiler/scheduling lemmas, dead ends,
-parked near-misses, and the current call-graph frontier.
+full batch history, compiler/scheduling lemmas, dead ends, parked
+near-misses, and the current call-graph frontier (61 functions).
 
 ---
 
@@ -67,7 +72,8 @@ To maximize automated byte-for-byte matching before manual decompilation, severa
 
 ### 3b. Remaining Near-Misses (resume here)
 
-**Status of the current pass (civ2 802/1427, SLUS 94/208).** The full 1427-function
+**Status of the current pass (civ2 925/1427, bank 467; SLUS 127/208, bank 73 — see the bank note above and
+[docs/matching_progress_bank540.md](docs/matching_progress_bank540.md)).** The full 1427-function
 draft cache was rebuilt (`gen_m2c_cache.py --force`) and swept in three flag sets
 (`-O1 -G8`, `-O1 -G8 -fschedule-insns -fschedule-insns2`,
 `-O2 -G8 -fno-strength-reduce`): **the raw m2c drafts match nothing exactly** — every

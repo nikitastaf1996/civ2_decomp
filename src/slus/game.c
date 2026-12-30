@@ -109,11 +109,176 @@ void func_8001863C(s32 arg0, M2C_UNK arg1, void *arg2) {
     func_800185CC(arg0);
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_800186E4);
+s32 func_800186E4(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s32 D_80055254;
+    extern s32 D_80055258;
+    extern s32 D_800552A4;
+    extern s32 StGetNext(void *arg0, void *arg1);
+    extern void ClearImage(void *arg0, s32 arg1, s32 arg2, s32 arg3);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    register s32 temp_a0 __asm__("$4");
+    s32 var_sp[4];
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80018878);
+    temp_s2 = arg0;
+    temp_s1 = arg1;
+    temp_s0 = 0x7D0;
+loop:
+    temp_a0 = (s32)&var_sp[2];
+    temp_v0 = StGetNext((void *)temp_a0, &var_sp[3]);
+    if (temp_v0 == 0) {
+        goto success;
+    }
+    temp_s0 -= 1;
+    if (temp_s0 != 0) {
+        goto loop;
+    }
+    __asm__ volatile("" : "=r"(temp_s0) : "0"(temp_s0));
+    temp_v1 = 0;
+    return temp_v1;
+success:
+    temp_v0 = var_sp[3];
+    temp_v0 = *(s32 *)(temp_v0 + 8);
+    temp_v1 = *(s32 *)(temp_s1 + 0xC);
+    temp_v0 = (u32)temp_v0 < (u32)temp_v1;
+    if (temp_v0 == 0) {
+        D_800552A4 = 1;
+    }
+    temp_a0 = var_sp[3];
+    temp_v1 = *(u16 *)(temp_a0 + 0x10);
+    temp_v0 = D_80055254;
+    if (temp_v0 != temp_v1) {
+        goto compute;
+    }
+    temp_v1 = *(u16 *)(temp_a0 + 0x12);
+    temp_v0 = D_80055258;
+    if (temp_v0 == temp_v1) {
+        goto copyrect;
+    }
+compute:
+    *(s16 *)((s32)&var_sp[0] + 0) = 0;
+    *(s16 *)((s32)&var_sp[0] + 2) = 0;
+    temp_v0 = *(s32 *)(temp_s1 + 4);
+    if (temp_v0 != 0) {
+        temp_v0 = *(s32 *)(temp_s1 + 0x18);
+        temp_v1 = temp_v0 << 1;
+        temp_v1 += temp_v0;
+        temp_v0 = (u32)temp_v1 >> 31;
+        temp_v1 += temp_v0;
+        temp_v1 = (u32)temp_v1 >> 1;
+    } else {
+        temp_v1 = *(u16 *)(temp_s1 + 0x18);
+    }
+    *(s16 *)((s32)&var_sp[0] + 4) = temp_v1;
+    temp_v0 = *(s32 *)(temp_s1 + 0x1C);
+    temp_v0 <<= 1;
+    *(s16 *)((s32)&var_sp[0] + 6) = temp_v0;
+    ClearImage(&var_sp[0], 0, 0, 0);
+    temp_v1 = var_sp[3];
+    temp_v0 = *(u16 *)(temp_v1 + 0x10);
+    D_80055254 = temp_v0;
+    temp_v0 = *(u16 *)(temp_v1 + 0x12);
+    D_80055258 = temp_v0;
+copyrect:
+    temp_v0 = *(s32 *)(temp_s1 + 4);
+    if (temp_v0 != 0) {
+        temp_v0 = D_80055254;
+        temp_v1 = temp_v0 << 1;
+        temp_v1 += temp_v0;
+        temp_v0 = (u32)temp_v1 >> 31;
+        temp_v1 += temp_v0;
+        temp_v1 = (u32)temp_v1 >> 1;
+    } else {
+        temp_v1 = *(u16 *)&D_80055254;
+    }
+    *(s16 *)(temp_s2 + 0x24) = temp_v1;
+    *(s16 *)(temp_s2 + 0x1C) = temp_v1;
+    temp_v0 = *(u16 *)&D_80055258;
+    *(s16 *)(temp_s2 + 0x26) = temp_v0;
+    *(s16 *)(temp_s2 + 0x1E) = temp_v0;
+    *(s16 *)(temp_s2 + 0x32) = temp_v0;
+    return var_sp[2];
+}
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001891C);
+s32 func_80018878(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s32 D_8014DDE8[];
+    s32 func_800186E4();
+    void DecDCTvlc2(s32 arg0, s32 arg1, s32 *arg2);
+    void StFreeRing(s32 arg0);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+
+    temp_s1 = arg0;
+    temp_s3 = arg1;
+    temp_s2 = 0x7D0;
+loop:
+    temp_a0 = temp_s1;
+    temp_s0 = func_800186E4(temp_a0, temp_s3);
+    temp_s2 -= 1;
+    if (temp_s0 == 0) {
+        goto dec;
+    }
+    temp_v0 = *(s32 *)(temp_s1 + 8);
+    temp_v0 = (u32)temp_v0 < 1;
+    *(s32 *)(temp_s1 + 8) = temp_v0;
+    temp_v0 <<= 2;
+    temp_v0 += temp_s1;
+    temp_a1 = *(s32 *)temp_v0;
+    DecDCTvlc2(temp_s0, temp_a1, &D_8014DDE8[0]);
+    StFreeRing(temp_s0);
+    temp_v0 = 0;
+    goto epilogue;
+dec:
+    if (temp_s2 != 0) {
+        goto loop;
+    }
+    temp_v0 = -1;
+epilogue:
+    return temp_v0;
+}
+
+void func_8001891C(s32 arg0) {
+    void *memcpy();
+    volatile s32 temp_sp;
+    s32 temp_v0;
+    s32 temp_v1;
+
+    temp_sp = 0x800000;
+    if (*(s32 *)((s32)arg0 + 0x34) != 0) {
+        goto end;
+    }
+    temp_v1 = 1;
+loop:
+    temp_sp -= 1;
+    if (temp_sp != 0) {
+        goto mid;
+    }
+    *(s32 *)((s32)arg0 + 0x34) = temp_v1;
+    temp_v0 = *(s32 *)((s32)arg0 + 0x28);
+    temp_v0 = (u32)temp_v0 < 1;
+    *(s32 *)((s32)arg0 + 0x28) = temp_v0;
+    temp_v0 <<= 3;
+    *(u16 *)((s32)arg0 + 0x2C) = *(u16 *)((s32)arg0 + temp_v0 + 0x18);
+    temp_v0 = *(s32 *)((s32)arg0 + 0x28);
+    temp_v0 <<= 3;
+    *(u16 *)((s32)arg0 + 0x2E) = *(u16 *)((s32)arg0 + temp_v0 + 0x1A);
+mid:
+    if (*(s32 *)((s32)arg0 + 0x34) == 0) {
+        goto loop;
+    }
+end:
+    *(s32 *)((s32)arg0 + 0x34) = 0;
+}
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_800189C0);
 
@@ -220,7 +385,84 @@ void func_80019858() {
     } while (var_a0 < 0xA4);
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_800198A4);
+void func_800198A4(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s32 D_8001696C[];
+    extern s32 D_800169F4[];
+    extern s32 D_80016A54[];
+    extern s32 D_80016A14[];
+    extern s32 D_80016A34[];
+    extern s32 D_80016A74[];
+    extern s32 D_8005647C[];
+    extern s32 D_80056480[];
+    void func_8001A1B8();
+    s32 FntLoad(s32 arg0, s32 arg1);
+    s32 FntOpen(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDumpFnt(s32 arg0);
+    s32 FntPrint(s32 arg0, s32 arg1, ...);
+    void GsInitGraph2(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDispMask(s32 arg0);
+    void FntFlush(s32 arg0);
+    s32 VSync(s32 arg0);
+    s32 func_8001B250();
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    s32 var_sp[2];
+
+    temp_s3 = arg0;
+    temp_s0 = arg1;
+    func_8001A1B8();
+    FntLoad(0x3C0, 0x100);
+    temp_s1 = 1;
+    var_sp[0] = temp_s1;
+    var_sp[1] = 0x200;
+    temp_s2 = FntOpen(0x20, 0x68, 0x100, 0x80);
+    SetDumpFnt(temp_s2);
+    temp_s0 <<= 2;
+    temp_s0 = *(s32 *)((s32)&D_8001696C[0] + temp_s0);
+    if (temp_s3 == temp_s1) {
+        goto case1;
+    }
+    temp_v0 = 2;
+    if (temp_s3 == temp_v0) {
+        goto case2;
+    }
+    var_sp[0] = 0;
+    goto tail;
+case1:
+    temp_a1 = (s32)&D_800169F4[0];
+    temp_a0 = temp_s2;
+    goto shared;
+case2:
+    temp_a0 = temp_s2;
+    temp_a1 = (s32)&D_80016A54[0];
+shared:
+    FntPrint(temp_a0, temp_a1);
+    FntPrint(temp_s2, (s32)&D_8005647C[0]);
+    FntPrint(temp_s2, temp_s0);
+    FntPrint(temp_s2, (s32)&D_8005647C[0]);
+    FntPrint(temp_s2, (s32)&D_80016A14[0]);
+    FntPrint(temp_s2, (s32)&D_80056480[0]);
+    FntPrint(temp_s2, (s32)&D_80016A34[0]);
+    FntPrint(temp_s2, (s32)&D_80056480[0]);
+    var_sp[0] = 0;
+tail:
+    GsInitGraph2(0x140, 0xF0, 4, 0);
+    SetDispMask(1);
+    FntFlush(temp_s2);
+loop:
+    VSync(0);
+    temp_v0 = func_8001B250();
+    if (temp_v0 == 0) {
+        goto loop;
+    }
+    func_8001A1B8();
+}
 
 INCLUDE_RODATA("asm/us/slus/nonmatchings/game", D_80010000);
 
@@ -284,11 +526,212 @@ INCLUDE_RODATA("asm/us/slus/nonmatchings/game", D_80016A34);
 
 INCLUDE_RODATA("asm/us/slus/nonmatchings/game", D_80016A54);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80019A24);
+void func_80019A24(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s32 D_8001696C[];
+    extern s32 D_800169F4[];
+    extern s32 D_80016A54[];
+    extern s32 D_80016A14[];
+    extern s32 D_80016A34[];
+    extern s32 D_80016A74[];
+    extern s32 D_8005647C[];
+    extern s32 D_80056480[];
+    void func_8001A1B8();
+    s32 FntLoad(s32 arg0, s32 arg1);
+    s32 FntOpen(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDumpFnt(s32 arg0);
+    s32 FntPrint(s32 arg0, s32 arg1, ...);
+    void GsInitGraph2(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDispMask(s32 arg0);
+    void FntFlush(s32 arg0);
+    s32 VSync(s32 arg0);
+    s32 func_8001B250();
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    s32 var_sp[2];
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80019B9C);
+    temp_s2 = arg0;
+    temp_s3 = arg1;
+    func_8001A1B8();
+    FntLoad(0x3C0, 0x100);
+    temp_s0 = 1;
+    var_sp[0] = temp_s0;
+    var_sp[1] = 0x200;
+    temp_s1 = FntOpen(0x20, 0x68, 0x100, 0x80);
+    SetDumpFnt(temp_s1);
+    if (temp_s2 == temp_s0) {
+        goto case1;
+    }
+    temp_v0 = 2;
+    if (temp_s2 == temp_v0) {
+        goto case2;
+    }
+    var_sp[0] = 0;
+    goto tail;
+case1:
+    temp_a1 = (s32)&D_800169F4[0];
+    temp_a0 = temp_s1;
+    goto shared;
+case2:
+    temp_a0 = temp_s1;
+    temp_a1 = (s32)&D_80016A54[0];
+shared:
+    FntPrint(temp_a0, temp_a1);
+    FntPrint(temp_s1, (s32)&D_8005647C[0]);
+    FntPrint(temp_s1, (s32)&D_80016A74[0], temp_s3);
+    FntPrint(temp_s1, (s32)&D_8005647C[0]);
+    FntPrint(temp_s1, (s32)&D_80016A14[0]);
+    FntPrint(temp_s1, (s32)&D_80056480[0]);
+    FntPrint(temp_s1, (s32)&D_80016A34[0]);
+    FntPrint(temp_s1, (s32)&D_80056480[0]);
+    var_sp[0] = 0;
+tail:
+    GsInitGraph2(0x140, 0xF0, 4, 0);
+    SetDispMask(1);
+    FntFlush(temp_s1);
+loop:
+    VSync(0);
+    temp_v0 = func_8001B250();
+    if (temp_v0 == 0) {
+        goto loop;
+    }
+    func_8001A1B8();
+}
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80019C94);
+void func_80019B9C(s32 arg0) {
+    void *memcpy();
+    extern s32 D_80016A88[];
+    extern s32 D_80016AA8[];
+    void func_8001A1B8();
+    s32 FntLoad(s32 arg0, s32 arg1);
+    s32 FntOpen(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDumpFnt(s32 arg0);
+    s32 FntPrint(s32 arg0, s32 arg1, ...);
+    void GsInitGraph2(s32 arg0, s32 arg1, s32 arg2, s32 arg3);
+    void SetDispMask(s32 arg0);
+    void FntFlush(s32 arg0);
+    s32 VSync(s32 arg0);
+    s32 func_8001B250();
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    s32 var_sp[2];
+
+    temp_s1 = arg0;
+    func_8001A1B8();
+    FntLoad(0x3C0, 0x100);
+    temp_s2 = 1;
+    var_sp[0] = temp_s2;
+    var_sp[1] = 0x200;
+    temp_s0 = FntOpen(0x20, 0x68, 0x100, 0x80);
+    SetDumpFnt(temp_s0);
+    if (temp_s1 == 0) {
+        goto caseA;
+    }
+    if (temp_s1 == temp_s2) {
+        goto caseB;
+    }
+    var_sp[0] = 0;
+    goto tail;
+caseA:
+    temp_a1 = (s32)&D_80016A88[0];
+    temp_a0 = temp_s0;
+    goto shared;
+caseB:
+    temp_a0 = temp_s0;
+    temp_a1 = (s32)&D_80016AA8[0];
+shared:
+    FntPrint(temp_a0, temp_a1);
+    var_sp[0] = 0;
+tail:
+    GsInitGraph2(0x140, 0xF0, 4, 0);
+    SetDispMask(1);
+    FntFlush(temp_s0);
+loop:
+    VSync(0);
+    temp_v0 = func_8001B250();
+    if (temp_v0 == 0) {
+        goto loop;
+    }
+    func_8001A1B8();
+}
+
+s32 func_80019C94() {
+    void *memcpy();
+    extern s32 D_8001696C[];
+    extern s32 D_80127368[];
+    extern s32 D_80129868[];
+    s32 CdSearchFile(s32 *arg0, s32 arg1);
+    s32 CdPosToInt(void *arg0);
+    void func_800198A4();
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_s4 __asm__("$20");
+    register s32 temp_s5 __asm__("$21");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    s32 var_sp[6];
+
+    temp_s1 = 0;
+    temp_s5 = (s32)D_8001696C;
+    temp_s4 = (s32)D_80127368;
+outer:
+    temp_v0 = temp_s1 << 16;
+    temp_v0 >>= 14;
+    temp_v0 += temp_s5;
+    temp_s2 = *(s32 *)temp_v0;
+    temp_s0 = 0;
+    __asm__ volatile("sll %0,%1,16" : "=r"(temp_s3) : "r"(temp_s1));
+    temp_a0 = (s32)&var_sp[0];
+retry:
+    temp_a1 = temp_s2;
+    temp_v0 = CdSearchFile(temp_a0, temp_a1);
+    if (temp_v0 != 0) {
+        goto found;
+    }
+    temp_v0 = temp_s0 + 1;
+    temp_s0 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    if (temp_v0 < 10) {
+        temp_a0 = (s32)&var_sp[0];
+        goto retry;
+    }
+    temp_a0 = 1;
+    func_800198A4(temp_a0, temp_s3 >> 16);
+    return 0;
+found:
+    temp_v0 = CdPosToInt(&var_sp[0]);
+    temp_a0 = temp_s1 << 16;
+    temp_a0 >>= 14;
+    temp_v1 = temp_a0 + temp_s4;
+    *(s32 *)temp_v1 = temp_v0;
+    temp_v0 = var_sp[1];
+    temp_v0 += 0x7FF;
+    temp_v0 = (u32)temp_v0 >> 11;
+    temp_a0 = (s32)D_80129868 + temp_a0;
+    *(s32 *)temp_a0 = temp_v0;
+    temp_v0 = temp_s1 + 1;
+    temp_s1 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    if (temp_v0 < 0x18) {
+        goto outer;
+    }
+    return 1;
+}
 
 
 void func_80019D9C() {
@@ -299,11 +742,283 @@ void func_80019D9C() {
     CdGetToc(&D_8012A038);
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80019DD4);
+s32 func_80019DD4(s32 arg0, s32 arg1, s32 arg2) {
+    void *memcpy();
+    extern s32 D_80127368[];
+    extern s32 D_80129868[];
+    extern s32 D_800564FC;
+    extern s32 D_80056500;
+    void CdIntToPos(s32 arg0, s32 *arg1);
+    s32 CdControl(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdRead(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdReadSync(s32 arg0, s32 arg1);
+    void func_800198A4();
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_s4 __asm__("$20");
+    register s32 temp_s5 __asm__("$21");
+    register s32 temp_s6 __asm__("$22");
+    register s32 temp_s7 __asm__("$23");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    s32 var_sp[2];
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80019EFC);
+    temp_s6 = arg0;
+    temp_s5 = arg1;
+    temp_s4 = arg2;
+    temp_s7 = 0x80;
+    temp_s1 = 0;
+    temp_v0 = (s32)D_80129868;
+    temp_v1 = temp_s6 << 2;
+    temp_s3 = temp_v1 + temp_v0;
+    temp_v0 = (s32)D_80127368;
+    temp_s2 = temp_v1 + temp_v0;
+outer:
+    temp_s0 = *(s32 *)temp_s3;
+    temp_v0 = temp_s0 < 0x25;
+    if (temp_v0 != 0) {
+        goto small;
+    }
+    temp_v0 = temp_s0 - 0x24;
+    D_800564FC = temp_v0;
+    temp_s0 = 0x24;
+small:
+    D_80056500 = temp_s0;
+    CdIntToPos(*(s32 *)temp_s2, &var_sp[0]);
+    temp_a0 = 2;
+retry:
+    temp_a1 = (s32)&var_sp[0];
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 2;
+    if (temp_v0 == 0) {
+        goto retry;
+    }
+    temp_a0 = temp_s0;
+    temp_a1 = temp_s4;
+    temp_a2 = temp_s7;
+    CdRead(temp_a0, temp_a1, temp_a2);
+    if (temp_s5 == 0) {
+        return 1;
+    }
+    temp_a0 = 0;
+    temp_a1 = 0;
+    temp_v0 = CdReadSync(temp_a0, temp_a1);
+    if (temp_v0 >= 0) {
+        return 1;
+    }
+    temp_v0 = temp_s1 + 1;
+    temp_s1 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    if (temp_v0 < 10) {
+        temp_a0 = 2;
+        goto outer;
+    }
+    temp_a0 = 2;
+    func_800198A4(temp_a0, temp_s6);
+    return 0;
+}
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001A004);
+s32 func_80019EFC(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
+    void *memcpy();
+    extern s32 D_800564FC;
+    extern s32 D_80056500;
+    void CdIntToPos(s32 arg0, s32 *arg1);
+    s32 CdControl(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdRead(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdReadSync(s32 arg0, s32 arg1);
+    void func_80019A24();
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_s4 __asm__("$20");
+    register s32 temp_s5 __asm__("$21");
+    register s32 temp_s6 __asm__("$22");
+    register s32 temp_v0 __asm__("$2");
+    s32 var_sp[2];
+
+    temp_s2 = arg0;
+    temp_s5 = arg1;
+    temp_s4 = arg2;
+    temp_s3 = arg3;
+    temp_s6 = 0x80;
+    temp_s1 = 0;
+    temp_s0 = temp_s5;
+outer:
+    temp_v0 = temp_s0 < 0x25;
+    if (temp_v0 != 0) {
+        goto small;
+    }
+    temp_v0 = temp_s0 - 0x24;
+    D_800564FC = temp_v0;
+    temp_s0 = 0x24;
+small:
+    D_80056500 = temp_s0;
+    temp_a0 = temp_s2;
+    CdIntToPos(temp_a0, &var_sp[0]);
+    temp_a0 = 2;
+retry:
+    temp_a1 = (s32)&var_sp[0];
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 2;
+    if (temp_v0 == 0) {
+        goto retry;
+    }
+    temp_a0 = temp_s0;
+    temp_a1 = temp_s3;
+    temp_a2 = temp_s6;
+    CdRead(temp_a0, temp_a1, temp_a2);
+    if (temp_s4 == 0) {
+        return 1;
+    }
+    temp_a0 = 0;
+    temp_a1 = 0;
+    temp_v0 = CdReadSync(temp_a0, temp_a1);
+    if (temp_v0 >= 0) {
+        return 1;
+    }
+    temp_v0 = temp_s1 + 1;
+    temp_s1 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    if (temp_v0 < 10) {
+        temp_s0 = temp_s5;
+        goto outer;
+    }
+    temp_a0 = 2;
+    func_80019A24(temp_a0, temp_s2);
+    return 0;
+}
+
+s32 func_8001A004(s32 arg0, s32 arg1, s32 arg2, s32 arg3) {
+    void *memcpy();
+    extern s32 D_80139DC8[];
+    extern s32 D_800564F4;
+    void CdIntToPos(s32 arg0, s32 *arg1);
+    s32 CdControl(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdRead(s32 arg0, s32 arg1, s32 arg2);
+    s32 CdReadSync(s32 arg0, s32 arg1);
+    s32 SsVabTransBodyPartly(s32 arg0, s32 arg1, s32 arg2);
+    void SsVabTransCompleted(s32 arg0);
+    void func_80019A24();
+    void func_80019B9C();
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_s4 __asm__("$20");
+    register s32 temp_s5 __asm__("$21");
+    register s32 temp_s6 __asm__("$22");
+    register s32 temp_s7 __asm__("$23");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    s32 temp_fp;
+    s32 var_sp[3];
+
+    temp_s5 = arg0;
+    var_sp[2] = arg1;
+    temp_s7 = arg3;
+    temp_s6 = arg2;
+    temp_fp = 0x80;
+    D_800564F4 = (s32)D_80139DC8;
+    temp_s4 = 0;
+    temp_s3 = 1;
+restart:
+    temp_s0 = var_sp[2];
+    temp_s2 = temp_s5;
+    goto chunk_top;
+chunk_select:
+    temp_s1 = temp_s0;
+    if (temp_v0 != 0) {
+        goto small;
+    }
+    temp_s1 = 0x24;
+    temp_s0 -= 0x24;
+    goto chunk_cdread;
+small:
+    temp_s0 = 0;
+chunk_cdread:
+    temp_a0 = 2;
+retry:
+    temp_a1 = (s32)&var_sp[0];
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 2;
+    if (temp_v0 == 0) {
+        goto retry;
+    }
+    temp_a0 = temp_s1;
+    temp_a1 = D_800564F4;
+    temp_a2 = temp_fp;
+    CdRead(temp_a0, temp_a1, temp_a2);
+    if (temp_s7 == 0) {
+        goto body_partly;
+    }
+    temp_a0 = 0;
+    temp_a1 = 0;
+    temp_v0 = CdReadSync(temp_a0, temp_a1);
+    temp_a0 = 2;
+    if (temp_v0 != 0) {
+        goto sync_err;
+    }
+body_partly:
+    temp_a2 = temp_s6 << 16;
+    temp_a0 = D_800564F4;
+    temp_a1 = temp_s1 << 11;
+    temp_v0 = SsVabTransBodyPartly(temp_a0, temp_a1, temp_a2 >> 16);
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    temp_v1 = -1;
+    if (temp_v0 == temp_v1) {
+        goto body_err;
+    }
+    temp_a0 = 1;
+    SsVabTransCompleted(temp_a0);
+    temp_s2 += temp_s1;
+chunk_top:
+    temp_a0 = temp_s2;
+    CdIntToPos(temp_a0, &var_sp[0]);
+    temp_v0 = temp_s0 < 0x25;
+    if (temp_s0 > 0) {
+        goto chunk_select;
+    }
+done_check:
+    __asm__ volatile("addu %0,%1,$zero" : "=r"(temp_v1) : "r"(temp_s3));
+    temp_v0 = 1;
+    if (temp_v1 == temp_v0) {
+        return temp_v0;
+    }
+    temp_v0 = temp_s4 + 1;
+    goto retry_inc;
+body_err:
+    func_80019B9C(1);
+    temp_s3 = 0;
+    goto done_check;
+sync_err:
+    func_80019A24(temp_a0, temp_s5);
+    temp_s3 = 0;
+    goto done_check;
+retry_inc:
+    temp_s4 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    if (temp_v0 < 10) {
+        temp_s3 = 1;
+        goto restart;
+    }
+    return 0;
+}
 
 
 void func_8001A198(s32 arg0, s32 arg1) {
@@ -351,7 +1066,43 @@ void func_8001A20C() {
     GsSetOrign(0, 0);
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001A29C);
+void func_8001A29C() {
+    void *memcpy();
+    extern u8 D_8012A0F4[];
+    extern u8 D_8012A0F5[];
+    extern u8 D_8012A0F6[];
+    extern u8 D_80172E98[];
+    extern u8 D_80172E99[];
+    extern u8 D_80172E9A[];
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_v1 __asm__("$3");
+    register s32 temp_v0 __asm__("$2");
+
+    temp_a0 = 0;
+    do {
+        temp_v1 = (s16)temp_a0;
+        temp_v0 = temp_v1 << 3;
+        temp_v0 += temp_v1;
+        temp_v0 <<= 2;
+        *(u8 *)((s32)&D_8012A0F4[0] + temp_v0) = 0;
+        *(u8 *)((s32)&D_8012A0F5[0] + temp_v0) = 0;
+        *(u8 *)((s32)&D_8012A0F6[0] + temp_v0) = 0;
+        temp_v0 = temp_a0 + 1;
+        temp_a0 = temp_v0;
+    } while ((s16)temp_v0 < 0x700);
+    temp_a0 = 0;
+    do {
+        temp_v1 = (s16)temp_a0;
+        temp_v0 = temp_v1 << 3;
+        temp_v0 += temp_v1;
+        temp_v0 <<= 2;
+        *(u8 *)((s32)&D_80172E98[0] + temp_v0) = 0;
+        *(u8 *)((s32)&D_80172E99[0] + temp_v0) = 0;
+        *(u8 *)((s32)&D_80172E9A[0] + temp_v0) = 0;
+        temp_v0 = temp_a0 + 1;
+        temp_a0 = temp_v0;
+    } while ((s16)temp_v0 < 4);
+}
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001A354);
 
@@ -361,7 +1112,7 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001A924);
 
 
 void func_8001AA58(s32 arg0, s32 arg1) {
-    s32 func_80019DD4(); /* extern */
+    s32 func_80019DD4();
     extern M2C_UNK D_80139DC8;
     if (arg1 == 1) {
         do {
@@ -374,7 +1125,7 @@ void func_8001AA58(s32 arg0, s32 arg1) {
 
 
 void func_8001AABC(s32 arg0, M2C_UNK arg1, s32 arg2) {
-    s32 func_80019EFC(); /* extern */
+    s32 func_80019EFC();
     extern M2C_UNK D_80139DC8;
     if (arg2 == 1) {
         do {
@@ -421,7 +1172,89 @@ void func_8001B0E8(s32 arg0, s32 arg1, s16 arg2, s16 arg3, u16 arg4, u16 arg5, u
     M2C_FIELD(temp_v0, u8 *, 0xF) = arg7;
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001B124);
+struct PackedWord { s32 v; } __attribute__((packed));
+
+s32 func_8001B124(s32 arg0) {
+    void *memcpy();
+    extern u8 D_800C5598[];
+    extern u8 D_800C559A[];
+    extern u8 D_800C559B[];
+    extern u8 D_800C55DC[];
+    register s32 temp_t0 __asm__("$8");
+    register s32 temp_t1 __asm__("$9");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_a3 __asm__("$7");
+
+    temp_t0 = arg0;
+    temp_v0 = temp_t0 << 4;
+    temp_v0 += temp_t0;
+    temp_v0 <<= 1;
+    temp_v1 = *(u8 *)((s32)&D_800C5598[0] + temp_v0);
+    temp_v0 = 0xFF;
+    if (temp_v1 != temp_v0) {
+        goto copy;
+    }
+    return 0;
+copy:
+    temp_v0 = temp_t0 << 4;
+    temp_a0 = (s32)&D_800C55DC[0];
+    temp_v0 += temp_t0;
+    temp_v0 <<= 1;
+    temp_v1 = temp_a0 - 0x44;
+    temp_a3 = temp_v0 + temp_a0;
+    temp_a2 = temp_v0 + temp_v1;
+    temp_v0 = temp_a2 | temp_a3;
+    temp_v0 &= 3;
+    if (temp_v0 == 0) {
+        goto aligned;
+    }
+    temp_t1 = temp_a2 + 0x20;
+    do {
+        temp_v0 = ((struct PackedWord *)((char *)temp_a2 + 0))->v;
+        temp_v1 = ((struct PackedWord *)((char *)temp_a2 + 4))->v;
+        temp_a0 = ((struct PackedWord *)((char *)temp_a2 + 8))->v;
+        temp_a1 = ((struct PackedWord *)((char *)temp_a2 + 0xC))->v;
+        ((struct PackedWord *)((char *)temp_a3 + 0))->v = temp_v0;
+        ((struct PackedWord *)((char *)temp_a3 + 4))->v = temp_v1;
+        ((struct PackedWord *)((char *)temp_a3 + 8))->v = temp_a0;
+        ((struct PackedWord *)((char *)temp_a3 + 0xC))->v = temp_a1;
+        temp_a2 += 0x10;
+        temp_a3 += 0x10;
+    } while (temp_a2 != temp_t1);
+    goto tail;
+aligned:
+    temp_t1 = temp_a2 + 0x20;
+    do {
+        temp_v0 = *(s32 *)temp_a2;
+        temp_v1 = *(s32 *)(temp_a2 + 4);
+        temp_a0 = *(s32 *)(temp_a2 + 8);
+        temp_a1 = *(s32 *)(temp_a2 + 0xC);
+        *(s32 *)temp_a3 = temp_v0;
+        *(s32 *)(temp_a3 + 4) = temp_v1;
+        *(s32 *)(temp_a3 + 8) = temp_a0;
+        *(s32 *)(temp_a3 + 0xC) = temp_a1;
+        temp_a2 += 0x10;
+        temp_a3 += 0x10;
+    } while (temp_a2 != temp_t1);
+tail:
+    temp_v0 = *(s8 *)temp_a2;
+    temp_v1 = *(s8 *)(temp_a2 + 1);
+    *(u8 *)temp_a3 = temp_v0;
+    *(u8 *)(temp_a3 + 1) = temp_v1;
+    temp_v1 = temp_t0 << 4;
+    temp_v1 += temp_t0;
+    temp_v1 <<= 1;
+    temp_v0 = *(u8 *)((s32)&D_800C559A[0] + temp_v1);
+    temp_v0 <<= 8;
+    temp_v1 = *(u8 *)((s32)&D_800C559B[0] + temp_v1);
+    temp_v0 |= temp_v1;
+    temp_v0 ^= 0xFFFF;
+    return temp_v0;
+}
 
 s32 func_8001B250() {
     s32 func_8001B124();
@@ -711,14 +1544,74 @@ void func_8001B898(s32 arg0, M2C_UNK arg1) {
     SsVabTransCompleted(1);
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001B8E4);
+void func_8001B8E4() {
+    void *memcpy();
+    extern s16 D_80172F18[];
+    extern void SsVabClose(s32 arg0);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    s32 temp_a0;
+    s32 temp_v0;
+    s32 temp_v1;
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001B9A0);
+    temp_s0 = 0;
+    temp_s2 = (s32)&D_80172F18[0];
+    temp_s1 = 0xFF;
+    do {
+        temp_a0 = *(s16 *)(((temp_s0 << 16) >> 15) + (s32)temp_s2);
+        if (temp_a0 != temp_s1) {
+            SsVabClose(temp_a0);
+        }
+        temp_v0 = temp_s0 + 1;
+        temp_s0 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+    temp_s0 = 0;
+    temp_a0 = (s32)&D_80172F18[0];
+    do {
+        temp_v1 = 0xFF;
+        *(s16 *)(((temp_s0 << 16) >> 15) + temp_a0) = temp_v1;
+        temp_v0 = temp_s0 + 1;
+        temp_s0 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+}
+
+void func_8001B9A0() {
+    void *memcpy();
+    extern s16 D_80172F18[];
+    extern void SsVabClose(s32 arg0);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    s32 temp_a0;
+    s32 temp_v0;
+    s32 temp_v1;
+
+    temp_s0 = 1;
+    temp_s2 = (s32)&D_80172F18[0];
+    temp_s1 = 0xFF;
+    do {
+        temp_a0 = *(s16 *)(((temp_s0 << 16) >> 15) + (s32)temp_s2);
+        if (temp_a0 != temp_s1) {
+            SsVabClose(temp_a0);
+        }
+        temp_v0 = temp_s0 + 1;
+        temp_s0 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+    temp_s0 = 1;
+    temp_a0 = (s32)&D_80172F18[0];
+    do {
+        temp_v1 = 0xFF;
+        *(s16 *)(((temp_s0 << 16) >> 15) + temp_a0) = temp_v1;
+        temp_v0 = temp_s0 + 1;
+        temp_s0 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+}
 
 s16 func_8001BA5C(s32 arg0, M2C_UNK arg1, s16 arg2) {
     extern M2C_UNK D_801777F0;
-    M2C_UNK func_80019B9C(M2C_UNK);
-    M2C_UNK func_80019EFC(s32, M2C_UNK, M2C_UNK, void *);
+    void func_80019B9C();
+    s32 func_80019EFC();
     s16 SsVabOpenHead(void *, s16);
     s16 temp_v0;
     void *temp_s0;
@@ -736,17 +1629,205 @@ s16 func_8001BA5C(s32 arg0, M2C_UNK arg1, s16 arg2) {
 
 
 void func_8001BAD4(s32 arg0, M2C_UNK arg1, s16 arg2) {
-    M2C_UNK func_8001A004(); /* extern */
+    s32 func_8001A004();
     func_8001A004(arg0, arg1, arg2, 1);
 }
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001BAFC);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001BCC0);
+void func_8001BCC0(s32 arg0) {
+    void *memcpy();
+    extern s32 D_80139D08[];
+    extern s32 D_80139D30[];
+    extern s32 D_800CCDE8[];
+    extern s16 D_80177748[];
+    void func_8001B608();
+    s32 SsStart2(s32 arg0);
+    void SsSetMVol(s32 arg0, s32 arg1);
+    s32 func_80019EFC();
+    s32 SsSeqOpen(s32 arg0, s32 arg1);
+    void SsSeqSetVol(s32 arg0, s32 arg1, s32 arg2);
+    void SsSeqPlay(s32 arg0, s32 arg1, s32 arg2);
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_a3 __asm__("$7");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    register s32 temp_s4 __asm__("$20");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001BE14);
+    temp_s3 = arg0;
+    temp_a0 = (s32)D_80177748;
+    func_8001B608(temp_a0, 0x10);
+    temp_s1 = 0;
+    temp_s2 = (s32)D_80139D08;
+    temp_s0 = (s32)D_800CCDE8;
+    __asm__ volatile("sll %0,%1,2" : "=r"(temp_a0) : "r"(temp_s1));
+loop1:
+    temp_v0 = temp_a0 + temp_s2;
+    temp_v0 = *(s32 *)temp_v0;
+    temp_a0 += temp_s1;
+    if (temp_v0 == 0) {
+        goto next1;
+    }
+    temp_a0 <<= 12;
+    temp_a0 += temp_s0;
+    func_8001B608(temp_a0, 0x5000);
+next1:
+    temp_s1 += 1;
+    temp_v0 = temp_s1 < 8;
+    temp_a0 = temp_s1 << 2;
+    if (temp_v0 != 0) {
+        goto loop1;
+    }
+    SsStart2(temp_a0);
+    temp_s1 = 0;
+    SsSetMVol(0x7F, 0x7F);
+    temp_s4 = (s32)D_80139D08;
+    temp_s2 = (s32)D_80177748;
+    __asm__ volatile("sll %0,%1,2" : "=r"(temp_v1) : "r"(temp_s1));
+loop2:
+    temp_v0 = temp_v1 + temp_s4;
+    temp_a0 = *(s32 *)temp_v0;
+    if (temp_a0 == 0) {
+        return;
+    }
+    temp_s0 = temp_v1 + temp_s1;
+    temp_s0 <<= 12;
+    temp_v0 = (s32)D_800CCDE8;
+    temp_s0 += temp_v0;
+    temp_a1 = *(s32 *)((s32)D_80139D30 + temp_v1);
+    __asm__ volatile("addiu %0,$zero,1" : "=r"(temp_a2));
+    temp_a3 = temp_s0;
+    func_80019EFC(temp_a0, temp_a1, temp_a2, temp_a3);
+    temp_a1 = temp_s3 << 16;
+    temp_a0 = temp_s0;
+    temp_v0 = SsSeqOpen(temp_a0, temp_a1 >> 16);
+    temp_s0 = temp_s1 << 1;
+    temp_s0 += temp_s2;
+    *(s16 *)temp_s0 = temp_v0;
+    temp_v0 <<= 16;
+    temp_a0 = temp_v0 >> 16;
+    SsSeqSetVol(temp_a0, 0x6F, 0x6F);
+    temp_a0 = *(s16 *)temp_s0;
+    SsSeqPlay(temp_a0, 0, 1);
+    temp_s1 += 1;
+    temp_v0 = temp_s1 < 8;
+    temp_v1 = temp_s1 << 2;
+    if (temp_v0 != 0) {
+        goto loop2;
+    }
+}
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001BF20);
+void func_8001BE14() {
+    void *memcpy();
+    extern s32 D_800CC1C8[];
+    extern s16 D_80177748[];
+    extern void SsSetMVol(s32 arg0, s32 arg1);
+    extern void SsSeqSetVol(s32 arg0, s32 arg1, s32 arg2);
+    extern void SsSeqStop(s32 arg0);
+    extern void SsSeqClose(s32 arg0);
+    extern void SpuSetKey(s32 arg0, s32 arg1);
+    extern void SsEnd(void);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    s32 temp_a0;
+    s32 temp_a1;
+    register s32 temp_v0 __asm__("$2");
+    s32 temp_v1;
+
+    temp_s1 = 0;
+    temp_s3 = (s32)&D_800CC1C8[0];
+    temp_s2 = (s32)&D_80177748[0];
+    do {
+        temp_v0 = temp_s1 << 16;
+        temp_s0 = temp_v0 >> 16;
+        temp_v0 = *(s32 *)((temp_s0 << 2) + temp_s3);
+        if (temp_v0 != 0) {
+            SsSetMVol(0, 0);
+            temp_s0 <<= 1;
+            temp_s0 += temp_s2;
+            SsSeqSetVol(*(s16 *)temp_s0, 0, 0);
+            SsSeqStop(*(s16 *)temp_s0);
+            SsSeqClose(*(s16 *)temp_s0);
+        }
+        temp_v0 = temp_s1 + 1;
+        temp_s1 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+    SpuSetKey(0, 0xFFFFFF);
+    SsEnd();
+    temp_s1 = 0;
+    temp_v1 = (s32)&D_800CC1C8[0];
+    do {
+        temp_v0 = (s16)temp_s1;
+        temp_v0 <<= 2;
+        temp_v0 += temp_v1;
+        *(s32 *)temp_v0 = 0;
+        temp_v0 = temp_s1 + 1;
+        temp_s1 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+}
+
+void func_8001BF20() {
+    void *memcpy();
+    extern s32 D_80139D08[];
+    extern s32 D_80139D30[];
+    extern s16 D_80177748[];
+    extern void SsSetMVol(s32 arg0, s32 arg1);
+    extern void SsSeqSetVol(s32 arg0, s32 arg1, s32 arg2);
+    extern void SsSeqStop(s32 arg0);
+    extern void SsSeqClose(s32 arg0);
+    extern void SpuSetKey(s32 arg0, s32 arg1);
+    extern void SsEnd(void);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_s3 __asm__("$19");
+    s32 temp_a0;
+    s32 temp_a1;
+    register s32 temp_v0 __asm__("$2");
+    s32 temp_v1;
+
+    temp_s1 = 0;
+    temp_s3 = (s32)&D_80139D08[0];
+    temp_s2 = (s32)&D_80177748[0];
+    do {
+        temp_v0 = temp_s1 << 16;
+        temp_s0 = temp_v0 >> 16;
+        temp_v0 = *(s32 *)((temp_s0 << 2) + temp_s3);
+        if (temp_v0 != 0) {
+            SsSetMVol(0, 0);
+            temp_s0 <<= 1;
+            temp_s0 += temp_s2;
+            SsSeqSetVol(*(s16 *)temp_s0, 0, 0);
+            SsSeqStop(*(s16 *)temp_s0);
+            SsSeqClose(*(s16 *)temp_s0);
+        }
+        temp_v0 = temp_s1 + 1;
+        temp_s1 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+    SpuSetKey(0, 0xFFFFFF);
+    SsEnd();
+    temp_s1 = 0;
+    temp_a1 = (s32)&D_80139D08[0];
+    temp_a0 = (s32)&D_80139D30[0];
+    do {
+        temp_v0 = (s16)temp_s1;
+        temp_v0 <<= 2;
+        temp_v1 = temp_v0 + temp_a1;
+        *(s32 *)temp_v1 = 0;
+        temp_v0 += temp_a0;
+        *(s32 *)temp_v0 = 0;
+        temp_v0 = temp_s1 + 1;
+        temp_s1 = temp_v0;
+    } while ((s16)temp_v0 < 8);
+}
 
 
 void func_8001C03C(s32 arg0) {
@@ -811,7 +1892,86 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001C1D4);
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001C2D8);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001C3E8);
+void func_8001C3E8(s32 arg0, s32 arg1) {
+    void *memcpy();
+    extern s32 D_800564D0[];
+    extern s32 D_800564D8[];
+    void CdIntToPos(s32 arg0, s32 *arg1);
+    s32 CdControl(s32 arg0, s32 arg1, s32 arg2);
+    void CdSync(s32 arg0, s32 arg1);
+    void SsSetSerialAttr(s32 arg0, s32 arg1, s32 arg2);
+    void SsSetSerialVol(s32 arg0, s32 arg1, s32 arg2);
+    s32 VSync(s32 arg0);
+    void SsSetMVol(s32 arg0, s32 arg1);
+    s32 CdRead2(s32 arg0);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    s32 var_sp[2];
+
+    temp_s1 = arg1;
+    temp_s0 = arg0;
+    CdIntToPos(temp_s0, &D_800564D0[0]);
+    CdIntToPos(temp_s0, &D_800564D8[0]);
+    *(u8 *)&var_sp[0] = 1;
+    *(u8 *)((s32)&var_sp[0] + 1) = temp_s1;
+    temp_a0 = 0xD;
+retryD:
+    temp_a1 = (s32)&var_sp[0];
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 0xD;
+    if (temp_v0 == 0) {
+        goto retryD;
+    }
+    temp_a0 = 2;
+retry2:
+    __asm__ volatile("lui %0,%%hi(D_800564D0)" : "=r"(temp_a1) : "r"(temp_a0));
+    __asm__ volatile("addiu %0,%0,%%lo(D_800564D0)" : "=r"(temp_a1) : "0"(temp_a1));
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 2;
+    if (temp_v0 == 0) {
+        goto retry2;
+    }
+retry3:
+    temp_a0 = 0x15;
+    temp_a1 = 0;
+    temp_v0 = CdControl(temp_a0, temp_a1, 0);
+    temp_a0 = 0;
+    if (temp_v0 == 0) {
+        goto retry3;
+    }
+    CdSync(temp_a0, 0);
+    SsSetSerialAttr(0, 0, 1);
+    temp_s0 = 1;
+    __asm__ volatile("sll %0,%1,16" : "=r"(temp_v0) : "r"(temp_s0));
+loopS:
+    temp_v0 >>= 16;
+    temp_a2 = temp_v0 << 3;
+    temp_a2 += temp_v0;
+    temp_a2 <<= 16;
+    temp_a2 >>= 16;
+    SsSetSerialVol(0, temp_a2, temp_a2);
+    VSync(0);
+    temp_v0 = temp_s0 + 1;
+    temp_s0 = temp_v0;
+    temp_v0 <<= 16;
+    temp_v0 >>= 16;
+    temp_v0 = temp_v0 < 10;
+    if (temp_v0 != 0) {
+        temp_v0 = temp_s0 << 16;
+        goto loopS;
+    }
+    SsSetSerialVol(0, 0x5F, 0x5F);
+    SsSetMVol(0x7F, 0x7F);
+retryR:
+    temp_v0 = CdRead2(0xC8);
+    if (temp_v0 == 0) {
+        goto retryR;
+    }
+}
 
 s32 func_8001C51C(s32 arg0) {
     void *memcpy();
@@ -861,8 +2021,8 @@ void func_8001C78C() {
 
 void func_8001C828() {
     void func_8001B870();
-    M2C_UNK func_8001B9A0(); /* extern */
-    M2C_UNK func_8001BF20(); /* extern */
+    void func_8001B9A0();
+    void func_8001BF20();
     M2C_UNK func_8001C2D8(); /* extern */
     func_8001B870();
     func_8001BF20();
@@ -870,7 +2030,98 @@ void func_8001C828() {
     func_8001C2D8();
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001C860);
+void func_8001C860() {
+    void *memcpy();
+    extern s32 D_8012A0E0__func_8001C860[] __asm__("D_8012A0E0");
+    extern u16 D_8012A0E8[];
+    extern u16 D_8012A0EA[];
+    extern s32 D_80172E88__func_8001C860[] __asm__("D_80172E88");
+    extern s16 D_80172E90[];
+    extern s16 D_80172E92[];
+    extern s32 D_80056524;
+    extern u8 D_800CC1F8__func_8001C860[] __asm__("D_800CC1F8");
+    extern void GsSortSprite(void *arg0, void *arg1, s32 arg2);
+    extern void GsSortBg(void *arg0, void *arg1, s32 arg2);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+
+    temp_s1 = 1;
+    temp_s0 = 0x6FF;
+loop1:
+    temp_v0 = temp_s0 << 16;
+    temp_v0 >>= 16;
+    temp_v1 = temp_v0 << 3;
+    temp_v1 += temp_v0;
+    temp_v1 <<= 2;
+    temp_v0 = *(s32 *)((s32)&D_8012A0E0__func_8001C860[0] + temp_v1);
+    if (temp_v0 < 0) {
+        goto dec1;
+    }
+    temp_v0 = *(u16 *)((s32)&D_8012A0E8[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec1;
+    }
+    temp_v0 = *(u16 *)((s32)&D_8012A0EA[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec1;
+    }
+    temp_a0 = (s32)&D_8012A0E0__func_8001C860[0];
+    temp_v0 = D_80056524;
+    temp_a1 = temp_v0 << 2;
+    temp_a1 += temp_v0;
+    temp_a1 <<= 2;
+    temp_v0 = (s32)&D_800CC1F8__func_8001C860[0];
+    temp_a0 += temp_v1;
+    temp_a1 += temp_v0;
+    GsSortSprite((void *)temp_a0, (void *)temp_a1, temp_s1 & 0xFFFF);
+    temp_s1 += 1;
+dec1:
+    temp_v0 = temp_s0 - 1;
+    temp_s0 = temp_v0;
+    if ((s16)temp_v0 >= 0) {
+        goto loop1;
+    }
+    temp_s0 = 3;
+loop2:
+    temp_v0 = temp_s0 << 16;
+    temp_v0 >>= 16;
+    temp_v1 = temp_v0 << 3;
+    temp_v1 += temp_v0;
+    temp_v1 <<= 2;
+    temp_v0 = *(s32 *)((s32)&D_80172E88__func_8001C860[0] + temp_v1);
+    if (temp_v0 < 0) {
+        goto dec2;
+    }
+    temp_v0 = *(s16 *)((s32)&D_80172E90[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec2;
+    }
+    temp_v0 = *(s16 *)((s32)&D_80172E92[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec2;
+    }
+    temp_a0 = (s32)&D_80172E88__func_8001C860[0];
+    temp_v0 = D_80056524;
+    temp_a1 = temp_v0 << 2;
+    temp_a1 += temp_v0;
+    temp_a1 <<= 2;
+    temp_v0 = (s32)&D_800CC1F8__func_8001C860[0];
+    temp_a0 += temp_v1;
+    temp_a1 += temp_v0;
+    GsSortBg((void *)temp_a0, (void *)temp_a1, temp_s1 & 0xFFFF);
+    temp_s1 += 1;
+dec2:
+    temp_v0 = temp_s0 - 1;
+    temp_s0 = temp_v0;
+    if ((s16)temp_v0 >= 0) {
+        goto loop2;
+    }
+}
 
 
 void func_8001C9EC() {
@@ -883,7 +2134,7 @@ void func_8001C9EC() {
     M2C_UNK GsSwapDispBuff(); /* extern */
     M2C_UNK ResetGraph(); /* extern */
     M2C_UNK VSync(); /* extern */
-    M2C_UNK func_8001C860(); /* extern */
+    void func_8001C860();
     M2C_UNK func_800399BC(); /* extern */
     extern s32 D_80056524;
     extern s32 D_80056530;
@@ -932,7 +2183,7 @@ void func_8001CAFC(s32 arg0) {
 
 
 void func_8001CB68(s32 arg0) {
-    M2C_UNK func_8001A29C(); /* extern */
+    void func_8001A29C();
     s32 func_8001A354(); /* extern */
     void func_8001CAFC();
     func_8001A29C();
@@ -999,7 +2250,98 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001D1A4);
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001D3A4);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001D5D8);
+void func_8001D5D8() {
+    void *memcpy();
+    extern s32 D_8012A0E0__func_8001D5D8[] __asm__("D_8012A0E0");
+    extern u16 D_8012A0E8[];
+    extern u16 D_8012A0EA[];
+    extern s32 D_80172E88__func_8001D5D8[] __asm__("D_80172E88");
+    extern s16 D_80172E90[];
+    extern s16 D_80172E92[];
+    extern s32 D_80056524;
+    extern u8 D_800CC1F8__func_8001D5D8[] __asm__("D_800CC1F8");
+    extern void GsSortSprite(void *arg0, void *arg1, s32 arg2);
+    extern void GsSortBg(void *arg0, void *arg1, s32 arg2);
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+
+    temp_s1 = 1;
+    temp_s0 = 0x6FF;
+loop1:
+    temp_v0 = temp_s0 << 16;
+    temp_v0 >>= 16;
+    temp_v1 = temp_v0 << 3;
+    temp_v1 += temp_v0;
+    temp_v1 <<= 2;
+    temp_v0 = *(s32 *)((s32)&D_8012A0E0__func_8001D5D8[0] + temp_v1);
+    if (temp_v0 < 0) {
+        goto dec1;
+    }
+    temp_v0 = *(u16 *)((s32)&D_8012A0E8[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec1;
+    }
+    temp_v0 = *(u16 *)((s32)&D_8012A0EA[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec1;
+    }
+    temp_a0 = (s32)&D_8012A0E0__func_8001D5D8[0];
+    temp_v0 = D_80056524;
+    temp_a1 = temp_v0 << 2;
+    temp_a1 += temp_v0;
+    temp_a1 <<= 2;
+    temp_v0 = (s32)&D_800CC1F8__func_8001D5D8[0];
+    temp_a0 += temp_v1;
+    temp_a1 += temp_v0;
+    GsSortSprite((void *)temp_a0, (void *)temp_a1, temp_s1 & 0xFFFF);
+    temp_s1 += 1;
+dec1:
+    temp_v0 = temp_s0 - 1;
+    temp_s0 = temp_v0;
+    if ((s16)temp_v0 >= 0) {
+        goto loop1;
+    }
+    temp_s0 = 3;
+loop2:
+    temp_v0 = temp_s0 << 16;
+    temp_v0 >>= 16;
+    temp_v1 = temp_v0 << 3;
+    temp_v1 += temp_v0;
+    temp_v1 <<= 2;
+    temp_v0 = *(s32 *)((s32)&D_80172E88__func_8001D5D8[0] + temp_v1);
+    if (temp_v0 < 0) {
+        goto dec2;
+    }
+    temp_v0 = *(s16 *)((s32)&D_80172E90[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec2;
+    }
+    temp_v0 = *(s16 *)((s32)&D_80172E92[0] + temp_v1);
+    if (temp_v0 == 0) {
+        goto dec2;
+    }
+    temp_a0 = (s32)&D_80172E88__func_8001D5D8[0];
+    temp_v0 = D_80056524;
+    temp_a1 = temp_v0 << 2;
+    temp_a1 += temp_v0;
+    temp_a1 <<= 2;
+    temp_v0 = (s32)&D_800CC1F8__func_8001D5D8[0];
+    temp_a0 += temp_v1;
+    temp_a1 += temp_v0;
+    GsSortBg((void *)temp_a0, (void *)temp_a1, temp_s1 & 0xFFFF);
+    temp_s1 += 1;
+dec2:
+    temp_v0 = temp_s0 - 1;
+    temp_s0 = temp_v0;
+    if ((s16)temp_v0 >= 0) {
+        goto loop2;
+    }
+}
 
 
 void func_8001D764() {
@@ -1012,7 +2354,7 @@ void func_8001D764() {
     M2C_UNK GsSwapDispBuff(); /* extern */
     M2C_UNK ResetGraph(); /* extern */
     M2C_UNK VSync(); /* extern */
-    M2C_UNK func_8001D5D8(); /* extern */
+    void func_8001D5D8();
     M2C_UNK func_800399BC(); /* extern */
     extern s32 D_80056524;
     extern s32 D_80056530;
@@ -1246,7 +2588,7 @@ void func_8001EB70(s16 arg0, s16 arg1, s16 arg2) {
 
 
 void func_8001EBD0(s32 arg0) {
-    M2C_UNK func_8001A29C(); /* extern */
+    void func_8001A29C();
     s32 func_8001A354(); /* extern */
     void func_8001DBA4();
     func_8001A29C();
@@ -1853,7 +3195,92 @@ void func_800270FC(s32 arg0, s32 arg1) {
     D_8012C897 = 0xB4;
 }
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_80027244);
+struct Packed5 {
+    s32 f0;
+    s8 f4;
+} __attribute__((packed));
+
+void func_80027244(s32 arg0) {
+    void *memcpy();
+    extern struct Packed5 D_80056490;
+    extern s32 * D_80056514;
+    extern s32 D_800171E8[];
+    extern s32 D_80127368[];
+    extern s32 D_80129868[];
+    void func_8002B570__func_80027244(s32 arg0, s32 arg1) __asm__("func_8002B570");
+    void func_8002B5F0();
+    void func_8001AABC();
+    register s32 temp_a0 __asm__("$4");
+    register struct Packed5 *temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    struct Packed5 var_sp;
+
+    temp_a0 = arg0;
+    __asm__ volatile("addu %0,%1,$zero" : "=r"(temp_a2) : "r"(temp_a0));
+    temp_a1 = &D_80056490;
+    temp_v0 = temp_a1->f0;
+    __asm__ volatile("" : "=r"(temp_a1) : "0"(temp_a1));
+    temp_v1 = temp_a1->f4;
+    __asm__ volatile("swl %0,0x13($sp)\n\tswr %0,0x10($sp)" :: "r"(temp_v0));
+    var_sp.f4 = temp_v1;
+    temp_v0 = *(u16 *)((s32)D_80056514 + 0xC);
+    if (temp_v0 != 0) {
+        goto t4;
+    }
+    temp_v0 = temp_a2 & 0xFFFF;
+    if ((u32)temp_v0 < 9) {
+        temp_s1 = 0;
+        goto stub;
+    }
+    temp_v0 = temp_a2 & 0xFFFF;
+    if ((u32)temp_v0 < 0x12) {
+        temp_s1 = 1;
+        goto stub;
+    }
+    temp_v0 = temp_a2 & 0xFFFF;
+    temp_s1 &= 0xFF;
+    if ((u32)temp_v0 < 0x15) {
+        temp_s1 = 2;
+        goto stub;
+    }
+    goto merge;
+t4:
+    temp_v0 = temp_a2 & 0xFFFF;
+    if ((u32)temp_v0 < 6) {
+        temp_s1 = 2;
+        goto stub;
+    }
+    temp_v0 = temp_a2 & 0xFFFF;
+    if ((u32)temp_v0 < 0xF) {
+        temp_s1 = 3;
+        goto stub;
+    }
+    temp_v0 = temp_a2 & 0xFFFF;
+    temp_s1 &= 0xFF;
+    if ((u32)temp_v0 < 0x15) {
+        temp_s1 = 4;
+        goto stub;
+    }
+    goto merge;
+stub:
+    temp_s1 &= 0xFF;
+merge:
+    temp_a0 = (s32)D_800171E8;
+    func_8002B570__func_80027244(temp_a0, temp_s1);
+    temp_s0 = (s32)&var_sp;
+    temp_s0 += temp_s1;
+    temp_a0 = *(u8 *)temp_s0;
+    func_8002B5F0(temp_a0);
+    temp_v0 = *(u8 *)temp_s0;
+    temp_v0 <<= 2;
+    temp_a0 = *(s32 *)((s32)D_80127368 + temp_v0);
+    temp_a1 = (struct Packed5 *)*(s32 *)((s32)D_80129868 + temp_v0);
+    func_8001AABC(temp_a0, temp_a1, 0);
+}
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002736C);
 
@@ -1927,7 +3354,7 @@ void func_80027BC0() {
 void func_80027E60(u16 arg0, u8 arg1) {
     void *memcpy();
     extern s16 D_80016D76[];
-    void func_8001E20C(s16 arg0, s16 arg1, s16 arg2);
+    void func_8001E20C();
     register s32 temp_v0 __asm__("$2");
     s32 temp_a0;
     register s32 temp_a1 __asm__("$5");
@@ -1957,7 +3384,7 @@ void func_8002830C() {
     s32 CdReadSync(); /* extern */
     M2C_UNK func_8001ACE4(); /* extern */
     void func_8001DBA4();
-    M2C_UNK func_80027244(); /* extern */
+    void func_80027244();
     M2C_UNK func_8002736C(); /* extern */
     M2C_UNK func_800275A8(); /* extern */
     M2C_UNK func_80028030(); /* extern */
@@ -2778,11 +4205,77 @@ void *func_8002BD88(s32 arg0) {
 
 INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002BDDC);
 
-INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8002BED4);
+void func_8002BED4(u8 *arg0, s32 arg1, s32 arg2, s32 arg3) {
+    void *memcpy();
+    extern void *func_8002BD88();
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register u8 *temp_a3 __asm__("$7");
+    register s32 temp_t0 __asm__("$8");
+    register s32 temp_t1 __asm__("$9");
+    register s32 temp_t2 __asm__("$10");
+    register s32 temp_s0 __asm__("$16");
+    register s32 temp_s1 __asm__("$17");
+    register s32 temp_s2 __asm__("$18");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+
+    temp_s1 = arg1;
+    temp_s2 = arg2;
+    temp_s0 = arg3;
+    temp_a0 = *arg0;
+    temp_a3 = func_8002BD88(temp_a0);
+    temp_a2 = 0;
+    if (temp_a3 != 0) {
+        temp_a1 = temp_s1;
+        temp_v0 = temp_s0 & 0xFF;
+        temp_t2 = temp_v0 << 4;
+        do {
+            temp_a0 = 7;
+            temp_v0 = temp_s2 + temp_a2;
+            temp_t0 = temp_v0 + 1;
+            temp_v0 = temp_t0 & 0xFF;
+            temp_t1 = temp_v0 << 4;
+            do {
+                temp_v0 = *temp_a3;
+                temp_v0 = (temp_v0 >> temp_a0) & 1;
+                temp_v1 = temp_s0;
+                if (temp_v0 != 0) {
+                    temp_v1 = temp_t0;
+                }
+                temp_a0 -= 1;
+                temp_v0 = *temp_a3;
+                temp_v0 = (temp_v0 >> temp_a0) & 1;
+                temp_v1 &= 0xFF;
+                if (temp_v0 != 0) {
+                    temp_v1 |= temp_t1;
+                } else {
+                    temp_v1 |= temp_t2;
+                }
+                if ((temp_v1 & 0xFF) != 0) {
+                    *(u8 *)temp_a1 = temp_v1;
+                }
+                temp_a0 -= 1;
+                temp_a1 += 1;
+            } while (temp_a0 >= 0);
+            temp_a2 += 1;
+            temp_a3 += 1;
+        } while (temp_a2 < 0xB);
+    } else {
+filloop:
+        temp_a1 = temp_s1;
+        do {
+            *(u8 *)temp_a1 = temp_s0;
+            temp_a2 += 1;
+            temp_a1 += 1;
+        } while (temp_a2 < 0x100);
+    }
+}
 
 void func_8002BFD4(u8 *arg0, u8 *arg1, u8 arg2, u8 arg3) {
     void *memcpy();
-    s32 func_8002BD88();
+    void *func_8002BD88();
     u8 *var_s2;
     u8 var_s1;
     u8 var_s0;
