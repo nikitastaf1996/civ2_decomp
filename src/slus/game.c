@@ -1186,7 +1186,7 @@ INCLUDE_ASM("asm/us/slus/nonmatchings/game", func_8001E018);
 void func_8001E20C(s16 arg0, s16 arg1, s16 arg2) {
     void func_800193D8();
     M2C_UNK func_8001DCD4(void *, s16);
-    void func_8002B570(s32 arg0, ...);
+    void func_8002B570();
     s32 func_8002C444();
     extern M2C_UNK D_80017164;
     extern u8 D_80046F1C[];
@@ -1217,7 +1217,7 @@ void func_8001EA80(s16 arg0, s16 arg1, s16 arg2) {
     M2C_UNK func_8001E018(s16);
     M2C_UNK func_8001E330(s16);
     M2C_UNK func_8001E678(s16);
-    void func_8002B570(s32 arg0, ...);
+    void func_8002B570();
     s32 func_8002C444();
     extern M2C_UNK D_80017188;
     s32 var_s1;
@@ -2669,7 +2669,7 @@ void func_8002B588() {
 
 
 void func_8002B590(s32 arg0) {
-    void func_8002B570(s32 arg0, ...);
+    void func_8002B570();
     extern M2C_UNK D_800172C8;
     u32 temp_a0;
 
@@ -2683,7 +2683,7 @@ void func_8002B5E8() {
 
 
 void func_8002B5F0(s32 arg0) {
-    void func_8002B570(s32 arg0, ...);
+    void func_8002B570();
     extern M2C_UNK D_8001696C;
     extern M2C_UNK D_800172E0;
     extern M2C_UNK D_80127368;
