@@ -1,0 +1,64 @@
+#include "common.h"
+#include "m2c_macros.h"
+void *memcpy();
+extern u16 D_801176FA[];
+extern u16 D_801176FE[];
+extern u8 D_80113ED9[];
+extern s8 D_80113ED8[];
+extern s16 D_80113ED0[];
+extern s16 D_80113ED2[];
+void func_80098440(s32 arg0, s32 arg1);
+void func_80026D68(s32 arg0, s32 arg1, s32 arg2) {
+    register s32 temp_a0 __asm__("$4");
+    register s32 temp_a1 __asm__("$5");
+    register s32 temp_a2 __asm__("$6");
+    register s32 temp_a3 __asm__("$7");
+    register s32 temp_t0 __asm__("$8");
+    register s32 temp_v0 __asm__("$2");
+    register s32 temp_v1 __asm__("$3");
+    s32 var_sp[2];
+
+    temp_a3 = temp_a1 << 1;
+    temp_a3 += temp_a1;
+    temp_a3 <<= 2;
+    temp_a3 -= temp_a1;
+    temp_a3 <<= 4;
+    temp_a3 -= temp_a1;
+    temp_a3 <<= 3;
+    temp_v0 = *(u16 *)((s32)D_801176FA + temp_a3);
+    temp_v0 -= 1;
+    *(u16 *)((s32)D_801176FA + temp_a3) = temp_v0;
+    temp_a1 = temp_a2 << 1;
+    temp_a1 += temp_a2;
+    temp_a1 <<= 2;
+    temp_a1 -= temp_a2;
+    temp_a1 <<= 4;
+    temp_a1 -= temp_a2;
+    temp_a1 <<= 3;
+    temp_v0 = *(u16 *)((s32)D_801176FA + temp_a1);
+    temp_v0 += 1;
+    *(u16 *)((s32)D_801176FA + temp_a1) = temp_v0;
+    temp_t0 = temp_a0 << 1;
+    temp_t0 += temp_a0;
+    temp_t0 <<= 2;
+    temp_t0 -= temp_a0;
+    temp_t0 <<= 3;
+    temp_v1 = *(u8 *)((s32)D_80113ED9 + temp_t0);
+    __asm__ volatile("" : "=r"(temp_v1) : "0"(temp_v1));
+    temp_v1 <<= 24;
+    temp_v1 >>= 24;
+    temp_v0 = *(u16 *)((s32)D_801176FE + temp_a3);
+    temp_v0 -= temp_v1;
+    *(u16 *)((s32)D_801176FE + temp_a3) = temp_v0;
+    temp_v0 = *(u8 *)((s32)D_80113ED9 + temp_t0);
+    __asm__ volatile("" : "=r"(temp_v0) : "0"(temp_v0));
+    temp_v0 <<= 24;
+    temp_v0 >>= 24;
+    temp_v1 = *(u16 *)((s32)D_801176FE + temp_a1);
+    temp_v0 += temp_v1;
+    *(u16 *)((s32)D_801176FE + temp_a1) = temp_v0;
+    *(s8 *)((s32)D_80113ED8 + temp_t0) = temp_a2;
+    temp_a0 = *(s16 *)((s32)D_80113ED0 + temp_t0);
+    temp_a1 = *(s16 *)((s32)D_80113ED2 + temp_t0);
+    func_80098440(temp_a0, temp_a1);
+}
