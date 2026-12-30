@@ -16,6 +16,12 @@ for `func_8008FADC`, jump tables for `func_800916F0` and `func_80094298`) used t
 out of the build; see section 6. Counts are `1,427 - $(grep -c INCLUDE_ASM src/civ2/game.c)`
 and `208 - $(grep -c INCLUDE_ASM src/slus/game.c)`.)*
 
+**Verified matching bank (2026-12-30): 540 keys** — civ2 467 (450 @-O1 -G8,
+17 @-O2 -G8), slus 73 (all @-O1 -G8). See
+[docs/matching_progress_bank540.md](docs/matching_progress_bank540.md) for the
+full batch history (#847–#1265), compiler/scheduling lemmas, dead ends,
+parked near-misses, and the current call-graph frontier.
+
 ---
 
 ## Technical Findings & Architecture
