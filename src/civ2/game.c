@@ -4846,7 +4846,7 @@ void func_8008C924(s32 arg0) {
     void *memcpy();
     void func_80098564();
     s32 func_80098744__func_8008C924(s32, s32) __asm__("func_80098744");
-    void func_80098768(s32 arg0, s32 arg1, s32 arg2);
+    void func_80098768();
     s32 func_800CEC5C();
     extern M2C_UNK D_80113ED0;
     extern M2C_UNK D_80113ED2;
