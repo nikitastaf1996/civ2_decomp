@@ -6,9 +6,9 @@ Both retail PS-X executables on the disc are split, rebuilt from C + assembly, a
 
 | Executable | Role | Retail Size | SHA-1 | Game Functions | PsyQ 4.2 SDK Symbols | Matched C Functions | Total Accounted |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **99 / 208 (47.6%)** | **474 / 583 (81.3%)** |
-| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **836 / 1,427 (58.6%)** | **1,226 / 1,827 (67.1%)** |
-| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **935 / 1,635 (57.2%)** | **1,700 / 2,410 (70.5%)** |
+| **`SLUS_007.92`** | Title / Setup / Intro Movie Player | 290,816 B (`0x47000`) | `362a030a231fc5952010909faf848a8a461bbb3c` | 208 | 375 | **105 / 208 (50.5%)** | **480 / 583 (82.3%)** |
+| **`CIV2.EXE`** | Main Strategy Game Engine | 1,351,680 B (`0x14A000`) | `919bad81720f9b0e129fd5f10fb155cd7aa3c98c` | 1,427 | 390 | **897 / 1,427 (62.9%)** | **1,287 / 1,827 (70.4%)** |
+| **Combined** | **Full Game** | **1,642,496 B** | **100% Byte-Identical** | **1,635** | **765** | **1,002 / 1,635 (61.3%)** | **1,767 / 2,410 (73.3%)** |
 
 *(Note: every matched C function is now spliced directly into `src/slus/game.c` and
 `src/civ2/game.c` — including the last three holdouts, whose `.rodata` (a `"+"` string blob
@@ -561,6 +561,52 @@ assert every replacement, score each delta, pins last one at a time. Then
 bank/splice/commit each exact.
 
 ---
+
+### 3e. Leverage Log — What Made the Match Rate Compound (through #1195, HEAD `d1eaf6f`)
+
+**Status (2026-12-28):** bank 395 keys (357 civ2 / 38 slus); pushed `8132fa3..d1eaf6f`
+(#846 → #1195). Immediate resume targets: the @1/@2/@3 near-misses in section 3b plus
+civ2 `49FD0` @1, `75228` @1, `89878` @3 (fanin 32), slus `184C0` @1, civ2 `30488` @2@O2,
+twins `A29BC`/`A2910` @2, `7B810` (fanin 32, guard-ladder family).
+
+What actually produced the acceleration, in rough order of leverage:
+
+1. **A sandbox-resident exact-match oracle.** The full PsyQ pipeline (cc1 2.7.2 +
+   `maspsx` + `mipsel-linux-gnu-as`) was rebuilt under `/home/user/.tmp_as` with no sudo,
+   against the retail ROM in MODE2. Scoring one draft costs ~0.3 s, so the binding
+   constraint stopped being compile time and became *which hypothesis to try next*.
+2. **A word-exact gate, not a heuristic score.** `tools/bank_add.py` compares encoded
+   words and refuses near-misses that a text diff scores as 0 (e.g. branch-displacement
+   words, `move v0,zero` vs `addu $v0,$s0,$zero`). Every banked function is verified,
+   never merely plausible.
+3. **Call-graph-driven targeting.** A whole-corpus callgraph (`queue291.py`) ranks the
+   frontier by size × fan-in. Banking one leaf unlocks its callers (e.g. `DEEC4`+`DEFB0`
+   unlocked `DEF04`, fanin 52; `89878`/`7B810` carry fanin 32 each), so effort spends
+   where the unlock multiplier is highest instead of alphabetical order.
+4. **Batch banking.** Once the diagnose→variant loop is fast, commit 5+ exacts per push;
+   per-function overhead (splice, `gpu_out/seg2/*.seg.c`, commit) amortizes to ~zero.
+5. **A lemma library of compiler micro-behaviors.** Most remaining diffs are not logic
+   errors but codegen placement. Reusable fixes, each discovered once and applied many
+   times: hoist a computation so the scheduler picks it as a branch-delay filler;
+   preset a temp *before* the guard so its init lands in the delay slot; literal
+   `s0 = 1` (not `+= 1`) when the target folds init-through-break; explicit shift/add
+   chains (`((x<<1)+x)<<2…`) instead of `x * 88` so the chain stays in `$v0`;
+   unused `s32 temp_sp[2]` frame pads; pinning *arg-copy* temps (`$16/$17/$18`) and
+   chain temps (`$2`) — but never pinning temps the target allocator already places
+   naturally; separate `if`s instead of `else if`; a shared-tail `goto` to force one
+   `jal` where the target has one; `(u32)x` casts to force `sltu`/`sltiu` forms.
+6. **Inline-asm forcing, used surgically.** `__asm__("lui/addiu …")` into a pinned reg
+   materializes an address the compiler would rematerialize into `$at`/`$v0`; an
+   output-operand `addu %0,$zero,$zero` resurrects a store gcc deleted as dead
+   (`9205C`); a literal `sw $zero,16($sp)` reproduces a dead stack store (`1863C`,
+   `1A20C`). Each use is a traded word, verified by the gate.
+7. **Delay-slot-first drafting.** Read the target listing for *what fills each delay
+   slot*, then choose statement order to make the scheduler want that filler (store
+   before the call statement puts the store in the `jal` delay — `D0984`; copy after
+   the call fills it — twins). Half of all @1–@3 diffs are pure delay-slot placement.
+8. **Parking discipline.** Every dead shape is recorded with its exact score and diff
+   words (section 3b), and never retried. The @1–@3 list is a ready-made queue whose
+   remaining diffs are single words — the cheapest future wins in the corpus.
 
 ### 4. Call-Graph Impact Analysis & Manual Decompilation of Core Engine Hubs
 Using `tools/callgraph_impact.py`, all unmatched functions in `SLUS_007.92` and `CIV2.EXE` were ranked by caller fan-in, total call sites, and global data array access frequency. The **38 highest-impact hub functions** (9 in `SLUS_007.92` and 29 in `CIV2.EXE`, accounting for **2,369 call sites** across both executables) were manually decompiled, verified to 100% byte-for-byte identity with `tools/try_match.py`, and spliced into `src/slus/game.c` and `src/civ2/game.c`:
